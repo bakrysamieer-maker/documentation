@@ -1,1 +1,53 @@
-[]
+[
+ {
+  "name_en": "Hubei Begreat Fashion Co., Ltd. (with Wuhan Bocherer Trading Co., Ltd.)",
+  "name_cn": null,
+  "segment": "garment",
+  "province": "Hubei",
+  "city": "Wuhan",
+  "main_products": "Women's dresses, jackets, coats, suits, pants, blouses, skirts",
+  "woven_evidence": "Its range centres on dresses, coats, suits, blouses and skirts, which are typically woven womenswear. Fabric construction is not stated.",
+  "canton_fair": {
+   "strength": "medium",
+   "session": "126th, Oct-Nov 2019 (also 127th and 128th online, 2020)",
+   "booth": "3.1G39-40",
+   "evidence_url": "https://www.topgarment.cn/news/Company-News.htm",
+   "evidence_note": "Its company news page has a '126th Canton Fair Invitation' (booth 3.1G39-40, Oct 31-Nov 4, 2019) and notices for the 127th and 128th online fairs in 2020. No news newer than 2020 was found."
+  },
+  "business_type_claimed": "manufacturer_and_trading",
+  "website": "https://www.topgarment.cn",
+  "b2b_profiles": [],
+  "flags": [
+   "possible_trader"
+  ],
+  "notes": "It says it has a production factory and a trading company in Hubei plus a design office in Shanghai, and the site shows both a trading and a fashion entity. Its Canton Fair evidence is old (2019-2020), so Layer 2 should check whether it still exhibits.",
+  "slice": "garment-womens-kids"
+ },
+ {
+  "name_en": "Dongguan Humen Yihao Clothing Co., Ltd.",
+  "name_cn": null,
+  "segment": "garment",
+  "province": "Guangdong",
+  "city": "Dongguan (Humen)",
+  "main_products": "Women's dresses, blouses, skirts, jackets, pants; also T-shirts, tank tops, hoodies",
+  "woven_evidence": "Its profile says it makes 'women's knitted and woven clothing' and lists dresses, blouses, jackets and pants. Its woven share is not stated.",
+  "canton_fair": {
+   "strength": "medium",
+   "session": "2024 (session not stated)",
+   "booth": null,
+   "evidence_url": "https://www.exporthub.com/dongguan-humen-yihao-clothing-co-ltd/",
+   "evidence_note": "Its ExportHub B2B profile lists the Canton Fair, 2024, under trade shows attended. No booth number is given."
+  },
+  "business_type_claimed": "manufacturer_and_trading",
+  "website": "http://www.yihaofashion.cn",
+  "b2b_profiles": [
+   "https://www.exporthub.com/dongguan-humen-yihao-clothing-co-ltd/"
+  ],
+  "flags": [
+   "mixed_knit_woven",
+   "possible_knit"
+  ],
+  "notes": "Its profile claims 8 production lines, 101-200 staff and a factory address at No. 8 Jiuzhai, Jiumenzhai Zone, Humen. Its knit lines (T-shirts, hoodies, tanks) may be large, so Layer 2 must check the knit vs woven split. The listed sales contact is Mr. Liuwu Peng.",
+  "slice": "garment-womens-kids"
+ }
+]

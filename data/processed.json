@@ -1,1 +1,402 @@
-[]
+[
+ {
+  "name_en": "Hebei Loto Garment Co., Ltd.",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G01",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Shandong Aoshi Garments Co., Ltd.",
+  "name_cn": "山东傲饰服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G02",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Beijing Dahua Tiantan Garment Co., Ltd.",
+  "name_cn": "北京大华天坛服装有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G03",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Mailyard Garment Co., Ltd. (Hubei Mailyard)",
+  "name_cn": "美尔雅服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G04",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "ShaoXing Kailong Trousers Co., Ltd.",
+  "name_cn": "绍兴市凯隆裤业有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G05",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Jining Aimei Garment Co., Ltd.",
+  "name_cn": "济宁艾美服装服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G06",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Wuhan Fronter (WHfronter)",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G07",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Zhejiang Jiaxin Silk Corp., Ltd.",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G08",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Honry Kidswear (Honry Apparel)",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G09",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Fuxin Fuyi Industry Co., Ltd. (Fuyi Group)",
+  "name_cn": "阜新福壹实业有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G10",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shandong Renoir Apparel Co., Ltd.",
+  "name_cn": "山东雷诺服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G11",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Hubei Yalida Garment Co., Ltd.",
+  "name_cn": "湖北雅利达制衣有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G12",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Guangzhou Yongjia Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "广州市永嘉制衣有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G13",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Guangzhou Xilong Apparel Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "广州喜龙服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G14",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Guangzhou Maiyishang Apparel Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "广州迈依尚服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G15",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Guangzhou Yongming Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "广州市永明服装有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G16",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Guangzhou Tuofuding Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "广州托福鼎服装有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G17",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Zhejiang Langsha'er Weidi Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "浙江朗莎尔维迪制衣有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G18",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shaoxing Harbour Textile & Garments Co., Ltd.",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G19",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Guangzhou Changhong Garment Co., Ltd.",
+  "name_cn": null,
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G20",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Hangzhou Gaosheng Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "杭州高盛制衣有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G21",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Hangzhou Haiqiao Textile & Apparel Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "杭州海桥纺织服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G22",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Suzhou Sibowei'er Apparel Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "苏州思博威尔服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G23",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Zhongshan Zuoshilong Apparel Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "中山市佐狮龙服饰有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G24",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Dongguan Outeng Garment Co., Ltd. (pinyin; official English name not found)",
+  "name_cn": "东莞市欧腾服装有限公司",
+  "segment": "garment",
+  "batch": "batch-01",
+  "id": "G25",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Zhejiang Baofang Printing & Dyeing Co., Ltd.",
+  "name_cn": "浙江宝纺印染有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F01",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Hebei Gaibo Textile Co., Ltd.",
+  "name_cn": "河北盖帛纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F02",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Lixin Group Textile (Jiangsu) Co., Ltd.",
+  "name_cn": "立新集团纺织科研（江苏）有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F03",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Zhejiang Huayisheng Textile Co., Ltd.",
+  "name_cn": "浙江华艺盛纺织股份有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F04",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shaoxing Kaiming Textiles Co., Ltd.",
+  "name_cn": "绍兴凯明纺织品有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F05",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Hebei Henghe Bangxing New Material Co., Ltd. (Changshan Fabric)",
+  "name_cn": null,
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F06",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Hebei Hanlin Textile Co., Ltd.",
+  "name_cn": "河北翰林纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F07",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shenze County Shengda Textile Co., Ltd.",
+  "name_cn": "深泽县盛达纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F08",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Shijiazhuang Weibaolai Textile Co., Ltd.",
+  "name_cn": "石家庄维宝莱纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F09",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Hebei Baosheng Textile Co., Ltd.",
+  "name_cn": "河北宝盛纺织品有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F10",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Wujiang Pengnuo Textile Co., Ltd.",
+  "name_cn": "吴江市鹏诺纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F11",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Zhejiang Province Changxing Silk Co., Ltd.",
+  "name_cn": "浙江省长兴丝绸有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F12",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Shaoxing Shijia Textile Co., Ltd. (production base: Zhuji City Jinshijia Textile Co., Ltd.)",
+  "name_cn": "绍兴世佳纺织有限公司 / 诸暨市金世佳纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F13",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shaoxing Keqiao Jiejiegao Import And Export Co., Ltd. (Jiejiegao Textile)",
+  "name_cn": "绍兴柯桥节节高进出口有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F14",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shijiazhuang Tianquan Textile Co., Ltd.",
+  "name_cn": "石家庄市天泉纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F15",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Shijiazhuang Jiyu Textile Co., Ltd.",
+  "name_cn": "石家庄冀誉纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F16",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Wujiang Enhao Textile Co., Ltd.",
+  "name_cn": "吴江恩浩纺织品有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F17",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Lu Thai Textile Co., Ltd.",
+  "name_cn": "鲁泰纺织股份有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F18",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Jiangsu Sunshine Co., Ltd.",
+  "name_cn": "江苏阳光股份有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F19",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "ZHINK Textile Co., Ltd. (Zhengkai Textile)",
+  "name_cn": "正凯纺织有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F20",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Shaoxing Yilin Textile Co., Ltd.",
+  "name_cn": null,
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F21",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shandong Weiqiao Textile Co., Ltd.",
+  "name_cn": null,
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F22",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Huafang Co., Ltd.",
+  "name_cn": "华纺股份有限公司",
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F23",
+  "outcome": "CONFIRMED"
+ },
+ {
+  "name_en": "Changzhou Kailan Textile Co., Ltd.",
+  "name_cn": null,
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F24",
+  "outcome": "REJECT"
+ },
+ {
+  "name_en": "Shaoxing Rensheng Textile & Garment Co., Ltd.",
+  "name_cn": null,
+  "segment": "fabric",
+  "batch": "batch-01",
+  "id": "F25",
+  "outcome": "REJECT"
+ }
+]
