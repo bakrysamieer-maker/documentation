@@ -1,0 +1,280 @@
+{
+  "id": "G07",
+  "name_en": "Wuhan Fronter Industrial Co., Ltd. (WHfronter / Fronter)",
+  "name_cn": "武汉法尔丹实业有限公司",
+  "segment": "garment",
+  "final_verdict": "CONFIRMED",
+  "reject_reason": null,
+  "registry": {
+    "established": "2012-11-07",
+    "registered_capital": null,
+    "company_type": null,
+    "production_in_scope": null,
+    "insured_employees": null,
+    "registered_address": null,
+    "status": null,
+    "credit_code": null,
+    "risk_findings": [],
+    "source_urls": [
+      "https://www.1688.com/factory/b2b-1627108716.html",
+      "https://www.tanzhi.cn/companies/99de7c2d-3dfe-4832-a3e1-c7a7081ecd1c/"
+    ]
+  },
+  "location": {
+    "province": "Hubei",
+    "city": "Wuhan (head office); Hanchuan, Xiaogan (factory)",
+    "factory_addresses": [
+      "Yiyang Industrial Park, opposite Shengtaisi, Yuhua Industrial Park, Hanchuan, Xiaogan, Hubei (湖北省孝感市汉川市裕华工业园盛泰斯对面亿杨工业园)"
+    ],
+    "industrial_cluster": "Hanchuan garment cluster (Xiaogan, Hubei)",
+    "plant_area": "18,700 m2 (1688 factory profile, TÜV-verified); company websites claim a 68,000 m2 industrial park (self-reported)",
+    "other_sites": [
+      "Head office / sales office: 5F (Room A501), Bldg 4, Huifeng Enterprise Headquarters, Gutian 2nd Rd, Qiaokou District, Wuhan",
+      "1,500 m2 finished-goods warehouse (self-reported)"
+    ],
+    "address_note": "The Wuhan address is an office building (sales, design and HQ). Production is at the factory in Hanchuan (Xiaogan). Export licence is held in the name of a related entity, Wuhan Fronter Garment Co., Ltd. Founding year is given as 1996, 1998, 2006 and 2012 in different sources; the 1688 factory record shows 2012-11-07. Registry data (capital, insured staff, credit code) could not be confirmed because registry sites were not reachable."
+  },
+  "capacity": {
+    "workforce": "142 employees, 120 in production (1688 factory profile, TÜV-verified). Self-reported elsewhere: 686 workers (made-in-china), 500-999 (job site), 1,000+ (1688 intro text).",
+    "equipment": "Self-reported: 5 production bases/lines, 2,000+ machines (Japan, Germany, US), automatic spreading machines, hanging system, seam-sealing and water-seepage testing equipment.",
+    "monthly_output": "1688 factory profile: monthly output value over RMB 5 million. Self-reported annual capacity of 1.5 million to 5 million sets is not consistent with the verified headcount.",
+    "moq": "3,000 sets for custom or private label (1688); 20-100 pieces on listed stock items (made-in-china)",
+    "lead_time": "Peak season about 1 month; off season 1-3 months (made-in-china, self-reported)",
+    "main_products": [
+      "Military combat uniforms (ACU, BDU) and camouflage suits",
+      "Police and security uniforms",
+      "Tactical jackets and pants",
+      "Outdoor shell jackets, down and padded jackets",
+      "Hunting apparel",
+      "Workwear"
+    ],
+    "customers": []
+  },
+  "quality": {
+    "certifications": [
+      {
+        "name": "ISO 9001",
+        "holder_match": null,
+        "verified": false,
+        "source_url": "https://www.1688.com/factory/b2b-1627108716.html"
+      },
+      {
+        "name": "ISO 14001",
+        "holder_match": null,
+        "verified": false,
+        "source_url": "https://www.1688.com/factory/b2b-1627108716.html"
+      },
+      {
+        "name": "BSCI",
+        "holder_match": null,
+        "verified": false,
+        "source_url": "https://whfronter.com/about-us"
+      },
+      {
+        "name": "BV, SGS, TÜV, CE certificates/test reports (shown as images)",
+        "holder_match": null,
+        "verified": false,
+        "source_url": "https://whfronter.com/about-us"
+      }
+    ],
+    "audits": [
+      {
+        "signal": "1688 'deep factory certification' (深度认证) by TÜV: verified real factory in Hanchuan, 18,700 m2, 142 staff, founded 2012.11",
+        "source_url": "https://www.1688.com/factory/b2b-1627108716.html",
+        "verified": true
+      },
+      {
+        "signal": "Claims products pass SGS, TÜV, BV and Intertek inspection; no report numbers shown",
+        "source_url": "https://whfronter.en.made-in-china.com/",
+        "verified": false
+      }
+    ],
+    "notes": "Only the 1688 TÜV factory verification is third-party. Certificates are images on company pages with no numbers; BSCI was not checked (the amfori database needs a login). Capacity claims on the websites (5 factories, 2,000+ machines, 68,000 m2) are much larger than the verified 1688 figures. A job ad mentions following outsourced (外协) production at a women's prison workshop, which is a serious social-compliance concern."
+  },
+  "chinese_web": {
+    "chinese_website": "http://zh.fronter-group.com",
+    "store_1688": "https://www.1688.com/factory/b2b-1627108716.html",
+    "wechat_official_account": null,
+    "other_platforms": [
+      "https://www.tanzhi.cn/companies/99de7c2d-3dfe-4832-a3e1-c7a7081ecd1c/ (job site profile)",
+      "https://www.facebook.com/frontermilitaryuniformsoffical/"
+    ],
+    "news": []
+  },
+  "ksa_export": {
+    "rating": "strong",
+    "markets": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Iraq",
+      "Jordan",
+      "USA",
+      "UK",
+      "Europe",
+      "Africa",
+      "South America"
+    ],
+    "saso_saber": "unknown",
+    "signals": [
+      {
+        "signal": "Company post says it exhibited at World Defense Show 2026, Riyadh, Saudi Arabia (8-12 February 2026), focusing on the Middle East market (self-reported).",
+        "source_url": "https://whfronter.com/world-defense-show-2026-military-uniform-oem/"
+      },
+      {
+        "signal": "Lists Saudi Arabia, UAE, Iraq and Jordan among export countries; says it has experience bidding for Middle East government orders; attends defense shows in Abu Dhabi.",
+        "source_url": "https://whfronter.en.made-in-china.com/"
+      },
+      {
+        "signal": "About page lists Saudi Arabia and UAE among 40+ export countries.",
+        "source_url": "https://whfronter.com/about-us"
+      },
+      {
+        "signal": "Arabic version of the company website.",
+        "source_url": "https://whfronter.com/ar/"
+      },
+      {
+        "signal": "Exhibited uniform OEM range at the Canton Fair, November 2024 (136th); visitors from the Middle East mentioned.",
+        "source_url": "https://whfronter.com/canton-fair-2024-uniform-oem"
+      }
+    ],
+    "notes": "Rated strong because of a Saudi trade fair (World Defense Show 2026, Riyadh) plus Saudi listed as an export market, but all KSA evidence is self-reported. No named Saudi customer, SABER certificate or customs data was found."
+  },
+  "contacts": {
+    "emails": [
+      {
+        "value": "contact@whfronter.com",
+        "label": "sales / OEM inquiries",
+        "source_url": "https://whfronter.com/contact-us"
+      },
+      {
+        "value": "info@whfronter.com",
+        "label": "general (Fronter group site)",
+        "source_url": "https://www.fronter-group.com/contact_detail.html"
+      },
+      {
+        "value": "whfronteruniform@gmail.com",
+        "label": "sales (shown in website header; free-mail address)",
+        "source_url": "https://whfronter.com/about-us"
+      }
+    ],
+    "phones": [
+      {
+        "value": "+86 133 8755 7561",
+        "label": "sales / manufacturing team",
+        "source_url": "https://whfronter.com/contact-us"
+      },
+      {
+        "value": "+86 181 2393 7250",
+        "label": "export trade hotline (Fronter group site)",
+        "source_url": "https://www.fronter-group.com/contact_detail.html"
+      },
+      {
+        "value": "+86 191 5109 8400",
+        "label": "domestic trade hotline (Chinese site)",
+        "source_url": "http://zh.fronter-group.com/about_index.html"
+      }
+    ],
+    "wechat": [],
+    "whatsapp": [
+      {
+        "value": "+86 181 2393 7250",
+        "label": "export sales WhatsApp",
+        "source_url": "https://www.fronter-group.com/contact_detail.html"
+      }
+    ],
+    "linkedin": [
+      {
+        "value": "https://www.linkedin.com/company/frontermilitaryuniform",
+        "label": "company page (from search results, not opened)",
+        "source_url": "https://www.linkedin.com/company/frontermilitaryuniform"
+      }
+    ],
+    "website": "https://whfronter.com",
+    "b2b_profiles": [
+      "https://whfronter.en.made-in-china.com/",
+      "https://www.1688.com/factory/b2b-1627108716.html",
+      "https://fronter.en.alibaba.com/",
+      "https://whfronter.en.alibaba.com/"
+    ],
+    "people": [
+      {
+        "name": "Yan Hui (严慧)",
+        "title": "Factory director, handles external business (1688)",
+        "source_url": "https://www.1688.com/factory/b2b-1627108716.html"
+      }
+    ]
+  },
+  "scores": {
+    "factory": 20,
+    "quality": 14,
+    "ksa_export": 20,
+    "scale": 5,
+    "contactability": 10
+  },
+  "summary": "Wuhan Fronter Industrial Co., Ltd. (武汉法尔丹实业有限公司) makes military, police and security uniforms, tactical wear and outdoor jackets. It has a Wuhan sales office and a TÜV-verified own factory in Hanchuan (18,700 m2, 142 staff). The websites claim much more (5 factories, 2,000+ machines, 68,000 m2), which the verified data does not support, and some work is outsourced. It is strongly focused on the Middle East: it says it exhibited at World Defense Show 2026 in Riyadh, lists Saudi Arabia and the UAE as markets, and has an Arabic website. All of the KSA evidence is self-reported.",
+  "strengths": [
+    "Own factory in Hanchuan verified by TÜV through 1688 deep factory certification",
+    "Woven uniform and workwear specialist, a good fit for KSA uniform and security tenders",
+    "Says it exhibited at World Defense Show 2026 in Riyadh; Saudi Arabia, UAE, Iraq and Jordan listed as markets",
+    "Arabic website and full set of contacts (email, phone, WhatsApp)"
+  ],
+  "risks": [
+    "Website capacity claims (5 factories, 68,000 m2, 686 to 1,000+ workers) conflict with the verified 142 staff and 18,700 m2",
+    "A job ad for 外协跟单 (outsourced production follow-up) at a women's prison workshop points to possible prison-labour subcontracting",
+    "Founding year given as 1996, 1998, 2006 or 2012; export licence held by a related entity (Wuhan Fronter Garment Co., Ltd.)",
+    "Registry facts (capital, insured staff, status) not confirmed",
+    "Certificates are unverified images; KSA evidence is all self-reported",
+    "Also sells boots, backpacks and accessories (out of scope side lines)"
+  ],
+  "recommendation": "consider",
+  "sources": [
+    {
+      "title": "WHfronter - About Us",
+      "url": "https://whfronter.com/about-us"
+    },
+    {
+      "title": "WHfronter - Contact Us",
+      "url": "https://whfronter.com/contact-us"
+    },
+    {
+      "title": "WHfronter - Home",
+      "url": "https://whfronter.com"
+    },
+    {
+      "title": "WHfronter - World Defense Show 2026 Riyadh post",
+      "url": "https://whfronter.com/world-defense-show-2026-military-uniform-oem/"
+    },
+    {
+      "title": "WHfronter - Canton Fair 2024 uniform OEM post",
+      "url": "https://whfronter.com/canton-fair-2024-uniform-oem"
+    },
+    {
+      "title": "WHfronter Arabic site",
+      "url": "https://whfronter.com/ar/"
+    },
+    {
+      "title": "Made-in-China supplier page (export markets, licence, lead time)",
+      "url": "https://whfronter.en.made-in-china.com/"
+    },
+    {
+      "title": "1688 factory page 武汉法尔丹实业有限公司 (TÜV deep factory certification)",
+      "url": "https://www.1688.com/factory/b2b-1627108716.html"
+    },
+    {
+      "title": "Fronter group site - About (English)",
+      "url": "https://www.fronter-group.com/about_index.html"
+    },
+    {
+      "title": "Fronter group site - About (Chinese, legal name)",
+      "url": "http://zh.fronter-group.com/about_index.html"
+    },
+    {
+      "title": "Fronter group site - Contact",
+      "url": "https://www.fronter-group.com/contact_detail.html"
+    },
+    {
+      "title": "Tanzhi job-site profile (company intro, outsourced prison-workshop job ad)",
+      "url": "https://www.tanzhi.cn/companies/99de7c2d-3dfe-4832-a3e1-c7a7081ecd1c/"
+    }
+  ]
+}

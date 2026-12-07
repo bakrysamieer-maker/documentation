@@ -1,0 +1,242 @@
+{
+  "id": "G08",
+  "name_en": "Zhejiang Jiaxin Silk Corp., Ltd.",
+  "name_cn": "浙江嘉欣丝绸股份有限公司",
+  "segment": "garment",
+  "final_verdict": "CONFIRMED",
+  "reject_reason": null,
+  "registry": {
+    "established": "1999-03-29 (joint-stock company; group roots in Jiaxing Silk Industrial Company, 1984)",
+    "registered_capital": "RMB 560,051,541 (total share capital, 2025 annual report)",
+    "company_type": "Joint-stock company, listed on the Shenzhen Stock Exchange (002404)",
+    "production_in_scope": true,
+    "insured_employees": "6,094 staff incl. 4,908 production staff at end of 2025 (annual report headcount, not 参保人数)",
+    "registered_address": "No. 588 Zhonghuan West Road, Jiaxing, Zhejiang (浙江省嘉兴市中环西路588号)",
+    "status": "Active (listed; 2025 annual report published March 2026)",
+    "credit_code": "913300001464759067",
+    "risk_findings": [],
+    "source_urls": [
+      "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+    ]
+  },
+  "location": {
+    "province": "Zhejiang",
+    "city": "Jiaxing",
+    "factory_addresses": [
+      "Jiaxin Silk Industrial Park, Jiaxing, Zhejiang (reeling, weaving, dyeing/printing, woven and knit garment factories; exact street address not confirmed)",
+      "Two woven garment factories in Anhui province (city not stated)",
+      "Two garment factories in Phnom Penh / Kampong Speu, Cambodia",
+      "One garment factory in Yangon, Myanmar"
+    ],
+    "industrial_cluster": "Jiaxing silk cluster (Zhejiang) - not one of the main named garment clusters",
+    "plant_area": "400,000+ m2 of production bases (self-reported on company website)",
+    "other_sites": [
+      "Head office at No. 588 Zhonghuan West Road, Jiaxing",
+      "8 directly run '金三塔' (Jinsanta) brand stores in Jiaxing",
+      "Cocoon and silk raw-material bases in Sichuan, Yunnan and Guangxi"
+    ],
+    "address_note": "Registered and office address are the same in Jiaxing. The 2025 annual report shows own garment capacity of 17 million pieces, 63.5% in Jiaxing and Anhui and 36.5% in Cambodia and Myanmar, so production really happens in its own plants. Note: it sold 30.2 million garments in 2025 but produced 15.3 million itself, so about half of garment volume is sourced from partner factories."
+  },
+  "capacity": {
+    "workforce": "6,094 employees (4,908 production) at end of 2025 (annual report); website says 3,000+ workers in the Jiaxing park",
+    "equipment": null,
+    "monthly_output": "Own capacity 17 million garments per year (about 1.4 million per month), 89.7% utilised in 2025; produced 15.25 million garments in 2025 (annual report). Website claims 3 million+ per month (self-reported).",
+    "moq": null,
+    "lead_time": null,
+    "main_products": [
+      "Women's mid-to-high-end woven fashion: dresses, blouses, shirts, skirts, pants, jackets",
+      "Silk garments and silk sleepwear",
+      "Silk and other woven fabrics",
+      "Silk yarn, cocoons and silk accessories (side lines)"
+    ],
+    "customers": [
+      "Massimo Dutti",
+      "Emporio Armani",
+      "Patrizia Pepe",
+      "Michael Kors",
+      "Perry Ellis"
+    ]
+  },
+  "quality": {
+    "certifications": [
+      {
+        "name": "BSCI, SMETA, WRAP, ILO Better Work (social compliance)",
+        "holder_match": true,
+        "verified": false,
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      },
+      {
+        "name": "GOTS, GRS, RCS, OCS, RAF (sustainability standards)",
+        "holder_match": true,
+        "verified": false,
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      },
+      {
+        "name": "SQP quality and C-TPAT supply-chain security",
+        "holder_match": true,
+        "verified": false,
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      },
+      {
+        "name": "OEKO-TEX Standard 100 (on silk fabric listings)",
+        "holder_match": null,
+        "verified": false,
+        "source_url": "https://www.chinesesilk.com/showroom/oeko-tex-100-certificate-high-quality-spun-silk-herringbone-fabric-for-men.html"
+      },
+      {
+        "name": "China Customs AEO Advanced Certified Enterprise",
+        "holder_match": true,
+        "verified": false,
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      }
+    ],
+    "audits": [
+      {
+        "signal": "Social audits BSCI, SMETA, WRAP and ILO Better Work passed (stated in the audited, regulated annual report; audit reports not seen)",
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF",
+        "verified": false
+      }
+    ],
+    "notes": "A wide set of certifications is claimed in the 2025 annual report, which is a regulated stock-exchange filing, and named international brand customers support it. Certificate numbers were not published, and the OEKO-TEX, GOTS and Textile Exchange databases were not checked (they need interactive search), so no certificate is marked verified. The annual report states no penalties and no major lawsuits in 2025."
+  },
+  "chinese_web": {
+    "chinese_website": "http://www.jxsilk.cn",
+    "store_1688": null,
+    "wechat_official_account": null,
+    "other_platforms": [
+      "Shenzhen Stock Exchange disclosures (002404)",
+      "https://public.foursource.com/profile/fabrics/jiaxin-silk-ee07c6fb926a29e3a77a8212f6d03c01",
+      "Own retail brand 金三塔 on Tmall and JD"
+    ],
+    "news": [
+      {
+        "title": "嘉欣丝绸：公司出口的服装主要为中高档女装 (export markets mainly Europe and North America)",
+        "url": "https://finance.sina.com.cn/stock/relnews/cn/2025-07-03/doc-infefhcf3753657.shtml"
+      },
+      {
+        "title": "Jiaxin Silk to showcase at the 136th Canton Fair",
+        "url": "https://www.chinesesilk.com/news/jiaxin-silk-to-showcase-at-the-136th-canton-fa-81373419.html"
+      },
+      {
+        "title": "A Successful Canton Fair 2025 Autumn (138th)",
+        "url": "https://www.chinesesilk.com/news/a-successful-canton-fair-2025-autumn-thank-yo-85284045.html"
+      },
+      {
+        "title": "Jiaxin Silk showcases at the 140th Canton Fair (31 Oct 2026) - homepage news",
+        "url": "https://www.chinesesilk.com/"
+      }
+    ]
+  },
+  "ksa_export": {
+    "rating": "weak",
+    "markets": [
+      "Spain",
+      "UK",
+      "Italy",
+      "USA",
+      "Canada",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "saso_saber": "unknown",
+    "signals": [
+      {
+        "signal": "Garment exports are mainly mid-to-high-end womenswear to Europe and North America (Spain, UK, Italy, US, Canada); 60+ countries claimed.",
+        "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2025-07-03/doc-infefhcf3753657.shtml"
+      },
+      {
+        "signal": "Arabic-language version of the export website (multi-language site).",
+        "source_url": "https://ar.chinesesilk.com/"
+      },
+      {
+        "signal": "Customs AEO Advanced status and own import-export operation (56.7% of 2025 revenue overseas).",
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      },
+      {
+        "signal": "Regular Canton Fair Phase 3 exhibitor (136th, 138th and 140th sessions).",
+        "source_url": "https://www.chinesesilk.com/news/jiaxin-silk-to-showcase-at-the-136th-canton-fa-81373419.html"
+      }
+    ],
+    "notes": "Strong exporter with AEO status, but markets are Europe, North America, Japan and Australia. No Saudi, GCC or Middle East customers, SABER experience, Arab-market products or Gulf trade fairs were found; the Arabic site is one of 12 machine-language versions."
+  },
+  "contacts": {
+    "emails": [
+      {
+        "value": "frankxu@jxsilk.cn",
+        "label": "sales (export website)",
+        "source_url": "https://www.chinesesilk.com/"
+      },
+      {
+        "value": "inf@jxsilk.cn",
+        "label": "general / investor relations (annual report)",
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      }
+    ],
+    "phones": [
+      {
+        "value": "+86 182 5739 6906",
+        "label": "sales (export website)",
+        "source_url": "https://www.chinesesilk.com/"
+      },
+      {
+        "value": "+86 573 8207 8789",
+        "label": "head office, securities affairs dept (annual report)",
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"
+      }
+    ],
+    "wechat": [],
+    "whatsapp": [
+      {
+        "value": "+86 139 0573 2793",
+        "label": "sales WhatsApp (export website)",
+        "source_url": "https://www.chinesesilk.com/"
+      }
+    ],
+    "linkedin": [
+      {
+        "value": "https://www.linkedin.com/company/zhejiang-jiaxin-silk-corp-ltd",
+        "label": "company page (from search results, not opened)",
+        "source_url": "https://www.linkedin.com/company/zhejiang-jiaxin-silk-corp-ltd"
+      }
+    ],
+    "website": "https://www.chinesesilk.com",
+    "b2b_profiles": [
+      "https://public.foursource.com/profile/fabrics/jiaxin-silk-ee07c6fb926a29e3a77a8212f6d03c01"
+    ],
+    "people": []
+  },
+  "scores": {
+    "factory": 29,
+    "quality": 18,
+    "ksa_export": 7,
+    "scale": 10,
+    "contactability": 10
+  },
+  "summary": "Zhejiang Jiaxin Silk Corp., Ltd. (嘉欣丝绸, SZSE 002404) is a large, vertically integrated silk and garment group in Jiaxing, Zhejiang, with 6,094 staff and its own garment capacity of 17 million pieces a year. Plants are in Jiaxing, Anhui, Cambodia and Myanmar. It mainly makes mid-to-high-end women's woven fashion (dresses, blouses, shirts, skirts, pants) and silk garments and fabrics for brands such as Massimo Dutti, Emporio Armani and Michael Kors. It is a strong, compliant exporter (AEO Advanced, BSCI, SMETA, WRAP) but sells mainly to Europe and North America, with no Saudi or Gulf track record found.",
+  "strengths": [
+    "Verified large own production: listed-company filing shows 4,908 production staff and 17 million pcs own capacity",
+    "Named international brand customers (Massimo Dutti, Emporio Armani, Michael Kors, Perry Ellis)",
+    "Broad compliance set (BSCI, SMETA, WRAP, Better Work, GOTS, GRS, C-TPAT) and customs AEO Advanced",
+    "Regular Canton Fair Phase 3 exhibitor (136th, 138th, 140th)",
+    "Full contact set: sales email, phone and WhatsApp"
+  ],
+  "risks": [
+    "No Saudi, GCC or Middle East export evidence; product mix (high-end women's fashion and silk) is not tailored to KSA",
+    "About half of garments sold in 2025 (30.2m sold vs 15.3m produced) were made outside its own plants",
+    "Has knit garment and sweater factories and a silk knit brand; knit vs woven split is not disclosed (likely mixed_knit_woven, woven appears to lead)",
+    "Part of capacity is in Myanmar (political instability noted in the annual report) and Cambodia",
+    "Certificates not checked in public databases; large company may have high MOQs for a new buyer"
+  ],
+  "recommendation": "consider",
+  "sources": [
+    {"title": "Zhejiang Jiaxin Silk 2025 annual report (registry, capacity, staff, customers, certifications)", "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-3/2026-03-31/12039677.PDF"},
+    {"title": "Jiaxin Silk export website (factories, contacts, 140th Canton Fair news)", "url": "https://www.chinesesilk.com/"},
+    {"title": "Jiaxin Silk Arabic website", "url": "https://ar.chinesesilk.com/"},
+    {"title": "Jiaxin Silk at the 136th Canton Fair", "url": "https://www.chinesesilk.com/news/jiaxin-silk-to-showcase-at-the-136th-canton-fa-81373419.html"},
+    {"title": "A Successful Canton Fair 2025 Autumn", "url": "https://www.chinesesilk.com/news/a-successful-canton-fair-2025-autumn-thank-yo-85284045.html"},
+    {"title": "Sina Finance: Jiaxin exports mainly mid-to-high-end womenswear to Europe and North America", "url": "https://finance.sina.com.cn/stock/relnews/cn/2025-07-03/doc-infefhcf3753657.shtml"},
+    {"title": "Jiaxin Silk OEKO-TEX 100 spun silk fabric listing", "url": "https://www.chinesesilk.com/showroom/oeko-tex-100-certificate-high-quality-spun-silk-herringbone-fabric-for-men.html"},
+    {"title": "Foursource profile - Jiaxin Silk", "url": "https://public.foursource.com/profile/fabrics/jiaxin-silk-ee07c6fb926a29e3a77a8212f6d03c01"}
+  ]
+}
