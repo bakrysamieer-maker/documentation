@@ -1,0 +1,260 @@
+{
+ "id": "G02",
+ "name_en": "Shandong Aoshi Garments Co., Ltd.",
+ "name_cn": "山东傲饰服饰有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2002-06-07",
+  "registered_capital": "RMB 200 million (Made-in-China profile; Baidu Baike search snippet adds paid-in RMB 49.15 million). A credit-rating page snippet gives RMB 110 million, so the figure may have changed.",
+  "company_type": null,
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "Feicheng High-tech Development Zone (肥城市高新技术开发区), Feicheng, Tai'an, Shandong",
+  "status": "Not confirmed in an official registry; operating (137th Canton Fair exhibitor, 2025; active Made-in-China member)",
+  "credit_code": "91370983740236262H",
+  "risk_findings": [
+   "Baidu Baike search snippet shows 134 'peripheral risk' items, including a company it invested in being listed as a dishonest debtor (失信被执行人). This concerns a related company, not Aoshi Garments itself; not verified in an official registry."
+  ],
+  "source_urls": [
+   "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html",
+   "https://12315.vip/index.php?a=www_12315_vip_company_show&c=index&id=6690575&m=site",
+   "https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%82%B2%E9%A5%B0%E6%9C%8D%E9%A5%B0%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/3187458"
+  ]
+ },
+ "location": {
+  "province": "Shandong",
+  "city": "Feicheng (Tai'an)",
+  "factory_addresses": [
+   "Aoshi Industrial Park, No. 3 Industrial Road, Feicheng High-tech Development Zone, Feicheng, Shandong 271600"
+  ],
+  "industrial_cluster": "Tai'an / Feicheng, Shandong (not one of the main garment clusters)",
+  "plant_area": "22,619 m2 factory area (Made-in-China, SGS-verified profile); profile text says about 15,000 m2 of workshops",
+  "other_sites": [],
+  "address_note": "The registered address (Feicheng High-tech Zone) matches the factory address in the Aoshi Industrial Park, so there is no office-only trader risk. The parent group 山东傲饰集团有限公司 is a separate registered company in the same city."
+ },
+ "capacity": {
+  "workforce": "461 employees (Made-in-China profile verified by SGS). Its own profile text says 1,500+ workers, a 2023 Feicheng government job fair notice (search snippet; page did not load) and a 2015 forum post say about 1,200. The figures conflict.",
+  "equipment": "6 production lines (4 for suits, 2 for shirts and coats); automatic cutting, buttonhole, pocket, collar, sleeve and shoulder pressing machines, embroidery, metal detector (Made-in-China). A 2015 post lists 4 jacket lines and 3 trouser lines.",
+  "monthly_output": "Annual output value US$6-10 million (Made-in-China); no unit figure published",
+  "moq": "500 pcs (Made-in-China)",
+  "lead_time": "About one month (Made-in-China)",
+  "main_products": [
+   "Men's and ladies' suits and blazers",
+   "Uniforms and workwear",
+   "School uniforms",
+   "Coats",
+   "Shirts and shirt dresses",
+   "Trousers"
+  ],
+  "customers": [
+   "ZARA, Mango, Arcadia (self-reported on Made-in-China)",
+   "TOPMAN, NEXT, MOSS BROS - UK (self-reported on Made-in-China)",
+   "C&A, JCPenney, Sears, Skopes (self-reported in a 2015 forum post)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "BSCI (image listing on Made-in-China, no details)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html"
+   },
+   {
+    "name": "ISO quality certification (mentioned in 2015 forum post; Baidu Baike snippet says ISO 9002 in 2000)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://bbs.fobshanghai.com/thread-6112772-1-1.html"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "SGS supplier audit, report No. QIP-ASR245337 (date not shown); SGS verified business type Manufacturer/Factory, 461 employees, 22,619 m2 and production data",
+    "source_url": "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html",
+    "verified": true
+   }
+  ],
+  "notes": "The SGS audit on Made-in-China is the strongest evidence of an own factory. Certificate names, numbers and dates are not shown, so BSCI and ISO could not be checked in any database. Brand customers are self-reported."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "全球纺织网 服装加工网 factory listing: https://fzjg.tnc.com.cn/factory/detail-qfc-31102_card.html",
+   "FOB Shanghai business directory: https://bbs.fobshanghai.com/company/china/1m68y748v8j4h74.html",
+   "Expodat directory: https://expodat.com/en/companies/company/145666-shandong-aoshi-garments-co-ltd.html"
+  ],
+  "news": [
+   {
+    "title": "Tai'an commerce bureau booth list, 137th Canton Fair (Phase 3, men's and women's wear)",
+    "url": "https://swj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=1499fdb52193435b922b90ef59d53aed.pdf"
+   },
+   {
+    "title": "FOB Shanghai forum post: Shandong Aoshi, 1,200-worker suit factory (Nov 2015)",
+    "url": "https://bbs.fobshanghai.com/thread-6112772-1-1.html"
+   },
+   {
+    "title": "Feicheng government 2023 job fair notice listing Aoshi (search snippet; page did not load)",
+    "url": "http://www.feicheng.gov.cn/art/2023/2/17/art_245075_10325054.html?xxgkhide=1"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "North America",
+   "Eastern Europe",
+   "Southeast Asia",
+   "Africa",
+   "Oceania",
+   "Middle East",
+   "East Asia",
+   "USA",
+   "Europe",
+   "Australia"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Middle East listed among main markets on its Made-in-China profile (no share or customers given)",
+    "source_url": "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html"
+   },
+   {
+    "signal": "Made-in-China product listings name Europe, the Middle East and Africa as main markets",
+    "source_url": "https://aoshi-garment.en.made-in-china.com/product/jKvmshSuwdrV/China-Wholesale-Chinese-Custom-Work-Clothes.html"
+   },
+   {
+    "signal": "Uniforms, workwear and suits are relevant for Saudi corporate and government uniform buyers",
+    "source_url": "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html"
+   }
+  ],
+  "notes": "Only a self-declared Middle East market. No named Saudi or GCC customers, SABER experience, Arab-market products, Arabic site or Gulf trade fairs found. Its profile text names only the USA, Europe, Australia and Africa."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "sales06@aoshi-group.com",
+    "label": "sales (third-party directory Expodat; undated)",
+    "source_url": "https://expodat.com/en/companies/company/145666-shandong-aoshi-garments-co-ltd.html"
+   },
+   {
+    "value": "aresds@aoshids.com",
+    "label": "sales contact 'Ares' (search snippet of old sd-aoshi.com contact page; the site no longer shows company content, so unverified)",
+    "source_url": "http://www.sd-aoshi.com/contact_us.html"
+   }
+  ],
+  "phones": [
+   {
+    "value": "18264829517",
+    "label": "mobile (FOB Shanghai directory; undated)",
+    "source_url": "https://bbs.fobshanghai.com/company/china/1m68y748v8j4h74.html"
+   },
+   {
+    "value": "+6618105483588",
+    "label": "as listed on Expodat; the country code looks wrong, possibly +86 181 0548 3588 (unverified)",
+    "source_url": "https://expodat.com/en/companies/company/145666-shandong-aoshi-garments-co-ltd.html"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": null,
+  "b2b_profiles": [
+   "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html",
+   "https://sdaoshi.en.alibaba.com/"
+  ],
+  "people": [
+   {
+    "name": "Ms. Aoshi",
+    "title": "Sales Manager, Sales Department (Made-in-China contact name)",
+    "source_url": "https://aoshi-garment.en.made-in-china.com/contact-info.html"
+   },
+   {
+    "name": "李宁 (Mr. Li Ning)",
+    "title": "Contact person (title not stated)",
+    "source_url": "https://fzjg.tnc.com.cn/factory/detail-qfc-31102_card.html"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 26,
+  "quality": 17,
+  "ksa_export": 13,
+  "scale": 8,
+  "contactability": 4
+ },
+ "summary": "Shandong Aoshi Garments is a long-running suit and uniform factory in Feicheng, Shandong. It was registered in 2002 and grew out of a county clothing factory from the 1950s. SGS has audited it as a manufacturer, with 461 employees, a 22,619 m2 plant and 6 lines (4 for suits). It makes men's and ladies' suits, blazers, coats, shirts, uniforms and workwear, with a 500-piece MOQ and about one month lead time. It lists the Middle East as a main market but shows no direct Saudi proof, and it is hard to reach directly.",
+ "strengths": [
+  "Own factory confirmed by an SGS audit on Made-in-China (report QIP-ASR245337)",
+  "Registered address matches the factory address; manufacturing is in its business scope",
+  "Product mix (suits, uniforms, workwear, shirts) fits Saudi corporate and uniform demand",
+  "Claims European brand customers (ZARA, Mango, NEXT, MOSS BROS)",
+  "Exhibited at the 137th Canton Fair (2025)"
+ ],
+ "risks": [
+  "Headcount conflicts: 461 (SGS) vs 1,200-1,500 (self-reported)",
+  "Its old website sd-aoshi.com no longer shows company content, so there is no working company website",
+  "No company email or phone on its own channels; contacts come from undated third-party directories",
+  "Registered capital figures differ between sources; insured employees not found",
+  "A related company invested by Aoshi was reportedly on the dishonest-debtor list (unverified)",
+  "Middle East market is claimed only; no KSA proof"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Made-in-China company profile - Shandong Aoshi Garments (SGS audited)",
+   "url": "https://aoshi-garment.en.made-in-china.com/company-SHANDONG-AOSHI-GARMENTS-CO-LTD-.html"
+  },
+  {
+   "title": "Made-in-China contact page",
+   "url": "https://aoshi-garment.en.made-in-china.com/contact-info.html"
+  },
+  {
+   "title": "Made-in-China product listing (markets)",
+   "url": "https://aoshi-garment.en.made-in-china.com/product/jKvmshSuwdrV/China-Wholesale-Chinese-Custom-Work-Clothes.html"
+  },
+  {
+   "title": "Tai'an commerce bureau 137th Canton Fair booth list",
+   "url": "https://swj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=1499fdb52193435b922b90ef59d53aed.pdf"
+  },
+  {
+   "title": "12315.vip credit rating page (search snippet: credit code, scope)",
+   "url": "https://12315.vip/index.php?a=www_12315_vip_company_show&c=index&id=6690575&m=site"
+  },
+  {
+   "title": "Baidu Baike entry (search snippet only, not opened)",
+   "url": "https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%82%B2%E9%A5%B0%E6%9C%8D%E9%A5%B0%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/3187458"
+  },
+  {
+   "title": "Qichacha - Shandong Aoshi Group (search snippet only)",
+   "url": "https://www.qcc.com/firm/0469e68ad84a108b6776496a5e5c69e7.html"
+  },
+  {
+   "title": "FOB Shanghai forum post (2015)",
+   "url": "https://bbs.fobshanghai.com/thread-6112772-1-1.html"
+  },
+  {
+   "title": "FOB Shanghai business directory",
+   "url": "https://bbs.fobshanghai.com/company/china/1m68y748v8j4h74.html"
+  },
+  {
+   "title": "Expodat directory entry",
+   "url": "https://expodat.com/en/companies/company/145666-shandong-aoshi-garments-co-ltd.html"
+  },
+  {
+   "title": "全球纺织网 服装加工网 factory listing",
+   "url": "https://fzjg.tnc.com.cn/factory/detail-qfc-31102_card.html"
+  },
+  {
+   "title": "Feicheng government 2023 job fair notice",
+   "url": "http://www.feicheng.gov.cn/art/2023/2/17/art_245075_10325054.html?xxgkhide=1"
+  },
+  {
+   "title": "Alibaba store (listed by Layer 1; page did not load)",
+   "url": "https://sdaoshi.en.alibaba.com/"
+  }
+ ]
+}
