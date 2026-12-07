@@ -1,0 +1,288 @@
+{
+ "id": "F12",
+ "name_en": "Zhejiang Province Changxing Silk Co., Ltd.",
+ "name_cn": "浙江省长兴丝绸有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "1997-06-17",
+  "registered_capital": "RMB 36 million (paid-in RMB 36 million)",
+  "company_type": "Limited liability company (natural-person invested or controlled) / 有限责任公司(自然人投资或控股)",
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": "小茆桥, 李家巷镇, 长兴县, 湖州市, 浙江 (Xiaomaoqiao, Lijiaxiang Town, Changxing County, Huzhou, Zhejiang)",
+  "status": "存续 (active)",
+  "credit_code": "91330522704463687G",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.huaxiataike.com/company/LM0egR4VDc5f40BfL68.html",
+   "https://baike.baidu.com/item/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/3917832",
+   "http://www.cxsilk.com/about.html"
+  ]
+ },
+ "location": {
+  "province": "Zhejiang",
+  "city": "Huzhou (Changxing County, Lijiaxiang Town)",
+  "factory_addresses": [
+   "Xiaomao Bridge (小茆桥), Lijiaxiang Town, Changxing County, Huzhou, Zhejiang (HQ and mill; same address on own site and Made-in-China)"
+  ],
+  "industrial_cluster": "Changxing (Huzhou) polyester filament weaving cluster, water-jet looms",
+  "plant_area": null,
+  "other_sites": [
+   "Sales branches in Mexico, Chile, Ecuador and Colombia (own website)",
+   "3 wholly-owned subsidiaries, 2 of them overseas (own website)"
+  ],
+  "address_note": "The registered address and the factory address are the same place in Lijiaxiang Town. It is a production site, not an office-only address. Registry facts come from a third-party registry site (seen in search results; the page returned an error when opened) and were not checked on the official registry."
+ },
+ "capacity": {
+  "workforce": "339 employees in 2024 (Baidu Baike, via search results; not insured-staff data)",
+  "equipment": "1,000+ textile machines on woven and knit lines; a new workshop with 416 water-jet looms opened in 2018; Karl Mayer warp-knitting machines (own news)",
+  "monthly_output": "About 13 million m woven per month (self-reported 160 million m woven + 25,000 t knit per year). A 2023 profile said 220 million m woven + 15,000 t knit.",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "100% polyester mini matt",
+   "satin / charmeuse",
+   "taffeta",
+   "pongee",
+   "micro peach",
+   "poly bright dazzle",
+   "polycord",
+   "lining fabrics",
+   "knit: super poly, tricot brush, short velvet, net fabric (warp knit)"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://sourcing.hktdc.com/zh-Hans/Supplier-Store/Home/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1X07P1DK"
+   },
+   {
+    "name": "ISO 14001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://sourcing.hktdc.com/zh-Hans/Supplier-Store/Home/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1X07P1DK"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Four-star green factory title (2021), reported on the company's own site",
+    "source_url": "http://www.cxsilk.com/news/3/",
+    "verified": false
+   },
+   {
+    "signal": "Zhejiang Export Famous Brand 2022-2024 and 2025-2027; Changxing County government quality award 2018 (own site)",
+    "source_url": "http://www.cxsilk.com/news/3/",
+    "verified": false
+   }
+  ],
+  "notes": "No OEKO-TEX, GRS or GOTS certificate was found in search. The OEKO-TEX and Textile Exchange databases could not be checked by name. No SGS, BV, TUV or Intertek audit report was found. ISO certificates are listed only on the HKTDC profile (self-reported, last updated 2020)."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.cxsilk.com",
+  "store_1688": null,
+  "wechat_official_account": "Advertised on the website as a QR code (account name not shown)",
+  "other_platforms": [
+   "English site http://en.cxsilk.com",
+   "Spanish site http://es.cxsilk.com",
+   "https://www.made-in-china.com/showroom/silkjack/",
+   "https://sourcing.hktdc.com/zh-Hans/Supplier-Store/Home/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1X07P1DK",
+   "https://bbs.fobshanghai.com/company/q1603b61q20mx32.html"
+  ],
+  "news": [
+   {
+    "title": "日均节水达3000余吨 (416 new water-jet looms, own news, 2018)",
+    "url": "http://www.cxsilk.com/news/3/"
+   },
+   {
+    "title": "Changxing adds 6 provincial cross-border e-commerce export brands (CCPIT Zhejiang, 2024)",
+    "url": "https://www.ccpitzj.gov.cn/art/2024/3/20/art_1229557693_43650.html"
+   },
+   {
+    "title": "Intertextile Shanghai Apparel Fabrics Spring 2026 exhibitor list: booth 7.2-G59",
+    "url": "https://intertextile-shanghai-apparel-fabrics-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_apparel_fabrics_spring/downloads/itsas26/ITSAS26-Exhibitor_List.pdf"
+   },
+   {
+    "title": "Huzhou 137th Canton Fair booth allocation list",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3648/site/attach/-1/2503051415361238839.pdf"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "Latin America (Mexico, Colombia, Chile, Ecuador)",
+   "USA",
+   "Europe (claimed)",
+   "Middle East (claimed in Baidu Baike only)",
+   "Africa (claimed in Baidu Baike only)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Own sales branches in Mexico, Chile, Ecuador and Colombia",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "signal": "Customs data: 411 US import shipments and 476 South American shipments (for example Colombia, Dec 2025); no Saudi shipments shown",
+    "source_url": "https://panjiva.com/Zhejiang-Province-Changxing-Silk-Co-Ltd/1759070"
+   },
+   {
+    "signal": "Baidu Baike (seen in search results only) says products sell to South America, Europe, the Middle East and Africa, with exports over 90% of output",
+    "source_url": "https://baike.baidu.com/item/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/3917832"
+   },
+   {
+    "signal": "Its satin and mini matt fabrics are types used for abaya and lining, but no Arab-market product line is named",
+    "source_url": "https://www.made-in-china.com/showroom/silkjack/"
+   }
+  ],
+  "notes": "Exports are clearly focused on Latin America. The only Middle East mention is an encyclopedia entry that could not be opened. No Saudi customers, SABER experience, Arabic site or GCC fairs were found."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "cxsilk@cxsilk.com",
+    "label": "general (third-party customs directory; not shown on own site)",
+    "source_url": "https://panjiva.com/Zhejiang-Province-Changxing-Silk-Co-Ltd/1759070"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 572 6601077",
+    "label": "HQ service hotline",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "value": "+86 572 6601308",
+    "label": "HQ",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "value": "+86 572 6061578",
+    "label": "HQ",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "value": "+86 572 6060088",
+    "label": "HQ",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "value": "+55 18301204",
+    "label": "Mexico branch (as printed on site)",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   },
+   {
+    "value": "+57 3176379959",
+    "label": "Colombia branch",
+    "source_url": "http://www.cxsilk.com/contact.html"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "http://www.cxsilk.com",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/silkjack/",
+   "https://sourcing.hktdc.com/zh-Hans/Supplier-Store/Home/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1X07P1DK",
+   "https://bbs.fobshanghai.com/company/q1603b61q20mx32.html",
+   "https://www.exporthub.com/zhejiang-province-changxing-silk-co-ltd/"
+  ],
+  "people": [
+   {
+    "name": "Jack",
+    "title": "Export department (Made-in-China contact)",
+    "source_url": "https://www.made-in-china.com/showroom/silkjack/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 22,
+  "quality": 8,
+  "ksa_export": 10,
+  "scale": 10,
+  "contactability": 7
+ },
+ "summary": "Zhejiang Province Changxing Silk is a polyester fabric mill founded in 1997 in Lijiaxiang, Changxing (Huzhou, Zhejiang). It has registered capital of RMB 36 million and about 339 staff. It runs woven and warp-knit lines with 1,000+ machines, including 416 water-jet looms, and claims 160 million m of woven fabric a year. Its main woven lines are mini matt, satin, taffeta and pongee, but it also has a large warp-knit line. It exports mostly to Latin America through its own branches. There is no direct Saudi or GCC evidence.",
+ "strengths": [
+  "Large own mill: 416 water-jet looms and 1,000+ machines",
+  "Long-established (1997) with RMB 36M capital; registered and factory address are the same",
+  "Active exhibitor: Canton Fair 137th, Intertextile Shanghai Spring 2026",
+  "Woven polyester satin and mini matt suit abaya and lining use",
+  "Experienced exporter with overseas branches and customs-data history"
+ ],
+ "risks": [
+  "Mixed knit/woven: 25,000 t a year of knit fabric is a large share; customs data list woven HS 54 first and knit HS 60 second",
+  "No verified certificates or third-party audits found",
+  "No Middle East or KSA trade evidence; exports focus on Latin America",
+  "No company email on its own site; no WeChat or WhatsApp published"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Company website (home)",
+   "url": "http://www.cxsilk.com/"
+  },
+  {
+   "title": "Company website - About us",
+   "url": "http://www.cxsilk.com/about.html"
+  },
+  {
+   "title": "Company website - Contact",
+   "url": "http://www.cxsilk.com/contact.html"
+  },
+  {
+   "title": "Company news list (looms, Karl Mayer, awards)",
+   "url": "http://www.cxsilk.com/news/3/"
+  },
+  {
+   "title": "Company profile 2023 (own news)",
+   "url": "http://www.cxsilk.com/news/39.html"
+  },
+  {
+   "title": "English website",
+   "url": "http://en.cxsilk.com/"
+  },
+  {
+   "title": "Made-in-China showroom",
+   "url": "https://www.made-in-china.com/showroom/silkjack/"
+  },
+  {
+   "title": "HKTDC supplier store",
+   "url": "https://sourcing.hktdc.com/zh-Hans/Supplier-Store/Home/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1X07P1DK"
+  },
+  {
+   "title": "FOB Business Directory profile",
+   "url": "https://bbs.fobshanghai.com/company/q1603b61q20mx32.html"
+  },
+  {
+   "title": "Huaxia Taike registry page (seen in search results)",
+   "url": "https://www.huaxiataike.com/company/LM0egR4VDc5f40BfL68.html"
+  },
+  {
+   "title": "Baidu Baike entry (seen in search results only)",
+   "url": "https://baike.baidu.com/item/%E6%B5%99%E6%B1%9F%E7%9C%81%E9%95%BF%E5%85%B4%E4%B8%9D%E7%BB%B8%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/3917832"
+  },
+  {
+   "title": "Panjiva customs-data profile",
+   "url": "https://panjiva.com/Zhejiang-Province-Changxing-Silk-Co-Ltd/1759070"
+  },
+  {
+   "title": "Intertextile Shanghai Spring 2026 exhibitor list",
+   "url": "https://intertextile-shanghai-apparel-fabrics-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_apparel_fabrics_spring/downloads/itsas26/ITSAS26-Exhibitor_List.pdf"
+  },
+  {
+   "title": "Huzhou 137th Canton Fair booth list",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3648/site/attach/-1/2503051415361238839.pdf"
+  },
+  {
+   "title": "CCPIT Zhejiang: Changxing cross-border e-commerce brands (2024)",
+   "url": "https://www.ccpitzj.gov.cn/art/2024/3/20/art_1229557693_43650.html"
+  }
+ ]
+}
