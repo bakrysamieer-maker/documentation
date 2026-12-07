@@ -1,0 +1,229 @@
+{
+ "id": "F08",
+ "name_en": "Shenze County Shengda Textile Co., Ltd.",
+ "name_cn": "深泽县盛达纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2004-05-13",
+  "registered_capital": "RMB 5 million",
+  "company_type": "Limited liability company (有限责任公司)",
+  "production_in_scope": true,
+  "insured_employees": "10 (2024 registry data, per Baidu Baike search snippet; not opened)",
+  "registered_address": null,
+  "status": "存续 (active)",
+  "credit_code": "91130128762075076T",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.izhanchi.com/company-detail/100938969",
+   "https://baike.baidu.com/item/%E6%B7%B1%E6%B3%BD%E5%8E%BF%E7%9B%9B%E8%BE%BE%E7%BA%BA%E7%BB%87%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1299994",
+   "https://sthjj.sjz.gov.cn/site001/upload/attach/o_1ik11opj95cg3b1u1q1gdh1taa.pdf"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (Shenze County)",
+  "factory_addresses": [
+   "Yongji Industrial Zone, Zhaoba, Shenze County, Shijiazhuang, Hebei (深泽县赵八永济工业区)"
+  ],
+  "industrial_cluster": "Shijiazhuang cotton/poly-cotton weaving belt (Shenze County)",
+  "plant_area": "Self-reported 37,000-50,000 m2 (sources differ)",
+  "other_sites": [
+   "河北宏博纺织有限公司 lists the same Yongji Industrial Zone address and a contact named 崔业 on sinotex.cn – likely a related company; relationship not confirmed"
+  ],
+  "address_note": "The published factory is in a county industrial zone, not an office address. Shijiazhuang environmental bureau 2025 enforcement lists (seen in search results; page blocked by a security check) name the company under the same credit code with industry 'cotton and chemical-fibre textile processing'. Full registered address not seen."
+ },
+ "capacity": {
+  "workforce": "Self-reported 301-500 (B2B profile) or 100-500 (job site); only 10 insured employees in 2024 registry data – large gap",
+  "equipment": "Self-reported and inconsistent: 500 shuttle, 235 rapier and 96 air-jet looms (own site, MIC); 456 shuttle, 96 Tsudakoma air-jet and 402 rapier (Tendata profile); 400 looms (own site, other section)",
+  "monthly_output": "Self-reported 15-30 million yards/year (about 1.2-2.5 million yards a month)",
+  "moq": "3,000-5,000 m per item",
+  "lead_time": null,
+  "main_products": [
+   "TC 65/35, 80/20 and 90/10 shirting and poplin",
+   "CVC and 100% cotton fabrics",
+   "TR (poly-viscose) fabric",
+   "Spun polyester thobe fabric",
+   "Workwear and uniform twill/canvas, ripstop",
+   "Pocketing and lining fabric",
+   "Grey fabric; also some bed-sheet fabric and African wax prints"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9000/9001 quality management (claimed)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.made-in-china.com/showroom/4270a38d75dbdc10/"
+   },
+   {
+    "name": "AAA credit enterprise (local credit rating, claimed)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.tendata.com/en/supplier/shenze-county-shengda-textile-co-CHNN054e3c695157ee99c66fa844d93414f5.html"
+   }
+  ],
+  "audits": [],
+  "notes": "No OEKO-TEX, GOTS or GRS claim found for this company, so no database check was possible. No SGS/BV/TÜV/Intertek audit found; the made-in-china.com showroom shows no audit report."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://shengda.sinotex.cn/",
+   "https://szsdtex.en.alibaba.com/"
+  ],
+  "news": []
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Europe",
+   "Africa",
+   "South Asia",
+   "South America",
+   "Japan/Korea",
+   "Southeast Asia"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Website sells 'High-Quality Saudi Market Muslim Men Robe Fabric', 'Dubai Golden Stamping Thobe Fabric' and spun-polyester thobe fabric",
+    "source_url": "https://www.hbsdtex.com/"
+   },
+   {
+    "signal": "Made-in-China showroom lists thobe and Arabian thobe fabrics",
+    "source_url": "https://www.made-in-china.com/showroom/4270a38d75dbdc10/"
+   },
+   {
+    "signal": "Claims its own import/export rights (自营进出口权), Tianjin port of shipment",
+    "source_url": "https://www.tendata.com/en/supplier/shenze-county-shengda-textile-co-CHNN054e3c695157ee99c66fa844d93414f5.html"
+   }
+  ],
+  "notes": "Arab-market thobe fabrics are on offer, but no Saudi customer, SABER record, Gulf fair or customs data to KSA was found. Stated export markets do not include the Middle East."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "eric@hbsdtex.com",
+    "label": "sales",
+    "source_url": "https://www.hbsdtex.com/contact"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 311 83071665",
+    "label": "company phone",
+    "source_url": "https://www.hbsdtex.com/contact"
+   },
+   {
+    "value": "+86 311 83548999",
+    "label": "company phone (brochure)",
+    "source_url": "https://gosourcing365new.oss-cn-hongkong.aliyuncs.com/files/9h71N2dMn96qHJG6KtHrYnKxMENZmC9kJnDYfDtn.pdf"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [
+   {
+    "value": "+86 13710570606",
+    "label": "WhatsApp link on website – unconfirmed (Guangdong mobile prefix; site also contains template text from another company)",
+    "source_url": "https://www.hbsdtex.com/"
+   }
+  ],
+  "linkedin": [],
+  "website": "https://www.hbsdtex.com",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/4270a38d75dbdc10/",
+   "https://szsdtex.goldsupplier.com/about.html",
+   "https://szsdtex.en.alibaba.com/",
+   "https://shengda.sinotex.cn/"
+  ],
+  "people": [
+   {
+    "name": "Ye Cui (崔业)",
+    "title": "Company contact (title not given)",
+    "source_url": "https://www.hbsdtex.com/contact"
+   },
+   {
+    "name": "Lucy Yin",
+    "title": "Sales contact (title not given)",
+    "source_url": "https://www.made-in-china.com/showroom/4270a38d75dbdc10/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 18,
+  "quality": 8,
+  "ksa_export": 13,
+  "scale": 7,
+  "contactability": 8
+ },
+ "summary": "Shengda Textile is a weaving mill founded in 2004 in the Yongji Industrial Zone of Shenze County, Shijiazhuang. It makes TC, CVC, cotton, TR and spun-polyester woven fabrics for shirting, workwear, uniforms, pocketing and thobes, in grey and dyed form. Its registry scope includes fabric processing and a 2025 city environmental list names it as a textile processor, but loom counts (about 700-950) and staff are self-reported and only 10 insured employees show in 2024 data. It offers thobe fabrics aimed at Saudi and Dubai buyers, but no direct KSA sales proof was found.",
+ "strengths": [
+  "Real weaving site in a county industrial zone; production is in the registered scope",
+  "Shirting, workwear and thobe fabrics fit the KSA brief",
+  "Own import/export rights claimed; 137th Canton Fair exhibitor"
+ ],
+ "risks": [
+  "Only 10 insured employees in 2024 registry data versus 300-500 claimed",
+  "Loom counts and capacity differ between sources",
+  "Website is low quality with leftover text from another company; WhatsApp number unconfirmed",
+  "Some home-textile (bed-sheet) fabric in the range",
+  "No verified certificates or audits"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Shengda Textile – official website (home)",
+   "url": "https://www.hbsdtex.com/"
+  },
+  {
+   "title": "Shengda Textile – About Us",
+   "url": "https://www.hbsdtex.com/about-us"
+  },
+  {
+   "title": "Shengda Textile – Contact",
+   "url": "https://www.hbsdtex.com/contact"
+  },
+  {
+   "title": "SupplierGO/goldsupplier company profile",
+   "url": "https://szsdtex.goldsupplier.com/about.html"
+  },
+  {
+   "title": "Made-in-China showroom – Shenze County Shengda Textile",
+   "url": "https://www.made-in-china.com/showroom/4270a38d75dbdc10/"
+  },
+  {
+   "title": "易展翅 company page with registry data (from Tianyancha)",
+   "url": "https://www.izhanchi.com/company-detail/100938969"
+  },
+  {
+   "title": "Tendata supplier profile (Chinese company introduction)",
+   "url": "https://www.tendata.com/en/supplier/shenze-county-shengda-textile-co-CHNN054e3c695157ee99c66fa844d93414f5.html"
+  },
+  {
+   "title": "Company product brochure (PDF)",
+   "url": "https://gosourcing365new.oss-cn-hongkong.aliyuncs.com/files/9h71N2dMn96qHJG6KtHrYnKxMENZmC9kJnDYfDtn.pdf"
+  },
+  {
+   "title": "Baidu Baike entry (registry and insured-employee data seen in search snippet only; not opened)",
+   "url": "https://baike.baidu.com/item/%E6%B7%B1%E6%B3%BD%E5%8E%BF%E7%9B%9B%E8%BE%BE%E7%BA%BA%E7%BB%87%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1299994"
+  },
+  {
+   "title": "Shijiazhuang Ecology and Environment Bureau – 2025 enforcement positive list (seen in search results)",
+   "url": "https://sthjj.sjz.gov.cn/site001/upload/attach/o_1ik11opj95cg3b1u1q1gdh1taa.pdf"
+  },
+  {
+   "title": "sinotex.cn shop page at the same address (河北宏博纺织有限公司)",
+   "url": "https://www.sinotex.cn/Gmall/Fabric/?D=8640"
+  },
+  {
+   "title": "texnet.com.cn report on Shijiazhuang exhibitors at the 137th Canton Fair (from Layer 1)",
+   "url": "https://info.texnet.com.cn/detail-1028758.html"
+  }
+ ]
+}

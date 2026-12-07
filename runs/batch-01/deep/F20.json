@@ -1,0 +1,244 @@
+{
+ "id": "F20",
+ "name_en": "ZHINK Textile Co., Ltd. (Zhengkai Textile)",
+ "name_cn": "正凯纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2016-11-14 (registry); the group says its stretch-fabric weaving business started in Xiaoshan in 1992",
+  "registered_capital": "RMB 60 million",
+  "company_type": "Other limited liability company (wholly owned subsidiary of Zhejiang Zhengkai Group)",
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "浙江省杭州市萧山区靖江街道东桥村 (Dongqiao Village, Jingjiang Street, Xiaoshan, Hangzhou)",
+  "status": "存续 (active)",
+  "credit_code": "91330109MA2804MJ4J",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.huaxiataike.com/company/LcseiEAUCspY4klcJ64.html",
+   "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/345962e5404e41a6863dc1354203f289.pdf",
+   "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3397/site/attach/0/04cbc007935a4476a3e6f26a530802f1.pdf",
+   "https://www.zhink.cc/index/industry_brand/project/cat_id/16.html"
+  ]
+ },
+ "location": {
+  "province": "Zhejiang",
+  "city": "Hangzhou (Xiaoshan District, Jingjiang Street)",
+  "factory_addresses": [
+   "浙江省杭州市萧山区靖江街道申达路1528号 (1528 Shenda Road, Jingjiang Street, Xiaoshan, Hangzhou) - listed by the Hangzhou Ecology and Environment Bureau as a registered textile (industry 17) pollution-source site, valid 2025-2027"
+  ],
+  "industrial_cluster": "Xiaoshan, Hangzhou (next to the Shaoxing Keqiao fabric cluster)",
+  "plant_area": null,
+  "other_sites": [
+   "Sister companies in the same group: Zhejiang Zhengkai Chemical Fiber (1508 Shenda Road, Xiaoshan), Shandong Zhengkai New Materials and Shandong Fukai New Materials (yarn and recycled fibre, Zaozhuang, Shandong)",
+   "Group sales offices in Hangzhou (China Textile City), Foshan, Wujiang Shengze, Gaomi and South China (Shantou / Guangzhou)"
+  ],
+  "address_note": "Registered address (Dongqiao Village) and production site (1528 Shenda Road) are both in Jingjiang Street, Xiaoshan. A government environment list ties the company's credit code to the Shenda Road textile site, so this is a real production address, not an office."
+ },
+ "capacity": {
+  "workforce": null,
+  "equipment": "High-speed water-jet and air-jet looms for thin, high-density stretch fabrics (self-reported; no loom count on the current website). Holds a utility patent for an air-jet loom take-up mechanism.",
+  "monthly_output": null,
+  "moq": null,
+  "lead_time": "72-hour sampling for new developments at the Xiaoshan base (self-reported)",
+  "main_products": [
+   "Thin stretch women's-wear woven fabrics (cotton/lyocell mechanical stretch)",
+   "TR colour-spun stretch fabrics, plain and twill, 180-380 g/m2",
+   "Functional fabrics (cooling, anti-UV, water-repellent, anti-bacterial)",
+   "GRS recycled-polyester fabrics",
+   "Knitted fabrics (listed by the textile division as a separate line)"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "GRS (Global Recycled Standard)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.zhinktex.cc/sustainability/certifications/"
+   },
+   {
+    "name": "OEKO-TEX Standard 100",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.zhinktex.cc/sustainability/certifications/"
+   },
+   {
+    "name": "ISO 9001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.zhinktex.cc/news/1696723540462497794/"
+   },
+   {
+    "name": "ISO 14001 / ISO 45001",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.zhinktex.cc/sustainability/certifications/"
+   },
+   {
+    "name": "Higg (factory sustainability assessment)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.zhinktex.cc/sustainability/certifications/"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Zhejiang 'Specialised, Refined, Distinctive and Innovative' (专精特新) SME, 2023 first batch, per company news",
+    "source_url": "https://www.zhinktex.cc/news/1696723540462497794/",
+    "verified": false
+   },
+   {
+    "signal": "'China Chemical-Fibre Fashion Stretch Women's-wear Fabric Quality Production Base' title (2023), per company news",
+    "source_url": "https://www.zhinktex.cc/news/1696723540462497794/",
+    "verified": false
+   },
+   {
+    "signal": "Listed in Zhejiang 2023 AAA 'Honouring Contracts and Keeping Credit' enterprise list (government list)",
+    "source_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3397/site/attach/0/04cbc007935a4476a3e6f26a530802f1.pdf",
+    "verified": true
+   }
+  ],
+  "notes": "All product certificates (GRS, OEKO-TEX 100, ISO, Higg) are claimed on the company's own website, mostly at textile-division level (four companies), so it is unclear which entity holds each one. Not checked in the OEKO-TEX or Textile Exchange databases (no certificate numbers published). No third-party factory audit (SGS, BV, TUV, Intertek) found."
+ },
+ "chinese_web": {
+  "chinese_website": "https://www.zhinktex.cc",
+  "store_1688": null,
+  "wechat_official_account": "正凯纺织 (named in the website footer)",
+  "other_platforms": [
+   "Group website: https://www.zhink.cc"
+  ],
+  "news": [
+   {
+    "title": "捷报频传|正凯纺织获得多项荣誉 (company news, June 2023)",
+    "url": "https://www.zhinktex.cc/news/1696723540462497794/"
+   },
+   {
+    "title": "杭州市生态环境局正面清单企业增补汇总表 (Hangzhou environment bureau list naming the company)",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/345962e5404e41a6863dc1354203f289.pdf"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "Japan and South Korea",
+   "Europe and North America",
+   "Central Asia",
+   "30+ countries and regions (self-reported)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Division website lists export markets as Japan/Korea, Europe/America and Central Asia; no Middle East or GCC mentioned",
+    "source_url": "https://www.zhinktex.cc/about/"
+   },
+   {
+    "signal": "Allocated 2 booths in the textile raw materials and fabrics zone in the Hangzhou government's preliminary 136th Canton Fair booth plan (2024)",
+    "source_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2243/site/attach/0/3685b6b0a29441b0b9d049e7b7184455.pdf"
+   }
+  ],
+  "notes": "Exporter, but no Middle East, Saudi, SABER, Arab-market product or Gulf trade-fair signal was found. Products are fashion stretch women's-wear fabrics, not thobe or abaya fabrics."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "fzyx@zhink.cc",
+    "label": "Sales (Zhengkai Textile business email)",
+    "source_url": "https://www.zhinktex.cc/contact/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86-571-82996558",
+    "label": "Sales hotline (Zhengkai Textile)",
+    "source_url": "https://www.zhinktex.cc/contact/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.zhinktex.cc",
+  "b2b_profiles": [],
+  "people": []
+ },
+ "scores": {
+  "factory": 20,
+  "quality": 10,
+  "ksa_export": 6,
+  "scale": 5,
+  "contactability": 6
+ },
+ "summary": "Zhengkai Textile (ZHINK) is a wholly owned subsidiary of Zhejiang Zhengkai Group, weaving thin stretch women's-wear fabrics such as cotton/lyocell mechanical-stretch and TR colour-spun fabrics in Xiaoshan, Hangzhou. A Hangzhou environment bureau list confirms a registered textile production site at 1528 Shenda Road, and the group supplies its own fibre and yarn. Capacity, loom count and workforce are not published, and all certificates (GRS, OEKO-TEX 100, ISO, Higg) are self-reported at group-division level. Exports go to East Asia, Europe, America and Central Asia, with no Middle East or Saudi signal, so KSA readiness is weak.",
+ "strengths": [
+  "Real weaving site confirmed by a Hangzhou government environment list (textile industry, 1528 Shenda Road)",
+  "Vertically integrated group: own polyester fibre and yarn feeding the weaving mill",
+  "Focus on woven stretch and functional women's-wear fabrics, GRS recycled options",
+  "Provincial 'specialised and innovative' SME and AAA contract-credit listings"
+ ],
+ "risks": [
+  "No Middle East, GCC or Saudi export evidence",
+  "Capacity, loom count and workforce not published; scale unclear",
+  "Certificates only self-reported and claimed at division level, not tied to this entity",
+  "Textile division also sells knitted fabrics (mixed_knit_woven; woven appears to be the core of this company)",
+  "Registry facts come from aggregator sites; insured employee count not found",
+  "No WeChat ID, WhatsApp or named sales contact published"
+ ],
+ "recommendation": "low_priority",
+ "sources": [
+  {
+   "title": "正凯纺织 official website - About",
+   "url": "https://www.zhinktex.cc/about/"
+  },
+  {
+   "title": "正凯纺织 - Manufacturing (全链智造)",
+   "url": "https://www.zhinktex.cc/manufacturing/"
+  },
+  {
+   "title": "正凯纺织 - Fabric products",
+   "url": "https://www.zhinktex.cc/products/fabrics/"
+  },
+  {
+   "title": "正凯纺织 - Certifications",
+   "url": "https://www.zhinktex.cc/sustainability/certifications/"
+  },
+  {
+   "title": "正凯纺织 - Development history",
+   "url": "https://www.zhinktex.cc/about/history/"
+  },
+  {
+   "title": "正凯纺织 - Contact",
+   "url": "https://www.zhinktex.cc/contact/"
+  },
+  {
+   "title": "捷报频传|正凯纺织获得多项荣誉 (company news)",
+   "url": "https://www.zhinktex.cc/news/1696723540462497794/"
+  },
+  {
+   "title": "正凯集团 - Industry and brands: textile",
+   "url": "https://www.zhink.cc/index/industry_brand/project/cat_id/16.html"
+  },
+  {
+   "title": "正凯纺织有限公司信息 - 华夏泰科 (registry aggregator)",
+   "url": "https://www.huaxiataike.com/company/LcseiEAUCspY4klcJ64.html"
+  },
+  {
+   "title": "杭州市生态环境局正面清单企业增补(移出)汇总表",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/345962e5404e41a6863dc1354203f289.pdf"
+  },
+  {
+   "title": "2023年度浙江省AAA级守合同重信用公示企业名单",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3397/site/attach/0/04cbc007935a4476a3e6f26a530802f1.pdf"
+  },
+  {
+   "title": "Hangzhou preliminary 136th Canton Fair booth plan (Hangzhou government PDF)",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2243/site/attach/0/3685b6b0a29441b0b9d049e7b7184455.pdf"
+  },
+  {
+   "title": "正凯集团简介 2024 (group brochure PDF)",
+   "url": "https://jygl.dep.dlpu.edu.cn/attachment/dlpu/ueditor/file/20241108/2496_%E6%AD%A3%E5%87%AF%E9%9B%86%E5%9B%A2%E7%AE%80%E4%BB%8BH%20-%202024.3.pdf"
+  }
+ ]
+}

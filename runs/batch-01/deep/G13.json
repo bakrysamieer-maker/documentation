@@ -1,0 +1,212 @@
+{
+ "id": "G13",
+ "name_en": "Guangzhou Yongjia Garment Manufacturing Co., Ltd.",
+ "name_cn": "广州市永嘉制衣有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "1986 per the company website, or 2005 per a business directory (dayinmao.com). The registry date was not confirmed.",
+  "registered_capital": null,
+  "company_type": null,
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": null,
+  "status": null,
+  "credit_code": null,
+  "risk_findings": [],
+  "source_urls": [
+   "http://www.yong-jia.com/index.php?catid=15",
+   "http://www.dayinmao.com/qiye/mpgzsyjzyyxg.html"
+  ]
+ },
+ "location": {
+  "province": "Guangdong",
+  "city": "Guangzhou (Huadu District)",
+  "factory_addresses": [
+   "217 Tieshanhe Road, Sandong Avenue, Huadu District, Guangzhou (广州市花都区三东大道铁山河路217号), company website",
+   "Block 11, Meidong Industrial Park, 18 Tieshanhe Road, Huashan Town, Huadu District, Guangzhou (US customs records and FOB directory)"
+  ],
+  "industrial_cluster": "Huadu District, Guangzhou, a denim and jeans garment area (Xinhua / Huashan)",
+  "plant_area": "11,000 m² (company website) or about 118,000 sq ft (FOB directory). Both are self-reported.",
+  "other_sites": [
+   "Older shipment-data address: No. 71 Tiangui Road, Xinhua Town, Huadu (Panjiva)"
+  ],
+  "address_note": "The website and the US customs records both point to an industrial-park address on Tieshanhe Road in Huadu, which fits a production site. The registry address could not be checked: the Guangzhou credit portal blocked automated access, and no other registry page was found."
+ },
+ "capacity": {
+  "workforce": "500+ workers (company website and FOB directory, self-reported). A business directory lists 1-49 staff, which may be out of date.",
+  "equipment": "8 production lines (company website, self-reported)",
+  "monthly_output": "About 2 million garments a year, or about 170,000 a month (company website and FOB directory, self-reported)",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Denim jeans",
+   "Men's woven casual pants and shorts (cotton/polyester/spandex blends)",
+   "Corduroy and stretch-corduroy garments",
+   "Denim shorts, denim skirts and corduroy miniskirts",
+   "Jackets",
+   "Women's, men's, kids' and maternity lines (website categories)"
+  ],
+  "customers": [
+   "S3 Holding LLC, USA (consignee in US customs bills of lading)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "http://www.yong-jia.com/index.php?catid=15"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "HKTDC Sourcing 'Bronze verified supplier' badge, listed as Exporter and Manufacturer (supplier info last updated 17 Aug 2020). This is a business-registration check, not a factory audit.",
+    "source_url": "https://sourcing.hktdc.com/en/Supplier-Store/Home/Guangzhou-Yong-Jia-Garment-Mfg-Co-Ltd/1X082FK7",
+    "verified": true
+   },
+   {
+    "signal": "US customs data shows 945 bills of lading as shipper (Oct 2012 to Apr 2025) of men's woven pants and shorts. This shows a long export record under its own name.",
+    "source_url": "https://www.importinfo.com/guangzhou-yongjia-garment-manufacturing-co-ltd",
+    "verified": true
+   }
+  ],
+  "notes": "Only a self-reported ISO 9001 claim was found. No SGS, BV, TÜV or Intertek audit was found. The OEKO-TEX, GOTS and Textile Exchange databases were not checked because the company claims none of those. Customs records support that it is a long-running woven-bottoms exporter, but they do not prove it owns the factory."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.yong-jia.com/ (returned 503 / timed out on 2026-12-07; content seen only in search results)",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://sourcing.hktdc.com/en/Supplier-Store/Home/Guangzhou-Yong-Jia-Garment-Mfg-Co-Ltd/1X082FK7",
+   "https://bbs.fobshanghai.com/company/1770605qq1tf9m8.html",
+   "http://gzsyjzyyxg.dayinmao.com/"
+  ],
+  "news": []
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "USA / North America",
+   "Europe",
+   "Asia",
+   "Australia"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "The website says products are sold to 20+ countries in North America, Europe, Asia and Australia. No Middle East market is listed.",
+    "source_url": "http://www.yong-jia.com/index.php?catid=15"
+   },
+   {
+    "signal": "All 945 US customs bills of lading go to US ports. No Saudi Arabia or Middle East destinations appear. There were no shipments in the year to Apr 2025.",
+    "source_url": "https://www.importinfo.com/guangzhou-yongjia-garment-manufacturing-co-ltd"
+   },
+   {
+    "signal": "Listed in the Guangdong list of pilot companies for RMB settlement of goods exports, so it has its own export trade.",
+    "source_url": "http://www.jiangmen.gov.cn/zwgk/bggk/zfgb/zfgb2011d1q/sfbgswjxd/201105/W020171129574052110100.pdf"
+   },
+   {
+    "signal": "On the Guangzhou Commerce Bureau list for general booths at the 138th Canton Fair (Oct 2025), zone 男女装, 2 booths.",
+    "source_url": "http://sw.gz.gov.cn/attachment/7/7851/7851037/10369496.xlsx"
+   }
+  ],
+  "notes": "This is an established exporter, mainly of woven pants and shorts to US importers. No Saudi, GCC or Middle East customers, SABER experience, Arabic catalog or Gulf trade fairs were found."
+ },
+ "contacts": {
+  "emails": [],
+  "phones": [
+   {
+    "value": "+86 20 86780606",
+    "label": "general, company website (seen in search results; site down at time of check)",
+    "source_url": "http://www.yong-jia.com/"
+   },
+   {
+    "value": "+86 139 2623 8565",
+    "label": "mobile, FOB Shanghai business directory",
+    "source_url": "https://bbs.fobshanghai.com/company/1770605qq1tf9m8.html"
+   },
+   {
+    "value": "+86 20 86780612 (fax)",
+    "label": "fax, FOB Shanghai business directory",
+    "source_url": "https://bbs.fobshanghai.com/company/1770605qq1tf9m8.html"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "http://www.yong-jia.com/",
+  "b2b_profiles": [
+   "https://sourcing.hktdc.com/en/Supplier-Store/Home/Guangzhou-Yong-Jia-Garment-Mfg-Co-Ltd/1X082FK7",
+   "https://bbs.fobshanghai.com/company/1770605qq1tf9m8.html"
+  ],
+  "people": []
+ },
+ "scores": {
+  "factory": 14,
+  "quality": 8,
+  "ksa_export": 6,
+  "scale": 7,
+  "contactability": 4
+ },
+ "summary": "Guangzhou Yongjia Garment Manufacturing is a denim and casual-bottoms garment maker in Huadu District, Guangzhou. It makes jeans, woven casual pants and shorts, corduroy garments and denim skirts, mostly for US importers. US customs data shows about 945 shipments in its own name from 2012 to 2025. Its website claims 500+ workers, 8 lines, 11,000 m² and about 2 million pieces a year, but no audit or registry record was found to confirm this. No Middle East or Saudi exports were found, so KSA readiness is weak.",
+ "strengths": [
+  "Woven bottoms specialist (denim, twill, corduroy), confirmed by US customs product descriptions",
+  "Long export record: 945 US shipments in its own name, 2012-2025",
+  "Factory address in a Huadu industrial park, which fits a production site",
+  "On the 138th Canton Fair delegation list (Oct 2025), 2 booths"
+ ],
+ "risks": [
+  "Factory size and workforce are self-reported only, with no third-party audit. A directory lists 1-49 staff",
+  "Registry facts (capital, status, insured staff, scope) could not be checked",
+  "Website down at time of check, and HKTDC profile last updated in 2020",
+  "No US shipments recorded in the year to Apr 2025, so activity may be falling",
+  "No Middle East or KSA export evidence and no SABER experience",
+  "No usable email, WeChat or WhatsApp found. Phone and fax only"
+ ],
+ "recommendation": "low_priority",
+ "sources": [
+  {
+   "title": "Company website home (seen in search results; down on 2026-12-07)",
+   "url": "http://www.yong-jia.com/"
+  },
+  {
+   "title": "Company website: company profile (seen in search results)",
+   "url": "http://www.yong-jia.com/index.php?catid=15"
+  },
+  {
+   "title": "dayinmao.com directory entry",
+   "url": "http://www.dayinmao.com/qiye/mpgzsyjzyyxg.html"
+  },
+  {
+   "title": "HKTDC Sourcing supplier store",
+   "url": "https://sourcing.hktdc.com/en/Supplier-Store/Home/Guangzhou-Yong-Jia-Garment-Mfg-Co-Ltd/1X082FK7"
+  },
+  {
+   "title": "FOB Shanghai business directory entry",
+   "url": "https://bbs.fobshanghai.com/company/1770605qq1tf9m8.html"
+  },
+  {
+   "title": "ImportInfo US customs shipment profile",
+   "url": "https://www.importinfo.com/guangzhou-yongjia-garment-manufacturing-co-ltd"
+  },
+  {
+   "title": "Panjiva supplier page (older Xinhua Town address)",
+   "url": "https://panjiva.com/Guangzhou-Yongjia-Garment-Manufacturing-Co-Ltd/1112941"
+  },
+  {
+   "title": "Guangdong 2nd batch RMB export-settlement pilot company list",
+   "url": "http://www.jiangmen.gov.cn/zwgk/bggk/zfgb/zfgb2011d1q/sfbgswjxd/201105/W020171129574052110100.pdf"
+  },
+  {
+   "title": "Guangzhou Commerce Bureau 138th Canton Fair booth list",
+   "url": "http://sw.gz.gov.cn/attachment/7/7851/7851037/10369496.xlsx"
+  },
+  {
+   "title": "Guangzhou Commerce Bureau 138th Canton Fair notice",
+   "url": "http://sw.gz.gov.cn/ztzl/hzcj/gjh/138j/content/post_10369496.html"
+  }
+ ]
+}
