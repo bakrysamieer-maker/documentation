@@ -1,0 +1,249 @@
+{
+ "id": "F16",
+ "name_en": "Shijiazhuang Jiyu Textile Co., Ltd.",
+ "name_cn": "石家庄冀誉纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2013-10-23 (production started August 2014) - self-reported",
+  "registered_capital": "RMB 10 million (paid-in RMB 10 million) - self-reported",
+  "company_type": "Limited liability company (有限责任公司) - self-reported",
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": null,
+  "status": "Appears active (139th Canton Fair May 2026; solar project 2025; land purchase Dec 2024); official status not checked",
+  "credit_code": null,
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.textile-jy.com/about-us/",
+   "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202605/07/976b38ba-6e73-4eb1-814f-9aa1b4d243f6.html"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (Zhao County / 赵县)",
+  "factory_addresses": [
+   "Zhaoxian provincial-level industrial park, Zhao County, Shijiazhuang, Hebei (next to National Highway 308; full street address not published)"
+  ],
+  "industrial_cluster": "Zhao County textile cluster (Shijiazhuang, Hebei textile belt)",
+  "plant_area": "Not published. In Dec 2024 it bought a further 4,960 m2 industrial plot in Zhao County (planned floor area 12,399 m2).",
+  "other_sites": [],
+  "address_note": "The website gives only 'Zhao County, Shijiazhuang' and a provincial industrial park. The registered address and official registry details could not be checked because registry sites are not reachable from here. Third-party signals point to a real mill: a county-head visit (2022), a rooftop solar project on the factory (2025) and an industrial land purchase (2024)."
+ },
+ "capacity": {
+  "workforce": null,
+  "equipment": "60,000+ spindles; 120 Tsudakoma air-jet looms (100+ fully automatic); Savio autoconers, Uster testing, double-dip sizing machine (self-reported)",
+  "monthly_output": "About 1.25 million m of grey fabric and 580 t of yarn per month (self-reported 15 million m and 7,000 t a year). An older page said 20 million m fabric and 5,000 t yarn.",
+  "moq": "3,000 m (product pages)",
+  "lead_time": "Stock: 7-10 working days; custom weaving: 30-40 days",
+  "main_products": [
+   "T/C and CVC grey fabric: shirting, pocketing, workwear",
+   "finished workwear / uniform and school-uniform fabric",
+   "medical-wear fabric",
+   "100% polyester Arab robe (thobe) fabric",
+   "polyester and polyester-cotton yarns (large line)",
+   "bedding fabric (non-apparel)"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.textile-jy.com/"
+   },
+   {
+    "name": "ISO 14001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.textile-jy.com/"
+   },
+   {
+    "name": "ISO 45001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.textile-jy.com/"
+   },
+   {
+    "name": "GRS (claimed for 20% of yarn)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.textile-jy.com/grey-cloth/"
+   },
+   {
+    "name": "National high-tech enterprise; 17 national patents (claimed)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.textilesino.com/"
+   }
+  ],
+  "audits": [],
+  "notes": "All certificates are self-reported on the company website, with no certificate numbers. A web search found no matching GRS or OEKO-TEX record. The Textile Exchange and OEKO-TEX databases could not be searched directly. No third-party audit was found. The site claims BCI cotton and OEKO-TEX raw materials, but these are inputs, not the mill's own certificates. The site says 2.2 MW of rooftop solar, while the news report says 1.2 MW."
+ },
+ "chinese_web": {
+  "chinese_website": "https://www.textile-jy.com",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://www.textilesino.com/",
+   "https://www.ec21.com/product-details/CVC-55-45-50-50--11139178.html"
+  ],
+  "news": [
+   {
+    "title": "Shijiazhuang government: 100+ Shijiazhuang textile firms at the 139th Canton Fair; names Jiyu's new functional yarns and fabrics (2026-05-07)",
+    "url": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202605/07/976b38ba-6e73-4eb1-814f-9aa1b4d243f6.html"
+   },
+   {
+    "title": "County head Huang Xiaoyong visits Jiyu Textile (2022-03-15, reposted on own site)",
+    "url": "https://www.textile-jy.com/news/huang-xiaoyong-conducts-in-depth-research-at-key-enterprises-9.html"
+   },
+   {
+    "title": "Jiyu Textile 1.2 MW rooftop solar project connected to grid (2025)",
+    "url": "https://www.textile-jy.com/news/jiyu-textile-s-distributed-photovoltaic-power-generation-6.html"
+   },
+   {
+    "title": "Jiyu Textile wins Zhao County industrial land plot (2024-12)",
+    "url": "https://www.textile-jy.com/news/shijiazhuang-jiyu-textile-co-ltd-won-a-land-parcel-8.html"
+   },
+   {
+    "title": "Changshan Textile Group benchmarking exchange with Zhao County firms; mentions Jiyu GM (yrzx.net, seen in search results)",
+    "url": "http://www.yrzx.net/news/show.php?itemid=13053"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "South Korea",
+   "Europe",
+   "Americas",
+   "Southeast Asia"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Offers an 'Arab robe' (阿拉伯长袍) 100% polyester finished fabric, 170TC-230TC, 80-160 g, MOQ 3,000 m - an Arab-market thobe product",
+    "source_url": "https://www.textile-jy.com/finished-fabric/arabia-robes-26.html"
+   },
+   {
+    "signal": "Website lists export markets as South Korea, Europe, Americas and Southeast Asia (no Middle East)",
+    "source_url": "https://www.textile-jy.com/"
+   },
+   {
+    "signal": "Exhibited at the 139th Canton Fair (May 2026)",
+    "source_url": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202605/07/976b38ba-6e73-4eb1-814f-9aa1b4d243f6.html"
+   }
+  ],
+  "notes": "The only KSA-relevant signal is a dedicated thobe (Arab robe) fabric product. No Saudi customers, SABER experience, Arabic site or GCC fairs were found."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "sales@textilesino.com",
+    "label": "sales",
+    "source_url": "https://www.textile-jy.com/contact-us/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 138 3111 4666",
+    "label": "sales mobile",
+    "source_url": "https://www.textile-jy.com/contact-us/"
+   }
+  ],
+  "wechat": [
+   {
+    "value": "13831114666",
+    "label": "sales (same number as mobile)",
+    "source_url": "https://www.textile-jy.com/contact-us/"
+   }
+  ],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.textile-jy.com",
+  "b2b_profiles": [
+   "https://www.ec21.com/product-details/CVC-55-45-50-50--11139178.html"
+  ],
+  "people": []
+ },
+ "scores": {
+  "factory": 18,
+  "quality": 9,
+  "ksa_export": 13,
+  "scale": 8,
+  "contactability": 10
+ },
+ "summary": "Shijiazhuang Jiyu Textile is a spinning and weaving mill in Zhao County, Shijiazhuang (Hebei), founded in 2013. It reports RMB 10 million capital, 60,000+ spindles and about 120 Tsudakoma air-jet looms. It claims 15 million m of grey fabric and 7,000 t of yarn a year. Its woven range is T/C and CVC shirting, pocketing, workwear, school-uniform and medical fabric, plus a polyester thobe fabric. Local government reports and a rooftop solar project support a real factory. Export markets are Korea, Europe, the Americas and Southeast Asia, with no direct Saudi evidence.",
+ "strengths": [
+  "Integrated mill: spinning, sizing and air-jet weaving under one company",
+  "About 120 Tsudakoma air-jet looms; 15 million m grey fabric a year",
+  "Has a dedicated Arab robe (thobe) polyester fabric",
+  "Government-reported Canton Fair exhibitor (139th, 2026) and recognised local key enterprise",
+  "Direct sales email, mobile and WeChat published"
+ ],
+ "risks": [
+  "Yarn is a large share of the business; fabric range also includes bedding",
+  "Describes itself as 'production + trade'",
+  "All capacity and certificate claims are self-reported; some figures conflict between its sites",
+  "No registry, insured-staff or audit verification",
+  "No Middle East market history"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Company website (home)",
+   "url": "https://www.textile-jy.com/"
+  },
+  {
+   "title": "Company website - About us",
+   "url": "https://www.textile-jy.com/about-us/"
+  },
+  {
+   "title": "Company website - Contact",
+   "url": "https://www.textile-jy.com/contact-us/"
+  },
+  {
+   "title": "Grey cloth products and equipment",
+   "url": "https://www.textile-jy.com/grey-cloth/"
+  },
+  {
+   "title": "Finished fabric products",
+   "url": "https://www.textile-jy.com/finished-fabric/"
+  },
+  {
+   "title": "Arab robe fabric product page",
+   "url": "https://www.textile-jy.com/finished-fabric/arabia-robes-26.html"
+  },
+  {
+   "title": "Shirting grey cloth product page",
+   "url": "https://www.textile-jy.com/grey-cloth/pocketing-fabric-27.html"
+  },
+  {
+   "title": "News: industrial land purchase 2024",
+   "url": "https://www.textile-jy.com/news/shijiazhuang-jiyu-textile-co-ltd-won-a-land-parcel-8.html"
+  },
+  {
+   "title": "News: county head visit 2022",
+   "url": "https://www.textile-jy.com/news/huang-xiaoyong-conducts-in-depth-research-at-key-enterprises-9.html"
+  },
+  {
+   "title": "News: rooftop solar project 2025",
+   "url": "https://www.textile-jy.com/news/jiyu-textile-s-distributed-photovoltaic-power-generation-6.html"
+  },
+  {
+   "title": "English website (textilesino.com)",
+   "url": "https://www.textilesino.com/"
+  },
+  {
+   "title": "Shijiazhuang government report on 139th Canton Fair",
+   "url": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202605/07/976b38ba-6e73-4eb1-814f-9aa1b4d243f6.html"
+  },
+  {
+   "title": "EC21 listing (seen in search results; refused to load)",
+   "url": "https://www.ec21.com/product-details/CVC-55-45-50-50--11139178.html"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "F02",
+ "name_en": "Hebei Gaibo Textile Co., Ltd.",
+ "name_cn": "河北盖帛纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2015-05-04 (directory registry summaries). The company says the business began in 2003 as Zhao County Jinxiu Textile Industry Co., Ltd. and changed its name in 2015.",
+  "registered_capital": "Sources disagree: RMB 10 million (12580 directory) vs RMB 3 million (11467 directory); not checked in the official registry",
+  "company_type": "Limited liability company (natural-person invested or controlled); legal representative 刘亚萍, per 12580 directory summary",
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "赵县赵州镇苏村 (Sucun Village, Zhaozhou Town, Zhao County, Shijiazhuang), per NDRC cotton quota applicant lists",
+  "status": "Not confirmed in the official registry; it appears on the NDRC 2025 cotton import quota applicant list (published Nov 2024), which suggests it is operating",
+  "credit_code": "911301333202515462",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.ndrc.gov.cn/xwdt/tzgg/202308/P020230809573040674066.pdf",
+   "https://file.smejs.cn/group1/M00/05/02/rBIAAWTUU4SAOt8EAAVaEPqqUfI760.pdf",
+   "https://www.ndrc.gov.cn/hdjl/wsgsjdc/202411/P020241119412082961345.pdf",
+   "https://139411.hebei.12580.tv/",
+   "https://shijiazhuang.11467.com/zhaoxian/s110/"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (Zhao County)",
+  "factory_addresses": [
+   "Sucun Village, Zhaozhou Town, Zhao County, Shijiazhuang, Hebei (NDRC list; Made-in-China factory address 'SUCUN, ZHAOXIAN')",
+   "West of National Road 308, Sucun, Zhao County Industrial Zone, Shijiazhuang (sinotex profile)"
+  ],
+  "industrial_cluster": "Zhao County (Shijiazhuang) cotton spinning and weaving cluster",
+  "plant_area": null,
+  "other_sites": [
+   "Sales office: Room 2401, Block B, Zhongye Shengshi Square, Shijiazhuang (company website and Made-in-China)"
+  ],
+  "address_note": "The website and Made-in-China show a city office-tower address in Shijiazhuang, but the registered address and the factory address are both in Sucun Village, Zhao County, so the office is a sales office, not a trader-only setup. Self-reported: four own factories for spinning and weaving."
+ },
+ "capacity": {
+  "workforce": "Self-reported and inconsistent: 600+ workers (About page text) vs 300 employees (counter on same page); a directory summary gives about 20, which looks outdated.",
+  "equipment": "Self-reported: 300 air-jet looms and 120,000 ring spindles. Government-published data: 69,840 ring spindles and 2,122 t of cotton a year (NDRC 2023 cotton quota applicant list); the company's own timeline gives 70,000 spindles in 2021.",
+  "monthly_output": "Self-reported: 3 million m of fabric and 1,000 t of yarn per month.",
+  "moq": null,
+  "lead_time": "Self-reported: within 15 working days off season, about one month in peak season (Made-in-China); 7-15 days for robe fabric (company blog).",
+  "main_products": [
+   "TC and CVC shirting fabric",
+   "Cotton and TC workwear / uniform fabric",
+   "TR (polyester-viscose) suiting and shirting fabric",
+   "100% polyester spun robe / thobe fabric",
+   "TC pocketing fabric",
+   "Polyester voile",
+   "TC and CVC yarn"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "GRS",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.hbgbtextile.com/"
+   },
+   {
+    "name": "BCI",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.hbgbtextile.com/"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Listed by NDRC as a 2023 and 2025 cotton import quota applicant with 69,840 own ring spindles (government data, confirms a real spinning mill).",
+    "source_url": "https://file.smejs.cn/group1/M00/05/02/rBIAAWTUU4SAOt8EAAVaEPqqUfI760.pdf",
+    "verified": true
+   }
+  ],
+  "notes": "GRS and BCI are claimed on the company website; search-result summaries say Alibaba listings also mention OEKO-TEX and ISO 9001. No certificate numbers are published, and the Textile Exchange, BCI and OEKO-TEX databases could not be checked here, so none is verified. No third-party social or quality audit was found."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn (锦桥纺织网 profile with yarn price lists dated 12-07 and 2025-2026 trade show posts)"
+  ],
+  "news": [
+   {
+    "title": "texnet.com.cn report naming the company as a Shijiazhuang exhibitor at the 137th Canton Fair (Layer 1 source; page blocked by a security check on re-visit)",
+    "url": "https://info.texnet.com.cn/detail-1028758.html"
+   },
+   {
+    "title": "NDRC 2025 cotton import tariff quota applicant list",
+    "url": "https://www.ndrc.gov.cn/hdjl/wsgsjdc/202411/P020241119412082961345.pdf"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Middle East",
+   "GCC",
+   "Europe",
+   "Japan",
+   "Korea",
+   "North America",
+   "South America",
+   "Southeast Asia",
+   "Africa"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Sells 100% polyester spun robe fabric and markets it for Arabian robes, thobes and abayas, 'engineered for the Middle East' and the GCC market (company blog, Jan 2026).",
+    "source_url": "https://www.hbgbtextile.com/top-quality-100-polyester-arabian-robe-fabric--hebei-gaibo-textile"
+   },
+   {
+    "signal": "Showed thobe fabric at its booth 16.3E20, 140th Canton Fair Phase 3 (Oct-Nov 2026).",
+    "source_url": "https://www.hbgbtextile.com/canton-fair-2026-on-site-hebei-gaibo-textile-welcomes-global-textile-buyers-at-booth-16-3e20"
+   },
+   {
+    "signal": "Showed thobe fabric at Keqiao Textile Expo Autumn 2026, booth J152.",
+    "source_url": "https://www.hbgbtextile.com/hebei-gaibo-textile-connects-with-global-buyers-at-keqiao-textile-expo-2026-live-from-booth-j152"
+   },
+   {
+    "signal": "Made-in-China lists Mid East among main markets and says it has its own export licence (export since 2017).",
+    "source_url": "https://www.made-in-china.com/showroom/f587344ac8479a5f/"
+   },
+   {
+    "signal": "Company website has an Arabic version.",
+    "source_url": "https://www.hbgbtextile.com/ar/"
+   }
+  ],
+  "notes": "Clear Arab-market product (thobe and robe fabric) plus TR suiting and TC uniform fabric that suit KSA, an own export licence and an Arabic site. We found no named Saudi customer, SABER experience, Saudi or Dubai trade fair, or customs data, so the rating stays moderate."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "kelly@hbgbtextile.com",
+    "label": "sales (company website)",
+    "source_url": "https://www.hbgbtextile.com/contact-us"
+   },
+   {
+    "value": "15081118228@163.com",
+    "label": "sales department manager (sinotex profile)",
+    "source_url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86-13623213030",
+    "label": "sales (company website; also WhatsApp)",
+    "source_url": "https://www.hbgbtextile.com/contact-us"
+   },
+   {
+    "value": "+86-15081118228",
+    "label": "sales department manager mobile (sinotex)",
+    "source_url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+   },
+   {
+    "value": "+86-13831119585",
+    "label": "company phone (sinotex)",
+    "source_url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+   },
+   {
+    "value": "+86-311-84951381",
+    "label": "landline / fax (sinotex)",
+    "source_url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [
+   {
+    "value": "+86-13623213030",
+    "label": "sales",
+    "source_url": "https://www.hbgbtextile.com/contact-us"
+   }
+  ],
+  "linkedin": [],
+  "website": "https://www.hbgbtextile.com/",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/f587344ac8479a5f/",
+   "https://gaibo.en.alibaba.com/",
+   "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+  ],
+  "people": [
+   {
+    "name": "高庆飞 (Gao Qingfei)",
+    "title": "Manager, Sales Department (业务部经理)",
+    "source_url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+   },
+   {
+    "name": "Steven",
+    "title": "Operation Director",
+    "source_url": "https://www.hbgbtextile.com/top-quality-100-polyester-arabian-robe-fabric--hebei-gaibo-textile"
+   },
+   {
+    "name": "Monica",
+    "title": "Sales contact (Made-in-China)",
+    "source_url": "https://www.made-in-china.com/showroom/f587344ac8479a5f/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 24,
+  "quality": 9,
+  "ksa_export": 16,
+  "scale": 9,
+  "contactability": 9
+ },
+ "summary": "Hebei Gaibo Textile (河北盖帛纺织有限公司) is a spinning and weaving mill in Sucun Village, Zhao County, Shijiazhuang, with a sales office in Shijiazhuang city. It makes TC/CVC shirting, workwear and pocketing fabric, TR suiting, polyester voile, thobe/robe fabric and yarn. Government NDRC lists confirm about 70,000 own ring spindles; it claims 300 air-jet looms and 3 million m of fabric a month. It actively markets thobe and abaya fabric to the GCC, has its own export licence and exhibits at the Canton Fair, but no direct Saudi customer was found.",
+ "strengths": [
+  "Real spinning mill confirmed by NDRC cotton quota lists (69,840 ring spindles, 2023)",
+  "Integrated spinning and weaving; claims 300 air-jet looms",
+  "Products fit KSA: thobe/robe fabric, TR suiting, TC shirting and uniform fabric",
+  "Own export licence, Arabic website, Canton Fair Phase 3 exhibitor (140th, booth 16.3E20)",
+  "Direct email, phone and WhatsApp published, plus a named sales manager"
+ ],
+ "risks": [
+  "Self-reported figures conflict: 120,000 spindles claimed vs 69,840 on the government list; staff 300 vs 600",
+  "Registered capital differs between directories (RMB 10 million vs 3 million); official registry not checked",
+  "GRS, BCI and OEKO-TEX claims are unverified",
+  "No named Saudi or GCC customer and no SABER evidence",
+  "Website and Made-in-China show an office-tower address; factory address comes from registry and directory listings"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Hebei Gaibo website home page",
+   "url": "https://www.hbgbtextile.com/"
+  },
+  {
+   "title": "Hebei Gaibo About Us (history, equipment, staff)",
+   "url": "https://www.hbgbtextile.com/about-us"
+  },
+  {
+   "title": "Hebei Gaibo Contact Us",
+   "url": "https://www.hbgbtextile.com/contact-us"
+  },
+  {
+   "title": "Hebei Gaibo robe fabric products",
+   "url": "https://www.hbgbtextile.com/robe-fabric"
+  },
+  {
+   "title": "Hebei Gaibo blog: Arabian robe fabric for the GCC (Jan 2026)",
+   "url": "https://www.hbgbtextile.com/top-quality-100-polyester-arabian-robe-fabric--hebei-gaibo-textile"
+  },
+  {
+   "title": "Hebei Gaibo at Keqiao Textile Expo Autumn 2026",
+   "url": "https://www.hbgbtextile.com/hebei-gaibo-textile-connects-with-global-buyers-at-keqiao-textile-expo-2026-live-from-booth-j152"
+  },
+  {
+   "title": "Hebei Gaibo at the 140th Canton Fair, booth 16.3E20",
+   "url": "https://www.hbgbtextile.com/canton-fair-2026-on-site-hebei-gaibo-textile-welcomes-global-textile-buyers-at-booth-16-3e20"
+  },
+  {
+   "title": "Hebei Gaibo Arabic website",
+   "url": "https://www.hbgbtextile.com/ar/"
+  },
+  {
+   "title": "Made-in-China showroom: Hebei Gaibo Textile",
+   "url": "https://www.made-in-china.com/showroom/f587344ac8479a5f/"
+  },
+  {
+   "title": "Alibaba storefront: Hebei Gaibo Textile",
+   "url": "https://gaibo.en.alibaba.com/"
+  },
+  {
+   "title": "Sinotex (锦桥纺织网) profile: 河北盖帛纺织有限公司",
+   "url": "https://www.sinotex.cn/Website/Sale.asp?Did=40370&lm=Yarn"
+  },
+  {
+   "title": "NDRC 2023 cotton quota applicant list",
+   "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202308/P020230809573040674066.pdf"
+  },
+  {
+   "title": "NDRC 2023 cotton quota applicant list (mirror, read)",
+   "url": "https://file.smejs.cn/group1/M00/05/02/rBIAAWTUU4SAOt8EAAVaEPqqUfI760.pdf"
+  },
+  {
+   "title": "NDRC 2025 cotton quota applicant list",
+   "url": "https://www.ndrc.gov.cn/hdjl/wsgsjdc/202411/P020241119412082961345.pdf"
+  },
+  {
+   "title": "12580 directory registry summary (via search result)",
+   "url": "https://139411.hebei.12580.tv/"
+  },
+  {
+   "title": "11467 Zhao County textile directory (via search result)",
+   "url": "https://shijiazhuang.11467.com/zhaoxian/s110/"
+  },
+  {
+   "title": "texnet.com.cn 137th Canton Fair report",
+   "url": "https://info.texnet.com.cn/detail-1028758.html"
+  }
+ ]
+}
