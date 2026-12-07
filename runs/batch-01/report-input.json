@@ -1,0 +1,799 @@
+{
+ "stats": {
+  "candidates": 50,
+  "vetted": 50,
+  "passed_vetting": 21,
+  "rejected_in_vetting": {
+   "QUALITY_BAR_NOT_MET": 14,
+   "TRADING_COMPANY": 8,
+   "NO_FACTORY_EVIDENCE": 15,
+   "KNIT_SPECIALIST": 3,
+   "INSUFFICIENT_INFO": 8
+  },
+  "deep_dived": 21,
+  "confirmed": 20,
+  "overturned_in_deep_dive": [
+   "F07"
+  ]
+ },
+ "profiles": [
+  {
+   "id": "G01",
+   "name_en": "Hebei Loto Garment Co., Ltd.",
+   "segment": "garment",
+   "city": "Shijiazhuang (factories in Yuanshi County)",
+   "scores": {
+    "factory": 15,
+    "quality": 12,
+    "ksa_export": 6,
+    "scale": 7,
+    "contactability": 10
+   },
+   "total": 50,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Hebei Loto Garment is a Shijiazhuang-based outerwear maker, founded in 2001, that makes woven ski wear, down and insulated jackets, workwear and hunting wear. It says it runs its own factories in Yuanshi County, Hebei, with about 400 workers per factory and 9 lines, plus about 20 subcontractors and partner factories in Bangladesh and Africa. These claims are self-reported, and no Chinese registry record was found. US customs data shows direct shipments to outdoor brands such as Craft Sportswear and Killtec. There is no sign of Middle East or Saudi business, and its main products suit cold climates.",
+   "strengths": [
+    "Experienced woven outerwear and workwear maker (since 2001), exhibited at the 137th and 138th Canton Fair",
+    "US customs data shows direct shipments to known outdoor brands (2025)",
+    "Lists many sustainability and social certificates (BSCI, GRS, RDS, OEKO-TEX, SLCP)",
+    "Easy to reach: email, several phones and WhatsApp published"
+   ],
+   "risks": [
+    "Own-factory claim is self-reported only: the published address is an office tower, the factory has no street address, and no registry record was found",
+    "Chinese legal name not confirmed (河北乐拓服装有限公司 in Yuanshi is a possible but unproven match)",
+    "Relies heavily on subcontractors and partner factories (20 subcontractors, Bangladesh partner)",
+    "Worker, line and output figures conflict across its own pages",
+    "No Middle East or KSA export evidence; cold-weather product focus",
+    "Certificates are not verifiable (no numbers published)"
+   ],
+   "workforce": "400+ workers per own factory, 9 lines each (About Us, self-reported). The Our Factory page gives 400+ workers and 9 lines in total. EC21 says 350+ workers per factory. The 2024 second factory is built for 350+ workers and 8 hanging lines. Figures conflict.",
+   "certifications": [
+    "BSCI (amfori), shown as level B (self-reported)",
+    "GRS (Global Recycled Standard) (self-reported)",
+    "RDS (Responsible Down Standard) (self-reported)",
+    "OEKO-TEX Standard 100 (self-reported)",
+    "ISO 14001 (self-reported)",
+    "Higg FEM/FSLM (self-reported)"
+   ]
+  },
+  {
+   "id": "G02",
+   "name_en": "Shandong Aoshi Garments Co., Ltd.",
+   "segment": "garment",
+   "city": "Feicheng (Tai'an)",
+   "scores": {
+    "factory": 26,
+    "quality": 17,
+    "ksa_export": 13,
+    "scale": 8,
+    "contactability": 4
+   },
+   "total": 68,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Shandong Aoshi Garments is a long-running suit and uniform factory in Feicheng, Shandong. It was registered in 2002 and grew out of a county clothing factory from the 1950s. SGS has audited it as a manufacturer, with 461 employees, a 22,619 m2 plant and 6 lines (4 for suits). It makes men's and ladies' suits, blazers, coats, shirts, uniforms and workwear, with a 500-piece MOQ and about one month lead time. It lists the Middle East as a main market but shows no direct Saudi proof, and it is hard to reach directly.",
+   "strengths": [
+    "Own factory confirmed by an SGS audit on Made-in-China (report QIP-ASR245337)",
+    "Registered address matches the factory address; manufacturing is in its business scope",
+    "Product mix (suits, uniforms, workwear, shirts) fits Saudi corporate and uniform demand",
+    "Claims European brand customers (ZARA, Mango, NEXT, MOSS BROS)",
+    "Exhibited at the 137th Canton Fair (2025)"
+   ],
+   "risks": [
+    "Headcount conflicts: 461 (SGS) vs 1,200-1,500 (self-reported)",
+    "Its old website sd-aoshi.com no longer shows company content, so there is no working company website",
+    "No company email or phone on its own channels; contacts come from undated third-party directories",
+    "Registered capital figures differ between sources; insured employees not found",
+    "A related company invested by Aoshi was reportedly on the dishonest-debtor list (unverified)",
+    "Middle East market is claimed only; no KSA proof"
+   ],
+   "workforce": "461 employees (Made-in-China profile verified by SGS). Its own profile text says 1,500+ workers, a 2023 Feicheng government job fair notice (search snippet; page did not load) and a 2015 forum post say about 1,200. The figures conflict.",
+   "certifications": [
+    "BSCI (image listing on Made-in-China, no details) (self-reported)",
+    "ISO quality certification (mentioned in 2015 forum post; Baidu Baike snippet says ISO 9002 in 2000) (self-reported)"
+   ]
+  },
+  {
+   "id": "G03",
+   "name_en": "Beijing Dahua Tiantan Garment Co., Ltd.",
+   "segment": "garment",
+   "city": "Beijing (production in Fangshan District, Liangxiang)",
+   "scores": {
+    "factory": 23,
+    "quality": 13,
+    "ksa_export": 6,
+    "scale": 9,
+    "contactability": 6
+   },
+   "total": 57,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Beijing Dahua Tiantan Garment is a state-affiliated shirt, suit and uniform maker. It was set up in 2001 by the former Beijing Dahua Shirt Factory (founded 1954) and owns the TIANTAN, PURE TOUCH and 无咎 brands. It says it runs its own 45,000 m2 industrial park in Fangshan, Beijing, with about 1,000 machines, four workshops and 3.5 million garments a year, and it had 800+ staff in 2018. It has a long export record and Olympic and government uniform work, but no sign of Middle East or Saudi sales. Contact is through Beijing landlines and a general email only.",
+   "strengths": [
+    "Long-established woven shirt and suit maker with a recognised brand (中华老字号, 2024)",
+    "Own industrial park with modern equipment (Gerber CAD, Kannegiesser, RFID hanging lines); listed as a production enterprise by the Beijing commerce bureau",
+    "Large scale: 800+ staff (2018) and 3.5 million pieces a year (self-reported)",
+    "Strong uniform track record: Olympics, National Day parades, China Mobile, China Unicom, railways",
+    "Long export record and export quality honours"
+   ],
+   "risks": [
+    "Factory size, output and certificates are self-reported; no third-party audit found",
+    "No Middle East or KSA export evidence; focus is now the domestic brand and uniform market",
+    "No WeChat, WhatsApp or named sales contact published; only landlines and a general email",
+    "Beijing production base may mean higher costs than coastal clusters",
+    "Insured employees and current registry status not confirmed"
+   ],
+   "workforce": "800+ staff (2018 state asset exchange listing for a 12.48% stake sale); no newer figure found",
+   "certifications": [
+    "ISO 9001 quality management (self-reported)",
+    "ISO 14001 environmental management (self-reported)",
+    "ISO 45001 occupational health and safety (self-reported)",
+    "China export product inspection exemption (CIQ), granted 2002, renewed 2006, 2009, 2012 (self-reported)",
+    "National Ecological Textile Test Certificate (国家生态纺织品检测证书) (self-reported)",
+    "National high-tech enterprise (2018) (self-reported)"
+   ]
+  },
+  {
+   "id": "G04",
+   "name_en": "Mailyard Garment Co., Ltd.",
+   "segment": "garment",
+   "city": "Huangshi",
+   "scores": {
+    "factory": 27,
+    "quality": 9,
+    "ksa_export": 6,
+    "scale": 9,
+    "contactability": 7
+   },
+   "total": 58,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Mailyard Garment Co., Ltd. is a 1985 Sino-Japanese joint venture in Huangshi, Hubei, 65% owned by the listed Hubei Mailyard group (600107) and 35% by Japanese partner Santei. It is a real suit factory with 620 insured staff and dedicated jacket, trouser and coat lines, making men's and ladies' suits, jackets, trousers and coats. Its 2025 revenue was about RMB 41 million with a small loss. Almost all output goes to Japan, and no Middle East or Saudi export signals were found. The listed parent is under CSRC investigation and has a delisting risk warning (*ST).",
+   "strengths": [
+    "Verified own factory: registry shows 620 insured staff and production in scope; partner page lists sewing lines",
+    "Over 35 years of tailored suit making for demanding Japanese buyers",
+    "Exhibited at the 137th Canton Fair (2025) via the Hubei provincial delegation",
+    "Woven tailoring (suits, trousers, coats) fits the KSA formalwear and uniform segment"
+   ],
+   "risks": [
+    "Parent company is *ST (delisting risk) and under CSRC investigation since April 2025; group losses widening",
+    "Small and shrinking: 2025 revenue about RMB 41 million, net loss about RMB 5.5 million",
+    "Capacity is tied to Japanese partner Santei; open capacity for new buyers is unclear",
+    "No Middle East, Saudi or SABER experience found",
+    "No certificate or audit in the company's own name found",
+    "Registry business term ended 2025-06-12 with no confirmed extension shown (status still active)"
+   ],
+   "workforce": "620 insured employees (registry); 1,300 staff in Jan 2013 per Japanese partner Santei; directories claim about 2,000 (self-reported, likely older). Listed group: 2,151 staff incl. 1,362 production staff at end of 2025.",
+   "certifications": [
+    "ISO 9001:2008 (CQC) - held by related group companies, not confirmed for Mailyard Garment Co., Ltd. itself (self-reported)"
+   ]
+  },
+  {
+   "id": "G07",
+   "name_en": "Wuhan Fronter Industrial Co., Ltd. (WHfronter / Fronter)",
+   "segment": "garment",
+   "city": "Wuhan (head office); Hanchuan, Xiaogan (factory)",
+   "scores": {
+    "factory": 20,
+    "quality": 14,
+    "ksa_export": 20,
+    "scale": 5,
+    "contactability": 10
+   },
+   "total": 69,
+   "ksa_rating": "strong",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Wuhan Fronter Industrial Co., Ltd. (武汉法尔丹实业有限公司) makes military, police and security uniforms, tactical wear and outdoor jackets. It has a Wuhan sales office and a TÜV-verified own factory in Hanchuan (18,700 m2, 142 staff). The websites claim much more (5 factories, 2,000+ machines, 68,000 m2), which the verified data does not support, and some work is outsourced. It is strongly focused on the Middle East: it says it exhibited at World Defense Show 2026 in Riyadh, lists Saudi Arabia and the UAE as markets, and has an Arabic website. All of the KSA evidence is self-reported.",
+   "strengths": [
+    "Own factory in Hanchuan verified by TÜV through 1688 deep factory certification",
+    "Woven uniform and workwear specialist, a good fit for KSA uniform and security tenders",
+    "Says it exhibited at World Defense Show 2026 in Riyadh; Saudi Arabia, UAE, Iraq and Jordan listed as markets",
+    "Arabic website and full set of contacts (email, phone, WhatsApp)"
+   ],
+   "risks": [
+    "Website capacity claims (5 factories, 68,000 m2, 686 to 1,000+ workers) conflict with the verified 142 staff and 18,700 m2",
+    "A job ad for 外协跟单 (outsourced production follow-up) at a women's prison workshop points to possible prison-labour subcontracting",
+    "Founding year given as 1996, 1998, 2006 or 2012; export licence held by a related entity (Wuhan Fronter Garment Co., Ltd.)",
+    "Registry facts (capital, insured staff, status) not confirmed",
+    "Certificates are unverified images; KSA evidence is all self-reported",
+    "Also sells boots, backpacks and accessories (out of scope side lines)"
+   ],
+   "workforce": "142 employees, 120 in production (1688 factory profile, TÜV-verified). Self-reported elsewhere: 686 workers (made-in-china), 500-999 (job site), 1,000+ (1688 intro text).",
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "ISO 14001 (self-reported)",
+    "BSCI (self-reported)",
+    "BV, SGS, TÜV, CE certificates/test reports (shown as images) (self-reported)"
+   ]
+  },
+  {
+   "id": "G08",
+   "name_en": "Zhejiang Jiaxin Silk Corp., Ltd.",
+   "segment": "garment",
+   "city": "Jiaxing",
+   "scores": {
+    "factory": 29,
+    "quality": 18,
+    "ksa_export": 7,
+    "scale": 10,
+    "contactability": 10
+   },
+   "total": 74,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Zhejiang Jiaxin Silk Corp., Ltd. (嘉欣丝绸, SZSE 002404) is a large, vertically integrated silk and garment group in Jiaxing, Zhejiang, with 6,094 staff and its own garment capacity of 17 million pieces a year. Plants are in Jiaxing, Anhui, Cambodia and Myanmar. It mainly makes mid-to-high-end women's woven fashion (dresses, blouses, shirts, skirts, pants) and silk garments and fabrics for brands such as Massimo Dutti, Emporio Armani and Michael Kors. It is a strong, compliant exporter (AEO Advanced, BSCI, SMETA, WRAP) but sells mainly to Europe and North America, with no Saudi or Gulf track record found.",
+   "strengths": [
+    "Verified large own production: listed-company filing shows 4,908 production staff and 17 million pcs own capacity",
+    "Named international brand customers (Massimo Dutti, Emporio Armani, Michael Kors, Perry Ellis)",
+    "Broad compliance set (BSCI, SMETA, WRAP, Better Work, GOTS, GRS, C-TPAT) and customs AEO Advanced",
+    "Regular Canton Fair Phase 3 exhibitor (136th, 138th, 140th)",
+    "Full contact set: sales email, phone and WhatsApp"
+   ],
+   "risks": [
+    "No Saudi, GCC or Middle East export evidence; product mix (high-end women's fashion and silk) is not tailored to KSA",
+    "About half of garments sold in 2025 (30.2m sold vs 15.3m produced) were made outside its own plants",
+    "Has knit garment and sweater factories and a silk knit brand; knit vs woven split is not disclosed (likely mixed_knit_woven, woven appears to lead)",
+    "Part of capacity is in Myanmar (political instability noted in the annual report) and Cambodia",
+    "Certificates not checked in public databases; large company may have high MOQs for a new buyer"
+   ],
+   "workforce": "6,094 employees (4,908 production) at end of 2025 (annual report); website says 3,000+ workers in the Jiaxing park",
+   "certifications": [
+    "BSCI, SMETA, WRAP, ILO Better Work (social compliance) (self-reported)",
+    "GOTS, GRS, RCS, OCS, RAF (sustainability standards) (self-reported)",
+    "SQP quality and C-TPAT supply-chain security (self-reported)",
+    "OEKO-TEX Standard 100 (on silk fabric listings) (self-reported)",
+    "China Customs AEO Advanced Certified Enterprise (self-reported)"
+   ]
+  },
+  {
+   "id": "G11",
+   "name_en": "Shandong Renoir Apparel Co., Ltd.",
+   "segment": "garment",
+   "city": "Tai'an",
+   "scores": {
+    "factory": 26,
+    "quality": 17,
+    "ksa_export": 7,
+    "scale": 9,
+    "contactability": 5
+   },
+   "total": 64,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Shandong Renoir Apparel is the suit and garment arm of the large Daiyin Textile & Garment Group in Tai'an, Shandong. It makes woven tailored clothing: men's suits, blazers, trousers, coats and corporate uniforms, sold under its own Renoir brand and as OEM/ODM. Bureau Veritas audited the factory for made-in-china.com and lists 512 employees and a 22,370 m² plant. The group reports a German hanging suit line with 1.2 million suits a year. It exports mainly to the USA, Canada, Australia and Europe, and no Saudi or Middle East sales were found, so KSA readiness is weak.",
+   "strengths": [
+    "BV-audited own factory, backed by a large integrated textile group (spinning, denim, woolen fabric)",
+    "Woven tailoring specialist: suits, blazers, trousers, coats and uniforms",
+    "Large capacity: about 70,000 suit sets a month, 1.2 million suits a year",
+    "Uniform programmes for named corporate clients (Air Canada, Alaska Airlines, Siemens), self-reported",
+    "Long export record with its own import/export rights and a US sales arm",
+    "Exhibited at the 137th Canton Fair (2025), Phase 3"
+   ],
+   "risks": [
+    "No Saudi, GCC or Middle East export evidence, and no SABER experience found",
+    "No direct sales email, phone, WeChat or WhatsApp published for Renoir. Only group head-office contacts and made-in-china.com inquiry forms were found",
+    "Profile data conflicts: established 1999 vs 2011, and 512 vs 1,000+ vs 2,000+ workers",
+    "BSCI, WRAP and ISO certificates are self-listed and were not checked against databases",
+    "Insured-employee count (参保人数) was not found"
+   ],
+   "workforce": "512 employees (made-in-china.com profile with a BV audit). Another made-in-china.com showroom claims 1,000+ production workers. A brand directory says 2,000+. All are self-reported or platform-listed.",
+   "certifications": [
+    "ISO 9001:2015 (self-reported)",
+    "ISO 14001 (self-reported)",
+    "ISO 45001:2018 (self-reported)",
+    "BSCI (written 'BSIC' in the profile text) (self-reported)",
+    "WRAP and retailer compliance evaluations (NEXT, ICS, Tesco, Walmart, Kmart) (self-reported)"
+   ]
+  },
+  {
+   "id": "G12",
+   "name_en": "Hubei Yalida Garment Co., Ltd.",
+   "segment": "garment",
+   "city": "Hanchuan (Xiaogan); sales office in Wuhan",
+   "scores": {
+    "factory": 27,
+    "quality": 17,
+    "ksa_export": 18,
+    "scale": 9,
+    "contactability": 7
+   },
+   "total": 78,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "shortlist",
+   "summary": "Hubei Yalida Garment is a uniform and outerwear factory in the Hanchuan Economic Development Zone, Hubei, with a sales office in Wuhan. It makes woven military, police and security uniforms, padded and down jackets, and industrial workwear (hi-vis, FR coveralls). An Intertek audit confirms 412 staff (313 in production), and a June 2026 press visit confirmed automatic cutting, smart hanging lines and about 5 million pieces a year. It claims to have supplied the Saudi Royal Guard and to sell mainly to Middle East, African and South American buyers. These claims are self-reported, and SABER experience is unknown.",
+   "strengths": [
+    "Own factory verified by an Intertek audit and an independent press visit in 2026",
+    "Large and modern: 26 production lines, 24 smart hanging lines, MES, in-house lab",
+    "Woven uniforms and workwear fit KSA government, security and industrial demand",
+    "Claims Saudi Royal Guard supply and lists Saudi-specific uniform products",
+    "4 booths at the 137th Canton Fair (2025); about 40% of orders are for export",
+    "Published sales email and website"
+   ],
+   "risks": [
+    "Made-in-china.com labels it a 'Trading Company', and export sales may run through the sister firm Wuhan Yalida Trading. Make sure contracts are with the Hanchuan factory entity",
+    "The 12M+ sets a year figure includes affiliated and outsourced factories, so confirm which orders run in the main factory",
+    "Saudi Royal Guard supply is self-reported only. SABER/SASO experience is not confirmed",
+    "Sells out-of-scope items such as helmets and body-armour vests, and military and tactical goods may face export-control checks",
+    "ISO certificates expire 2026-12-15; ask for renewed copies",
+    "No WeChat or WhatsApp found. Phone numbers come from older or third-party pages"
+   ],
+   "workforce": "412 employees, including 313 production staff (1688 factory page, which cites an Intertek audit). Made-in-china.com claims 400+ factory workers plus 85 staff in Wuhan.",
+   "certifications": [
+    "ISO 9001:2015 (GB/T19001-2016), valid to 2026-12-15 (self-reported)",
+    "ISO 14001:2015, valid to 2026-12-15 (self-reported)",
+    "ISO 45001:2018, valid to 2026-12-15 (self-reported)",
+    "BSCI (self-reported)",
+    "National High-Tech Enterprise and Specialized & Innovative SME (专精特新) (self-reported)"
+   ]
+  },
+  {
+   "id": "G13",
+   "name_en": "Guangzhou Yongjia Garment Manufacturing Co., Ltd.",
+   "segment": "garment",
+   "city": "Guangzhou (Huadu District)",
+   "scores": {
+    "factory": 14,
+    "quality": 8,
+    "ksa_export": 6,
+    "scale": 7,
+    "contactability": 4
+   },
+   "total": 39,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "low_priority",
+   "summary": "Guangzhou Yongjia Garment Manufacturing is a denim and casual-bottoms garment maker in Huadu District, Guangzhou. It makes jeans, woven casual pants and shorts, corduroy garments and denim skirts, mostly for US importers. US customs data shows about 945 shipments in its own name from 2012 to 2025. Its website claims 500+ workers, 8 lines, 11,000 m² and about 2 million pieces a year, but no audit or registry record was found to confirm this. No Middle East or Saudi exports were found, so KSA readiness is weak.",
+   "strengths": [
+    "Woven bottoms specialist (denim, twill, corduroy), confirmed by US customs product descriptions",
+    "Long export record: 945 US shipments in its own name, 2012-2025",
+    "Factory address in a Huadu industrial park, which fits a production site",
+    "On the 138th Canton Fair delegation list (Oct 2025), 2 booths"
+   ],
+   "risks": [
+    "Factory size and workforce are self-reported only, with no third-party audit. A directory lists 1-49 staff",
+    "Registry facts (capital, status, insured staff, scope) could not be checked",
+    "Website down at time of check, and HKTDC profile last updated in 2020",
+    "No US shipments recorded in the year to Apr 2025, so activity may be falling",
+    "No Middle East or KSA export evidence and no SABER experience",
+    "No usable email, WeChat or WhatsApp found. Phone and fax only"
+   ],
+   "workforce": "500+ workers (company website and FOB directory, self-reported). A business directory lists 1-49 staff, which may be out of date.",
+   "certifications": [
+    "ISO 9001 (self-reported)"
+   ]
+  },
+  {
+   "id": "G20",
+   "name_en": "Guangzhou Changhong Garment Co., Ltd.",
+   "segment": "garment",
+   "city": "Guangzhou (Xintang Town, Zengcheng District)",
+   "scores": {
+    "factory": 19,
+    "quality": 10,
+    "ksa_export": 12,
+    "scale": 8,
+    "contactability": 9
+   },
+   "total": 58,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Guangzhou Changhong Garment (广州市长泓服装有限公司) is a denim garment maker in Xintang, Zengcheng, China's main jeans cluster. It makes jeans, shorts, skirts, overalls, jackets and denim shirts, with in-house washing and MOQs from 100 pcs. Its 1688 factory page (same building as its website address) shows 301-500 production staff and an above-scale enterprise badge, but its own figures for floor area and lines are inconsistent. It claims Middle East sales and has an Arabic website, but has no proven KSA customers and exports through an agent.",
+   "strengths": [
+    "Located in the Xintang denim cluster with in-house washing",
+    "1688 factory page at the same address as the website: 301-500 staff, above-scale enterprise, A-grade taxpayer",
+    "Low MOQ (from 100 pcs) and 35-40 day lead time (self-reported)",
+    "Names export brand customers (O'stin, RUE21) in case studies",
+    "Direct email and WhatsApp published; Arabic website"
+   ],
+   "risks": [
+    "Registry facts (capital, scope, insured staff, status) could not be checked",
+    "Self-reported size figures conflict (9 vs 25 lines; 9,000 vs 30,000 m2)",
+    "Name written several ways (Garment / Clothing, Co., Ltd. / Ltd.) across sites",
+    "No verified certificates; BSCI, WRAP, ISO and GRS are self-reported only",
+    "Exports via an agency; no Saudi or GCC customer or SABER evidence",
+    "Factory occupies floors 1-2 of a numbered building, so premises may be leased"
+   ],
+   "workforce": "Self-reported: 300 staff (Made-in-China); 301-500 production staff (1688 factory profile).",
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "BSCI (amfori) (self-reported)",
+    "WRAP (self-reported)",
+    "GRS (logo shown) (self-reported)",
+    "CCC and ISO 9001 badges on 1688 (self-reported)"
+   ]
+  },
+  {
+   "id": "F01",
+   "name_en": "Zhejiang Baofang Printing & Dyeing Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shaoxing (Keqiao District, Binhai Industrial Zone / Ma'an Subdistrict)",
+   "scores": {
+    "factory": 25,
+    "quality": 8,
+    "ksa_export": 8,
+    "scale": 10,
+    "contactability": 3
+   },
+   "total": 54,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Zhejiang Baofang Printing & Dyeing (浙江宝纺印染有限公司) is a large printing and dyeing mill in Keqiao, Shaoxing, founded in 2002 with RMB 100 million registered capital. It makes 100% cotton real wax and imitation wax prints for African dress, and says it has 1,200 staff and about 300 million m a year of capacity. Government environmental notices and Canton Fair exhibitor lists confirm a real plant. Its sales go almost entirely to Africa, and we found no Saudi or GCC link, so it suits KSA only for a buyer who wants printed cotton.",
+   "strengths": [
+    "Real, large printing and dyeing plant confirmed by government environmental impact notices",
+    "Registry: active, RMB 100 million capital, credit code 91330621737791003R",
+    "Very large capacity (self-reported about 300 million m a year, 1,200 staff)",
+    "Regular Canton Fair Phase 3 exhibitor (136th confirmed on a government list)",
+    "Own Chinese and English websites and its own brands (BAOFANG, STAR OF AFRICA)"
+   ],
+   "risks": [
+    "Product (African wax print) is not a core KSA clothing fabric",
+    "Sales almost entirely to Africa; no Middle East or KSA proof",
+    "2021 penalty for untrue statistical data (credit later repaired)",
+    "No third-party certificates found",
+    "Weak contact channels: no company email, WeChat or WhatsApp published; website contact page is a blank template",
+    "Prints and dyes greige cloth; own weaving not confirmed"
+   ],
+   "workforce": "Self-reported: more than 1,200 employees (company site).",
+   "certifications": [
+    "National High-Tech Enterprise (国家高新技术企业) (self-reported)"
+   ]
+  },
+  {
+   "id": "F02",
+   "name_en": "Hebei Gaibo Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shijiazhuang (Zhao County)",
+   "scores": {
+    "factory": 24,
+    "quality": 9,
+    "ksa_export": 16,
+    "scale": 9,
+    "contactability": 9
+   },
+   "total": 67,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Hebei Gaibo Textile (河北盖帛纺织有限公司) is a spinning and weaving mill in Sucun Village, Zhao County, Shijiazhuang, with a sales office in Shijiazhuang city. It makes TC/CVC shirting, workwear and pocketing fabric, TR suiting, polyester voile, thobe/robe fabric and yarn. Government NDRC lists confirm about 70,000 own ring spindles; it claims 300 air-jet looms and 3 million m of fabric a month. It actively markets thobe and abaya fabric to the GCC, has its own export licence and exhibits at the Canton Fair, but no direct Saudi customer was found.",
+   "strengths": [
+    "Real spinning mill confirmed by NDRC cotton quota lists (69,840 ring spindles, 2023)",
+    "Integrated spinning and weaving; claims 300 air-jet looms",
+    "Products fit KSA: thobe/robe fabric, TR suiting, TC shirting and uniform fabric",
+    "Own export licence, Arabic website, Canton Fair Phase 3 exhibitor (140th, booth 16.3E20)",
+    "Direct email, phone and WhatsApp published, plus a named sales manager"
+   ],
+   "risks": [
+    "Self-reported figures conflict: 120,000 spindles claimed vs 69,840 on the government list; staff 300 vs 600",
+    "Registered capital differs between directories (RMB 10 million vs 3 million); official registry not checked",
+    "GRS, BCI and OEKO-TEX claims are unverified",
+    "No named Saudi or GCC customer and no SABER evidence",
+    "Website and Made-in-China show an office-tower address; factory address comes from registry and directory listings"
+   ],
+   "workforce": "Self-reported and inconsistent: 600+ workers (About page text) vs 300 employees (counter on same page); a directory summary gives about 20, which looks outdated.",
+   "certifications": [
+    "GRS (self-reported)",
+    "BCI (self-reported)"
+   ]
+  },
+  {
+   "id": "F08",
+   "name_en": "Shenze County Shengda Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shijiazhuang (Shenze County)",
+   "scores": {
+    "factory": 18,
+    "quality": 8,
+    "ksa_export": 13,
+    "scale": 7,
+    "contactability": 8
+   },
+   "total": 54,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Shengda Textile is a weaving mill founded in 2004 in the Yongji Industrial Zone of Shenze County, Shijiazhuang. It makes TC, CVC, cotton, TR and spun-polyester woven fabrics for shirting, workwear, uniforms, pocketing and thobes, in grey and dyed form. Its registry scope includes fabric processing and a 2025 city environmental list names it as a textile processor, but loom counts (about 700-950) and staff are self-reported and only 10 insured employees show in 2024 data. It offers thobe fabrics aimed at Saudi and Dubai buyers, but no direct KSA sales proof was found.",
+   "strengths": [
+    "Real weaving site in a county industrial zone; production is in the registered scope",
+    "Shirting, workwear and thobe fabrics fit the KSA brief",
+    "Own import/export rights claimed; 137th Canton Fair exhibitor"
+   ],
+   "risks": [
+    "Only 10 insured employees in 2024 registry data versus 300-500 claimed",
+    "Loom counts and capacity differ between sources",
+    "Website is low quality with leftover text from another company; WhatsApp number unconfirmed",
+    "Some home-textile (bed-sheet) fabric in the range",
+    "No verified certificates or audits"
+   ],
+   "workforce": "Self-reported 301-500 (B2B profile) or 100-500 (job site); only 10 insured employees in 2024 registry data – large gap",
+   "certifications": [
+    "ISO 9000/9001 quality management (claimed) (self-reported)",
+    "AAA credit enterprise (local credit rating, claimed) (self-reported)"
+   ]
+  },
+  {
+   "id": "F09",
+   "name_en": "Shijiazhuang Weibaolai Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shijiazhuang (Zhao County)",
+   "scores": {
+    "factory": 25,
+    "quality": 13,
+    "ksa_export": 16,
+    "scale": 9,
+    "contactability": 8
+   },
+   "total": 71,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "shortlist",
+   "summary": "Weibaolai Textile is an integrated spinning and weaving mill founded in 2004 in Zhao County, Shijiazhuang, with about 60,000 spindles and 600-800 shuttle and air-jet looms. It makes TC, CVC and cotton poplin, shirting, workwear, uniform, pocketing and thobe fabrics, mostly as grey cloth plus about 10 million m a year of dyed and printed fabric. A 2022 industry-association visit confirmed the mill, 380+ staff and grey fabric exported to the Middle East, and it is a regular Canton Fair exhibitor. It has an Arabic website and Arab robe fabrics, but no direct Saudi customer or SABER proof was found.",
+   "strengths": [
+    "Own spinning and weaving mill confirmed by an industry-association visit and local news",
+    "Large scale: about 60,000 spindles and 600+ looms",
+    "Shirting, uniform and thobe fabrics; Arabic website; Middle East exports",
+    "Regular Canton Fair (136th-140th) and Intertextile exhibitor; listed BCI supplier"
+   ],
+   "risks": [
+    "Much output is grey fabric and yarn; finished-fabric capacity is smaller",
+    "Also sells bedding and home-textile fabric",
+    "Registered capital and staff numbers differ between sources",
+    "OEKO-TEX, GRS and AEO claims unverified; no WeChat or WhatsApp published"
+   ],
+   "workforce": "380+ employees (2022 industry-association visit); company claims 630 (own site) and older profiles 240-800",
+   "certifications": [
+    "Better Cotton (BCI) – listed as spinner in Better Cotton Platform supplier directories 2019-2021 (third-party copies); company says it is a BCI member (2026) (self-reported)",
+    "ISO 9001:2015 (claimed) (self-reported)",
+    "OEKO-TEX Standard 100, GRS, AEO (claimed on website; no certificate numbers) (self-reported)",
+    "National textile industry 'specialised, refined, distinctive and innovative' (专精特新) enterprise, 4th batch, 2023 (self-reported)"
+   ]
+  },
+  {
+   "id": "F12",
+   "name_en": "Zhejiang Province Changxing Silk Co., Ltd.",
+   "segment": "fabric",
+   "city": "Huzhou (Changxing County, Lijiaxiang Town)",
+   "scores": {
+    "factory": 22,
+    "quality": 8,
+    "ksa_export": 10,
+    "scale": 10,
+    "contactability": 7
+   },
+   "total": 57,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Zhejiang Province Changxing Silk is a polyester fabric mill founded in 1997 in Lijiaxiang, Changxing (Huzhou, Zhejiang). It has registered capital of RMB 36 million and about 339 staff. It runs woven and warp-knit lines with 1,000+ machines, including 416 water-jet looms, and claims 160 million m of woven fabric a year. Its main woven lines are mini matt, satin, taffeta and pongee, but it also has a large warp-knit line. It exports mostly to Latin America through its own branches. There is no direct Saudi or GCC evidence.",
+   "strengths": [
+    "Large own mill: 416 water-jet looms and 1,000+ machines",
+    "Long-established (1997) with RMB 36M capital; registered and factory address are the same",
+    "Active exhibitor: Canton Fair 137th, Intertextile Shanghai Spring 2026",
+    "Woven polyester satin and mini matt suit abaya and lining use",
+    "Experienced exporter with overseas branches and customs-data history"
+   ],
+   "risks": [
+    "Mixed knit/woven: 25,000 t a year of knit fabric is a large share; customs data list woven HS 54 first and knit HS 60 second",
+    "No verified certificates or third-party audits found",
+    "No Middle East or KSA trade evidence; exports focus on Latin America",
+    "No company email on its own site; no WeChat or WhatsApp published"
+   ],
+   "workforce": "339 employees in 2024 (Baidu Baike, via search results; not insured-staff data)",
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "ISO 14001 (self-reported)"
+   ]
+  },
+  {
+   "id": "F15",
+   "name_en": "Shijiazhuang Tianquan Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shijiazhuang (Gaocheng District, Nandong Town)",
+   "scores": {
+    "factory": 12,
+    "quality": 7,
+    "ksa_export": 13,
+    "scale": 4,
+    "contactability": 8
+   },
+   "total": 44,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "low_priority",
+   "summary": "Shijiazhuang Tianquan Textile is a small Hebei weaver and seller of cotton/CVC flannel, TC pocketing, uniform twill, rayon and interlining fabrics. It lists a weaving site in a village in Gaocheng District and a sales office in a Shijiazhuang office tower. Alibaba's on-site check counts only 56 staff, 10 of them in trading. Its own claims of 300 to 1,000+ looms and 20 million m a year conflict with each other. It sells to Iraq and claims UAE buyers, and it offers abaya and hijab fabrics, but there is no direct Saudi evidence.",
+   "strengths": [
+    "Woven apparel basics (flannel, pocketing, TC uniform, rayon) at low MOQ (3,000 m)",
+    "Some Middle East experience (Iraq, UAE) and abaya/hijab fabrics",
+    "Canton Fair exhibitor (137th, 2025)",
+    "Direct email and several phone numbers published"
+   ],
+   "risks": [
+    "Own-factory evidence is weak: the office tower is listed as the 'factory address' on Made-in-China, and loom claims conflict (300 vs 800 vs 1,000+)",
+    "Small scale: 56 staff in the third-party check; annual output value US$1-2.5 million",
+    "Founding year conflicts (1992 vs 2009); registry not confirmed",
+    "Large stock-lot trade and non-apparel lines (towels, microfiber) suggest partly trading",
+    "Doubtful certificate claims (CE, ISO 13485)"
+   ],
+   "workforce": "56 total staff, 10 of them trading staff (Alibaba, from a third-party on-site check). Self-reported figures are 100-200 or 150 staff.",
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "CE, ISO 9001, ISO 13485 (claimed) (self-reported)"
+   ]
+  },
+  {
+   "id": "F16",
+   "name_en": "Shijiazhuang Jiyu Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Shijiazhuang (Zhao County / 赵县)",
+   "scores": {
+    "factory": 18,
+    "quality": 9,
+    "ksa_export": 13,
+    "scale": 8,
+    "contactability": 10
+   },
+   "total": 58,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Shijiazhuang Jiyu Textile is a spinning and weaving mill in Zhao County, Shijiazhuang (Hebei), founded in 2013. It reports RMB 10 million capital, 60,000+ spindles and about 120 Tsudakoma air-jet looms. It claims 15 million m of grey fabric and 7,000 t of yarn a year. Its woven range is T/C and CVC shirting, pocketing, workwear, school-uniform and medical fabric, plus a polyester thobe fabric. Local government reports and a rooftop solar project support a real factory. Export markets are Korea, Europe, the Americas and Southeast Asia, with no direct Saudi evidence.",
+   "strengths": [
+    "Integrated mill: spinning, sizing and air-jet weaving under one company",
+    "About 120 Tsudakoma air-jet looms; 15 million m grey fabric a year",
+    "Has a dedicated Arab robe (thobe) polyester fabric",
+    "Government-reported Canton Fair exhibitor (139th, 2026) and recognised local key enterprise",
+    "Direct sales email, mobile and WeChat published"
+   ],
+   "risks": [
+    "Yarn is a large share of the business; fabric range also includes bedding",
+    "Describes itself as 'production + trade'",
+    "All capacity and certificate claims are self-reported; some figures conflict between its sites",
+    "No registry, insured-staff or audit verification",
+    "No Middle East market history"
+   ],
+   "workforce": null,
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "ISO 14001 (self-reported)",
+    "ISO 45001 (self-reported)",
+    "GRS (claimed for 20% of yarn) (self-reported)",
+    "National high-tech enterprise; 17 national patents (claimed) (self-reported)"
+   ]
+  },
+  {
+   "id": "F18",
+   "name_en": "Lu Thai Textile Co., Ltd.",
+   "segment": "fabric",
+   "city": "Zibo",
+   "scores": {
+    "factory": 28,
+    "quality": 21,
+    "ksa_export": 12,
+    "scale": 10,
+    "contactability": 7
+   },
+   "total": 78,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "shortlist",
+   "summary": "Lu Thai is a Shenzhen-listed, vertically integrated textile group in Zibo, Shandong, and one of the world's largest makers of premium yarn-dyed shirting fabric. It spins, dyes, weaves and finishes its own fabric and also makes shirts, with 23,600 staff and about 288 million metres a year of fabric capacity, including plants in Vietnam. It supplies international brands such as Brooks Brothers, Marks & Spencer and Olymp, and holds many management and sustainability certificates. Export strength is high, but there is no direct proof of sales to Saudi Arabia; the only Middle East claim is old, and its premium cotton shirting may come with high prices and MOQs for KSA buyers.",
+   "strengths": [
+    "Verified own production: listed company with audited capacity and 17,500 production workers",
+    "World-leading yarn-dyed shirting mill with full spinning-to-finishing chain",
+    "Named international brand customers (Brooks Brothers, M&S, Olymp and others)",
+    "Wide certificate set: ISO 9001/14001/45001, SA8000, WRAP, STeP, GOTS, GRS; USTERIZED mill",
+    "Clear published sales contacts by market, plus Hong Kong and US offices"
+   ],
+   "risks": [
+    "No direct KSA evidence (no Saudi customers, SABER or Gulf fairs found); Middle East claim dates from 2010",
+    "Premium cotton shirting focus; prices and MOQs may be high for KSA thobe and mass-market buyers",
+    "No WeChat or WhatsApp sales channel published",
+    "Certificates not checked in OEKO-TEX/GOTS/Textile Exchange databases",
+    "Small knitted-fabric line alongside the woven core (mixed_knit_woven, woven dominant)"
+   ],
+   "workforce": "23,593 in-service employees, 17,543 in production (2025 annual report)",
+   "certifications": [
+    "ISO 9001 (self-reported)",
+    "ISO 14001 (self-reported)",
+    "ISO 45001 (self-reported)",
+    "SA8000 (self-reported)",
+    "WRAP (self-reported)",
+    "OEKO-TEX STeP (self-reported)",
+    "GOTS (self-reported)",
+    "GRS (self-reported)",
+    "OEKO-TEX Standard 100 (self-reported)",
+    "CNAS-accredited laboratory (self-reported)"
+   ]
+  },
+  {
+   "id": "F20",
+   "name_en": "ZHINK Textile Co., Ltd. (Zhengkai Textile)",
+   "segment": "fabric",
+   "city": "Hangzhou (Xiaoshan District, Jingjiang Street)",
+   "scores": {
+    "factory": 20,
+    "quality": 10,
+    "ksa_export": 6,
+    "scale": 5,
+    "contactability": 6
+   },
+   "total": 47,
+   "ksa_rating": "weak",
+   "saso_saber": "unknown",
+   "recommendation": "low_priority",
+   "summary": "Zhengkai Textile (ZHINK) is a wholly owned subsidiary of Zhejiang Zhengkai Group, weaving thin stretch women's-wear fabrics such as cotton/lyocell mechanical-stretch and TR colour-spun fabrics in Xiaoshan, Hangzhou. A Hangzhou environment bureau list confirms a registered textile production site at 1528 Shenda Road, and the group supplies its own fibre and yarn. Capacity, loom count and workforce are not published, and all certificates (GRS, OEKO-TEX 100, ISO, Higg) are self-reported at group-division level. Exports go to East Asia, Europe, America and Central Asia, with no Middle East or Saudi signal, so KSA readiness is weak.",
+   "strengths": [
+    "Real weaving site confirmed by a Hangzhou government environment list (textile industry, 1528 Shenda Road)",
+    "Vertically integrated group: own polyester fibre and yarn feeding the weaving mill",
+    "Focus on woven stretch and functional women's-wear fabrics, GRS recycled options",
+    "Provincial 'specialised and innovative' SME and AAA contract-credit listings"
+   ],
+   "risks": [
+    "No Middle East, GCC or Saudi export evidence",
+    "Capacity, loom count and workforce not published; scale unclear",
+    "Certificates only self-reported and claimed at division level, not tied to this entity",
+    "Textile division also sells knitted fabrics (mixed_knit_woven; woven appears to be the core of this company)",
+    "Registry facts come from aggregator sites; insured employee count not found",
+    "No WeChat ID, WhatsApp or named sales contact published"
+   ],
+   "workforce": null,
+   "certifications": [
+    "GRS (Global Recycled Standard) (self-reported)",
+    "OEKO-TEX Standard 100 (self-reported)",
+    "ISO 9001 (self-reported)",
+    "ISO 14001 / ISO 45001 (self-reported)",
+    "Higg (factory sustainability assessment) (self-reported)"
+   ]
+  },
+  {
+   "id": "F23",
+   "name_en": "Huafang Co., Ltd.",
+   "segment": "fabric",
+   "city": "Binzhou",
+   "scores": {
+    "factory": 26,
+    "quality": 13,
+    "ksa_export": 13,
+    "scale": 9,
+    "contactability": 6
+   },
+   "total": 67,
+   "ksa_rating": "moderate",
+   "saso_saber": "unknown",
+   "recommendation": "consider",
+   "summary": "Huafang is a state-controlled, Shanghai-listed dyeing and printing mill in Binzhou, Shandong, with about 3,000 staff on a 670-mu site. Its main business is finished woven fabric: a 120-million-metre apparel fabric branch (stretch, Tencel, cotton and poly-cotton for shirts, trousers and workwear) and a 120-million-metre printing branch (largely wax prints for Africa); home textiles are a secondary line at about 16% of revenue. It mostly buys greige fabric and dyes, prints and finishes it in its own plants. It exports over 80% of sales, holds China Customs AEO status and lists the Middle East as a market, but there is no direct proof of sales to Saudi Arabia.",
+   "strengths": [
+    "Verified own dyeing, printing and finishing plants (listed company, 2,439 production staff)",
+    "Large capacity: 400M m/year of dyed and printed fabric, 120M m of it apparel fabric",
+    "Experienced exporter (84% of revenue) with own export rights and AEO customs status",
+    "Middle East listed as a market; also strong in Africa printed fabrics"
+   ],
+   "risks": [
+    "Does not weave its own greige in volume; buys greige fabric, so quality depends on outside weavers",
+    "Lost RMB 261M in 2025 and received a CSRC warning letter in 2025 (financial and governance risk)",
+    "No Saudi customers, SABER experience or Gulf trade fairs found; Middle East evidence is self-reported or home-textile only",
+    "Certificates self-reported and not database-checked; no brand customers named",
+    "No sales email, WeChat or WhatsApp published; contact is mainly by phone",
+    "Sizeable home-textile line alongside apparel fabric"
+   ],
+   "workforce": "2,974 employees, 2,439 in production (2025 annual report)",
+   "certifications": [
+    "OEKO-TEX Standard 100 (garment-fabric branch and home-textile branch) (self-reported)",
+    "Quality, environmental, energy, occupational health and safety, and IP management systems (five systems) (self-reported)",
+    "BSCI (self-reported)",
+    "CSCC social responsibility (home-textile branch) (self-reported)",
+    "China Customs AEO certified enterprise (self-reported)"
+   ]
+  }
+ ]
+}
