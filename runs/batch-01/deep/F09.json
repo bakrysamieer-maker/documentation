@@ -1,0 +1,317 @@
+{
+ "id": "F09",
+ "name_en": "Shijiazhuang Weibaolai Textile Co., Ltd.",
+ "name_cn": "石家庄维宝莱纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2004-09-03",
+  "registered_capital": "Conflicting: RMB 50 million (paid-in RMB 22.25 million) per Baidu Baike snippet; RMB 20 million per own website; RMB 8 million per older profiles",
+  "company_type": "Limited liability company, natural-person invested or controlled (有限责任公司（自然人投资或控股）)",
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "North side of Zhaoyuan Road, Zhao County, Shijiazhuang, Hebei (赵县赵元路北侧)",
+  "status": "存续 (active)",
+  "credit_code": "911301337666086507",
+  "risk_findings": [],
+  "source_urls": [
+   "https://pitchhub.36kr.com/project/2192423621173641",
+   "https://www.huaxiataike.com/company/f5se0xYVXs5T6khXJ6g.html",
+   "https://baike.baidu.com/item/%E7%9F%B3%E5%AE%B6%E5%BA%84%E7%BB%B4%E5%AE%9D%E8%8E%B1%E7%BA%BA%E7%BB%87%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/20923205",
+   "https://wbltextile.com/About.html"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (Zhao County)",
+  "factory_addresses": [
+   "Zhaoyuan Road, Zhao County, Shijiazhuang, Hebei (赵县赵元路)",
+   "Beiwangli Town Industrial Park, Zhao County (赵县北王里镇工业园), per a 2022 industry-association visit report"
+  ],
+  "industrial_cluster": "Zhao County cotton spinning and weaving cluster, Shijiazhuang",
+  "plant_area": "About 106,000 m2 site (80-160 mu in other sources) with 22,000+ m2 of workshops (self-reported)",
+  "other_sites": [
+   "Sales office: No. 5-4-2802, Bijingyuan, Tiyu North Street, Shijiazhuang",
+   "Export arm: 河北冀纺进出口贸易有限公司 (Hebei Jifang Import & Export Trade Co.), Room 408, Shenglun Building, No. 499 Heping West Road, Shijiazhuang – described as the mill's own trading company"
+  ],
+  "address_note": "Registered address and factory are both in Zhao County, matching an industrial site. The city office and the affiliated trading company handle sales and export; the production entity is the mill itself."
+ },
+ "capacity": {
+  "workforce": "380+ employees (2022 industry-association visit); company claims 630 (own site) and older profiles 240-800",
+  "equipment": "About 60,000 cotton spinning spindles; 400 shuttle looms and 220 air-jet looms (2022 visit report). Own site says 800 looms; a 2026 company release says over 400 air-jet looms",
+  "monthly_output": "Self-reported 20-36 million m grey fabric a year (about 1.7-3 million m a month), plus 4,000 t yarn and 10 million m/year of bleached, dyed and printed fabric",
+  "moq": "3,000-5,000 m per item",
+  "lead_time": null,
+  "main_products": [
+   "TC 65/35 and 80/20 poplin and shirting (45x45 133x72), classic dacron (的确良)",
+   "100% cotton poplin and twill",
+   "CVC uniform shirting",
+   "Workwear twill and ripstop, medical and chef uniform fabric",
+   "Pocketing and lining fabric",
+   "Arabian robe (thobe) fabric and Arab hat fabric",
+   "Cotton and TC yarn; also hotel and household bedding fabric"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "Better Cotton (BCI) – listed as spinner in Better Cotton Platform supplier directories 2019-2021 (third-party copies); company says it is a BCI member (2026)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.scribd.com/document/530960659/Better-Cotton-Suppliers-01-06-2021"
+   },
+   {
+    "name": "ISO 9001:2015 (claimed)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://wbltextile.com/About.html"
+   },
+   {
+    "name": "OEKO-TEX Standard 100, GRS, AEO (claimed on website; no certificate numbers)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://wbltextile.com/"
+   },
+   {
+    "name": "National textile industry 'specialised, refined, distinctive and innovative' (专精特新) enterprise, 4th batch, 2023",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "http://sjzrb.sjzdaily.com.cn/sjzrbpaper/pc/content/202311/10/content_145309.html"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Hebei textile and garment association leaders visited the mill in 2022 and reported 380+ staff, 60,000 spindles, 400 shuttle and 220 air-jet looms, and 2021 sales of RMB 172 million",
+    "source_url": "https://www.sohu.com/a/542546531_121124373",
+    "verified": true
+   }
+  ],
+  "notes": "No SGS/BV/TÜV/Intertek audit found; made-in-china.com showrooms list only ISO 9001. OEKO-TEX, GRS and AEO claims could not be checked because no certificate numbers are published. The BCI listing comes from copies of older directories; the current bettercotton.org member list was not checked. The 专精特新 listing is from a search snippet; the newspaper page refused access."
+ },
+ "chinese_web": {
+  "chinese_website": "https://weibaolai.sinotex.cn/",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://m.sinotex.cn/M/SalePb.asp?Did=23815&id=186961",
+   "https://pitchhub.36kr.com/project/2192423621173641"
+  ],
+  "news": [
+   {
+    "title": "“石家庄造”纺织服装新品参展广交会收获满满 (China Textile News, 139th Canton Fair, 2026)",
+    "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=124686"
+   },
+   {
+    "title": "推动纺织服装产业集群向高端化迈进 (China Textile News / Shijiazhuang Daily, 2022 – US$13 million exports Jan-Oct)",
+    "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=105320"
+   },
+   {
+    "title": "夯实产业基础，赵县纺织迈向高质量发展之路 (Sohu, 2022 – association visit)",
+    "url": "https://www.sohu.com/a/542546531_121124373"
+   },
+   {
+    "title": "广交会：石家庄纺织服装企业收获多 (136th Canton Fair, 2024 – two booths)",
+    "url": "http://reg.sjfzxm.com/news/index/600005"
+   },
+   {
+    "title": "Weibaolai Textile to Attend Intertextile Shanghai Apparel Fabrics Fair – Autumn 2026",
+    "url": "https://wbltextile.com/news/intertextile-shanghai-apparel-fabrics-fairautumn-edition-2026.html"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Middle East",
+   "Southeast Asia",
+   "Europe",
+   "Americas",
+   "Africa"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Chairman showed association visitors grey fabric from the weaving shop that is exported to the Middle East (2022)",
+    "source_url": "https://www.sohu.com/a/542546531_121124373"
+   },
+   {
+    "signal": "Arabic-language version of the company website",
+    "source_url": "https://www.wbltextile.com/arab/"
+   },
+   {
+    "signal": "Product lines for Arabian robes (thobe fabric) and Arab hats",
+    "source_url": "https://www.wbltextile.com/Arabian-Robes/"
+   },
+   {
+    "signal": "Exports of US$13 million in Jan-Oct 2022; Canton Fair exhibitor at the 136th, 137th, 139th and 140th sessions",
+    "source_url": "https://www.ctn1986.com/index.php?c=content&a=show&id=105320"
+   }
+  ],
+  "notes": "Middle East exports and Arab-market fabrics are documented, but no named Saudi customer, SABER experience, Gulf trade fair or KSA customs data was found. The company's own export arm (Hebei Jifang Import & Export) handles exports; AEO status is claimed but unverified."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "admin@weibaolaitex.com",
+    "label": "general / sales (website)",
+    "source_url": "https://www.wbltextile.com/contact.html"
+   },
+   {
+    "value": "jenny@weibaolaitex.com",
+    "label": "sales – Manager Li (sinotex listing, 2023)",
+    "source_url": "https://m.sinotex.cn/M/SalePb.asp?Did=23815&id=186961"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 15100172032",
+    "label": "sales (website)",
+    "source_url": "https://www.wbltextile.com/contact.html"
+   },
+   {
+    "value": "+86 18832112983",
+    "label": "sales mobile – Manager Li (sinotex listing, 2023)",
+    "source_url": "https://m.sinotex.cn/M/SalePb.asp?Did=23815&id=186961"
+   },
+   {
+    "value": "+86 311 86252853",
+    "label": "landline (sinotex listing, 2023)",
+    "source_url": "https://m.sinotex.cn/M/SalePb.asp?Did=23815&id=186961"
+   },
+   {
+    "value": "+86 311 88618966",
+    "label": "export arm Hebei Jifang Import & Export – sales manager Wang Jing",
+    "source_url": "http://fd1707.com/showcorp.asp?corpid=22035"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://wbltextile.com/",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/april0302/",
+   "https://www.made-in-china.com/showroom/helen201413/",
+   "https://wbltextile.goldsupplier.com/",
+   "https://wbltextile.en.ec21.com/",
+   "https://www.facebook.com/p/Shijiazhuang-Weibaolai-Textile-CoLTD-100076786843474/"
+  ],
+  "people": [
+   {
+    "name": "Helen Liu",
+    "title": "Sales Manager, Sales Department",
+    "source_url": "https://www.made-in-china.com/showroom/helen201413/"
+   },
+   {
+    "name": "April Zhang",
+    "title": "Sales contact (title not given)",
+    "source_url": "https://www.made-in-china.com/showroom/april0302/"
+   },
+   {
+    "name": "Wang Jing (王静)",
+    "title": "Sales Department Manager, Hebei Jifang Import & Export (export arm)",
+    "source_url": "http://fd1707.com/showcorp.asp?corpid=22035"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 25,
+  "quality": 13,
+  "ksa_export": 16,
+  "scale": 9,
+  "contactability": 8
+ },
+ "summary": "Weibaolai Textile is an integrated spinning and weaving mill founded in 2004 in Zhao County, Shijiazhuang, with about 60,000 spindles and 600-800 shuttle and air-jet looms. It makes TC, CVC and cotton poplin, shirting, workwear, uniform, pocketing and thobe fabrics, mostly as grey cloth plus about 10 million m a year of dyed and printed fabric. A 2022 industry-association visit confirmed the mill, 380+ staff and grey fabric exported to the Middle East, and it is a regular Canton Fair exhibitor. It has an Arabic website and Arab robe fabrics, but no direct Saudi customer or SABER proof was found.",
+ "strengths": [
+  "Own spinning and weaving mill confirmed by an industry-association visit and local news",
+  "Large scale: about 60,000 spindles and 600+ looms",
+  "Shirting, uniform and thobe fabrics; Arabic website; Middle East exports",
+  "Regular Canton Fair (136th-140th) and Intertextile exhibitor; listed BCI supplier"
+ ],
+ "risks": [
+  "Much output is grey fabric and yarn; finished-fabric capacity is smaller",
+  "Also sells bedding and home-textile fabric",
+  "Registered capital and staff numbers differ between sources",
+  "OEKO-TEX, GRS and AEO claims unverified; no WeChat or WhatsApp published"
+ ],
+ "recommendation": "shortlist",
+ "sources": [
+  {
+   "title": "Weibaolai Textile – official website (home)",
+   "url": "https://wbltextile.com/"
+  },
+  {
+   "title": "Weibaolai Textile – About Us",
+   "url": "https://wbltextile.com/About.html"
+  },
+  {
+   "title": "Weibaolai Textile – Contact",
+   "url": "https://www.wbltextile.com/contact.html"
+  },
+  {
+   "title": "Weibaolai Textile – Arabian Robes product line",
+   "url": "https://www.wbltextile.com/Arabian-Robes/"
+  },
+  {
+   "title": "Weibaolai Textile – Arabic website",
+   "url": "https://www.wbltextile.com/arab/"
+  },
+  {
+   "title": "Weibaolai – Intertextile Shanghai Autumn 2026 release",
+   "url": "https://wbltextile.com/news/intertextile-shanghai-apparel-fabrics-fairautumn-edition-2026.html"
+  },
+  {
+   "title": "China Textile News – 139th Canton Fair report",
+   "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=124686"
+  },
+  {
+   "title": "China Textile News – Zhao County cluster report (2022)",
+   "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=105320"
+  },
+  {
+   "title": "Sohu – Hebei textile association visit to Zhao County mills (2022)",
+   "url": "https://www.sohu.com/a/542546531_121124373"
+  },
+  {
+   "title": "136th Canton Fair report – Shijiazhuang textile exhibitors",
+   "url": "http://reg.sjfzxm.com/news/index/600005"
+  },
+  {
+   "title": "36Kr company page with registry data",
+   "url": "https://pitchhub.36kr.com/project/2192423621173641"
+  },
+  {
+   "title": "华夏泰科 company page (credit code, type, status – seen in search results; page returned an error)",
+   "url": "https://www.huaxiataike.com/company/f5se0xYVXs5T6khXJ6g.html"
+  },
+  {
+   "title": "Baidu Baike entry (registered capital and scope seen in search snippet only; not opened)",
+   "url": "https://baike.baidu.com/item/%E7%9F%B3%E5%AE%B6%E5%BA%84%E7%BB%B4%E5%AE%9D%E8%8E%B1%E7%BA%BA%E7%BB%87%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/20923205"
+  },
+  {
+   "title": "纺道1707 – Hebei Jifang Import & Export (Weibaolai's export arm)",
+   "url": "http://fd1707.com/showcorp.asp?corpid=22035"
+  },
+  {
+   "title": "sinotex.cn grey-fabric listing with contacts (2023)",
+   "url": "https://m.sinotex.cn/M/SalePb.asp?Did=23815&id=186961"
+  },
+  {
+   "title": "Made-in-China showroom (April Zhang)",
+   "url": "https://www.made-in-china.com/showroom/april0302/"
+  },
+  {
+   "title": "Made-in-China showroom (Helen Liu)",
+   "url": "https://www.made-in-china.com/showroom/helen201413/"
+  },
+  {
+   "title": "Better Cotton supplier directory copy, 2021 (seen in search results)",
+   "url": "https://www.scribd.com/document/530960659/Better-Cotton-Suppliers-01-06-2021"
+  },
+  {
+   "title": "Shijiazhuang Daily – national textile 专精特新 enterprise list, 4th batch (2023; seen in search results)",
+   "url": "http://sjzrb.sjzdaily.com.cn/sjzrbpaper/pc/content/202311/10/content_145309.html"
+  }
+ ]
+}

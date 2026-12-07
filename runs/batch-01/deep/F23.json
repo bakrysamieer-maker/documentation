@@ -1,0 +1,308 @@
+{
+ "id": "F23",
+ "name_en": "Huafang Co., Ltd.",
+ "name_cn": "华纺股份有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "1999-09-03 (company limited by shares; the mill was founded in 1976 and started production in 1980)",
+  "registered_capital": "RMB 629,819,662 (share capital, 2025 annual report)",
+  "company_type": "Joint-stock company, listed on Shanghai Stock Exchange (600448), state-controlled (Binzhou SASAC)",
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "山东省滨州市东海一路118号 (118 Donghai 1st Road, Binzhou, Shandong)",
+  "status": "Active (listed and operating; 2025 annual report published April 2026)",
+  "credit_code": "91370000706385950B",
+  "risk_findings": [
+   "May 2025: Shandong CSRC bureau issued a warning letter (securities supervisory measure, not a penalty) to the company and four executives for not pre-announcing the 2024 loss",
+   "2025 net loss attributable to shareholders of RMB -260.6 million (financial weakness, not a legal finding)",
+   "2015 environmental notice (colour exceedance, building before approval) reported in 2016 press; 2025 annual report states no administrative penalties in the period"
+  ],
+  "source_urls": [
+   "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF",
+   "https://file.finance.qq.com/finance/hs/pdf/2025/10/16/1224714310.PDF",
+   "https://www.huaxiataike.com/company/f51P1R5FXcZa6UBYJ6g.html",
+   "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600448&id=11137619",
+   "https://finance.sina.cn/2016-11-28/detail-ifxyawmm3579922.d.html?from=wap"
+  ]
+ },
+ "location": {
+  "province": "Shandong",
+  "city": "Binzhou",
+  "factory_addresses": [
+   "118 Donghai 1st Road, Binzhou, Shandong (head office and mill complex, total site 670 mu, about 45 ha)"
+  ],
+  "industrial_cluster": "Binzhou, Shandong (Yellow River delta textile base; not one of the classic fabric clusters)",
+  "plant_area": "670 mu (about 44.7 ha) total site",
+  "other_sites": [
+   "Binzhou Garment Fabric Branch (dyeing and finishing of woven apparel fabric)",
+   "Binzhou Printed Cloth Branch (rotary-screen printing, wax prints)",
+   "Binzhou Home Textile Branch and Binzhou Garment Branch",
+   "Trading and brand subsidiaries (Huaruida, Huafang Commerce, Yingnong, Xiaoni)"
+  ],
+  "address_note": "Registered address and production complex are the same Binzhou site (address changed from 819 Huanghe 2nd Road in 2021). No office-only risk."
+ },
+ "capacity": {
+  "workforce": "2,974 employees, 2,439 in production (2025 annual report)",
+  "equipment": "Dyeing and finishing lines with German, Dutch and Italian equipment for woven apparel fabric; 13 printing lines including Zimmer 20-colour rotary-screen printers; 500+ sewing and quilting machines in home textiles. Greige fabric is mostly bought in (greige is 45.5% of dyed-fabric cost); no own loom count published.",
+  "monthly_output": "Dyed/printed fabric capacity 400M m/year (2025 output 258.6M m, about 21.5M m/month); garment-fabric branch 120M m/year; printing branch 120M m/year; home-textile fabric 50M m/year; garments 3.5M pieces/year",
+  "moq": null,
+  "lead_time": "Peak season about one month; off season within 15 working days (self-reported, Made-in-China)",
+  "main_products": [
+   "Dyed woven apparel fabrics: stretch, Tencel/lyocell, 100% cotton, polyester-cotton for shirts, trousers, casualwear and workwear",
+   "Printed fabrics, including real and imitation wax prints for Africa",
+   "Home-textile fabrics and bedding (secondary line)",
+   "Garments and workwear (small line)"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "OEKO-TEX Standard 100 (garment-fabric branch and home-textile branch)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "http://www.hfgf.cn/chanyely/fzml/gsjj"
+   },
+   {
+    "name": "Quality, environmental, energy, occupational health and safety, and IP management systems (five systems)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "http://www.hfgf.cn/"
+   },
+   {
+    "name": "BSCI",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.made-in-china.com/showroom/be02d6c316480fb7/"
+   },
+   {
+    "name": "CSCC social responsibility (home-textile branch)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "http://www.hfgf.cn/chanyely/jiafang/gsjj"
+   },
+   {
+    "name": "China Customs AEO certified enterprise",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Financial statements audited by Grant Thornton (Zhitong); annual report confirms production volumes and workforce",
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF",
+    "verified": true
+   },
+   {
+    "signal": "Self-described partner of Cotton Incorporated, Lenzing and DuPont; fabrics selected several times for 'China Fashion Fabrics'",
+    "source_url": "http://www.hfgf.cn/chanyely/fzml/gsjj",
+    "verified": false
+   }
+  ],
+  "notes": "Certificates are claimed on the company website, its annual report and a Made-in-China profile; none were checked in the OEKO-TEX database (no certificate numbers published). No SGS, BV, TUV or Intertek audit report was found. No brand customers are named in any source."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.hfgf.cn",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "Made-in-China showroom (Manufacturer/Factory)",
+   "Own brands Linpure and Xiaoni on Tmall, JD and Amazon (home textiles)",
+   "HFCPS digital procurement platform (华创迅采)"
+  ],
+  "news": [
+   {
+    "title": "华纺股份2025年营收29.40亿元，归母净利润-2.61亿元 (Sina Finance, Apr 2026)",
+    "url": "https://finance.sina.com.cn/stock/aiassist/yjbg/2026-04-22/doc-inhvkiye6142069.shtml"
+   },
+   {
+    "title": "毛利率下滑叠加汇兑损失 华纺股份2025年亏损超2亿元",
+    "url": "http://caijing.subaoxw.com/cjyw/2026/0427/263940.html"
+   },
+   {
+    "title": "华纺股份：公司内部生产经营秩序正常 (Sohu)",
+    "url": "https://www.sohu.com/a/893061300_477212"
+   },
+   {
+    "title": "年报亏损未预告，华纺股份及董事长等人被警示 (Sohu)",
+    "url": "https://www.sohu.com/a/898114112_121010226"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "North America",
+   "Europe",
+   "Africa",
+   "Southeast Asia (Vietnam, Bangladesh garment makers)",
+   "Japan and South Korea",
+   "Oceania",
+   "Middle East (self-reported; home-textile customers added in 2024)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Made-in-China profile lists 'Mid East' among main markets; export share over 90%; own export licence",
+    "source_url": "https://www.made-in-china.com/showroom/be02d6c316480fb7/"
+   },
+   {
+    "signal": "2024 annual report: the home-textile unit won new customers in the Middle East, Mexico, Russia, Australia and Central Asia (home textiles, not apparel fabric)",
+    "source_url": "http://static.cninfo.com.cn/finalpage/2025-04-22/1223183571.PDF"
+   },
+   {
+    "signal": "Own import-export rights since 1995 (approved by the State Economic and Trade Commission)",
+    "source_url": "http://www.hfgf.cn/"
+   },
+   {
+    "signal": "China Customs AEO certified enterprise",
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+   },
+   {
+    "signal": "Exports 83.95% of main-business revenue (RMB 2.43 bn in 2025)",
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+   }
+  ],
+  "notes": "Large, experienced exporter with AEO status and a self-reported Middle East market, but no named Saudi customer, SABER experience, Saudi or Gulf trade fair, or thobe/abaya product was found. The only dated Middle East evidence relates to home textiles."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "news@hfyr.cn",
+    "label": "General company email",
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+   },
+   {
+    "value": "Hfzqb@hfyr.cn",
+    "label": "Securities department / board secretary (investor relations, not sales)",
+    "source_url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86-543-3288286",
+    "label": "Garment Fabric Branch (apparel fabric sales unit)",
+    "source_url": "http://www.hfgf.cn/contacts/"
+   },
+   {
+    "value": "+86-543-3288278",
+    "label": "Printed Cloth Branch",
+    "source_url": "http://www.hfgf.cn/contacts/"
+   },
+   {
+    "value": "+86-543-3288655",
+    "label": "Marketing management department",
+    "source_url": "http://www.hfgf.cn/contacts/"
+   },
+   {
+    "value": "+86-543-3288608",
+    "label": "Head office",
+    "source_url": "http://www.hfgf.cn/contacts/"
+   },
+   {
+    "value": "400-6588609",
+    "label": "Customer service hotline",
+    "source_url": "http://www.hfgf.cn/contacts/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "http://www.hfgf.cn",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/be02d6c316480fb7/",
+   "https://public.foursource.com/profile/fabrics/huafang-coltd-1d015de3059eb8754a365b5bbc735818"
+  ],
+  "people": [
+   {
+    "name": "Mr. Chris",
+    "title": "Contact person on Made-in-China profile",
+    "source_url": "https://www.made-in-china.com/showroom/be02d6c316480fb7/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 26,
+  "quality": 13,
+  "ksa_export": 13,
+  "scale": 9,
+  "contactability": 6
+ },
+ "summary": "Huafang is a state-controlled, Shanghai-listed dyeing and printing mill in Binzhou, Shandong, with about 3,000 staff on a 670-mu site. Its main business is finished woven fabric: a 120-million-metre apparel fabric branch (stretch, Tencel, cotton and poly-cotton for shirts, trousers and workwear) and a 120-million-metre printing branch (largely wax prints for Africa); home textiles are a secondary line at about 16% of revenue. It mostly buys greige fabric and dyes, prints and finishes it in its own plants. It exports over 80% of sales, holds China Customs AEO status and lists the Middle East as a market, but there is no direct proof of sales to Saudi Arabia.",
+ "strengths": [
+  "Verified own dyeing, printing and finishing plants (listed company, 2,439 production staff)",
+  "Large capacity: 400M m/year of dyed and printed fabric, 120M m of it apparel fabric",
+  "Experienced exporter (84% of revenue) with own export rights and AEO customs status",
+  "Middle East listed as a market; also strong in Africa printed fabrics"
+ ],
+ "risks": [
+  "Does not weave its own greige in volume; buys greige fabric, so quality depends on outside weavers",
+  "Lost RMB 261M in 2025 and received a CSRC warning letter in 2025 (financial and governance risk)",
+  "No Saudi customers, SABER experience or Gulf trade fairs found; Middle East evidence is self-reported or home-textile only",
+  "Certificates self-reported and not database-checked; no brand customers named",
+  "No sales email, WeChat or WhatsApp published; contact is mainly by phone",
+  "Sizeable home-textile line alongside apparel fabric"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "华纺股份有限公司2025年年度报告 (cninfo)",
+   "url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260422/a518053ab10048d095678990f5e0278f.PDF"
+  },
+  {
+   "title": "华纺股份有限公司2024年年度报告 (cninfo)",
+   "url": "http://static.cninfo.com.cn/finalpage/2025-04-22/1223183571.PDF"
+  },
+  {
+   "title": "华纺股份有限公司章程 (Oct 2025)",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/10/16/1224714310.PDF"
+  },
+  {
+   "title": "Huafang official website (Chinese)",
+   "url": "http://www.hfgf.cn/"
+  },
+  {
+   "title": "Huafang Garment Fabric Branch profile",
+   "url": "http://www.hfgf.cn/chanyely/fzml/gsjj"
+  },
+  {
+   "title": "Huafang Printed Cloth Branch profile",
+   "url": "http://www.hfgf.cn/chanyely/huabu/gsjj"
+  },
+  {
+   "title": "Huafang Home Textile Branch profile",
+   "url": "http://www.hfgf.cn/chanyely/jiafang/gsjj"
+  },
+  {
+   "title": "Huafang contact page",
+   "url": "http://www.hfgf.cn/contacts/"
+  },
+  {
+   "title": "Huafang Co., Ltd - Made-in-China showroom",
+   "url": "https://www.made-in-china.com/showroom/be02d6c316480fb7/"
+  },
+  {
+   "title": "华纺股份有限公司信息 - 华夏泰科 (registry aggregator)",
+   "url": "https://www.huaxiataike.com/company/f51P1R5FXcZa6UBYJ6g.html"
+  },
+  {
+   "title": "华纺股份：关于公司及相关责任人收到山东证监局警示函的公告 (Sina)",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600448&id=11137619"
+  },
+  {
+   "title": "迪士尼授权商华纺劲爆环保违规 (Sina, 2016)",
+   "url": "https://finance.sina.cn/2016-11-28/detail-ifxyawmm3579922.d.html?from=wap"
+  },
+  {
+   "title": "华纺股份2025年营收29.40亿元 (Sina Finance)",
+   "url": "https://finance.sina.com.cn/stock/aiassist/yjbg/2026-04-22/doc-inhvkiye6142069.shtml"
+  },
+  {
+   "title": "Huafang co.,ltd - Foursource profile",
+   "url": "https://public.foursource.com/profile/fabrics/huafang-coltd-1d015de3059eb8754a365b5bbc735818"
+  }
+ ]
+}
