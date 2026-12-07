@@ -1,0 +1,284 @@
+{
+ "id": "G11",
+ "name_en": "Shandong Renoir Apparel Co., Ltd.",
+ "name_cn": "山东雷诺服饰有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2011-12-27 (the Renoir brand dates from 1997; the made-in-china.com profile text also says 'built in 1999')",
+  "registered_capital": "RMB 135 million (approval date 2023-07-14, maigoo.com). Older records show RMB 110 million.",
+  "company_type": "Limited liability company, wholly owned by one corporate shareholder (a subsidiary of Shandong Daiyin Textile & Garment Group)",
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "89 Leigushi Street, Taishan District, Tai'an, Shandong (泰安市泰山区擂鼓石大街89号). An older record gives 山东泰山工业园区 (泰安市泰山区上高街道).",
+  "status": "Operating (在营/开业), per a customs-registry data page",
+  "credit_code": "913709005887823565",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.maigoo.com/company/20145.html",
+   "https://hs.bianmachaxun.com/qcc_company/details/920843",
+   "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+  ]
+ },
+ "location": {
+  "province": "Shandong",
+  "city": "Tai'an",
+  "factory_addresses": [
+   "Leigushi Street 89, Tai'an, Shandong (made-in-china.com factory address; the same as the Daiyin Group head office, 山东省泰安市擂鼓石路北街89号)"
+  ],
+  "industrial_cluster": "Tai'an, Shandong. This is a Daiyin Group textile and garment base, not one of the classic garment clusters.",
+  "plant_area": "22,370 m² (made-in-china.com, self-reported)",
+  "other_sites": [
+   "The parent Daiyin Group says it has 12 garment factories (made-in-china.com profile)",
+   "Group garment factories in Cambodia (2nd 700-worker plant built in 2023) and Yunnan (壹加服饰, 2025)",
+   "Group sales offices in the USA (Renoir Fashion, Los Angeles warehouse) and Canada",
+   "Design centres claimed in Paris, Milan, Shanghai and Guangzhou (group 2019 CSR report)"
+  ],
+  "address_note": "The registered address (2023) matches the factory address given on made-in-china.com and the group head office at 89 Leigushi Street. This is a group industrial site, not an office-only address."
+ },
+ "capacity": {
+  "workforce": "512 employees (made-in-china.com profile with a BV audit). Another made-in-china.com showroom claims 1,000+ production workers. A brand directory says 2,000+. All are self-reported or platform-listed.",
+  "equipment": "7 production lines (made-in-china.com). German hanging-conveyor suit production line, worth more than RMB 400 million (group 2019 CSR report). The Renoir smart-manufacturing suit project is a Shandong provincial demonstration project.",
+  "monthly_output": "70,000 suit sets, 150,000 casual pieces and 100,000 jeans per month (made-in-china.com, self-reported). Annual capacity is 1.2 million suits (group CSR report).",
+  "moq": "Product listings show a minimum order of 500 pieces. The company profile says MOQ is 1.",
+  "lead_time": "Peak season 1-3 to 3-6 months on the showroom listing. Profile: within 15 working days to one month.",
+  "main_products": [
+   "Men's suits (single- and double-breasted, peak lapel)",
+   "Blazers and sport jackets",
+   "Trousers",
+   "Coats (wool)",
+   "Uniforms and corporate workwear",
+   "Business-casual wear and shirts"
+  ],
+  "customers": [
+   "Air Canada (uniform business, group CSR report, self-reported)",
+   "Alaska Airlines (uniform business, group CSR report, self-reported)",
+   "Siemens Germany (uniform business, group CSR report, self-reported)",
+   "China Construction Bank, ICBC, China Post, China Railway (uniform business, group CSR report, self-reported)",
+   "Renoir Fashion Inc. (USA, group trading arm; US import records)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001:2015",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   },
+   {
+    "name": "ISO 14001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   },
+   {
+    "name": "ISO 45001:2018",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   },
+   {
+    "name": "BSCI (written 'BSIC' in the profile text)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   },
+   {
+    "name": "WRAP and retailer compliance evaluations (NEXT, ICS, Tesco, Walmart, Kmart)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Bureau Veritas (BV) audited supplier on made-in-china.com, audit report no. MIC-ASR2551375. It confirms Manufacturer & Trading Company, 512 employees and a 22,370 m² plant. The audit date is not shown.",
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html",
+    "verified": true
+   }
+  ],
+  "notes": "One third-party audit (BV via made-in-china.com) is confirmed. The ISO, BSCI, WRAP and retailer evaluations are listed by the company and were not checked against certificate databases. The OEKO-TEX, GOTS and Textile Exchange databases were not checked because the company claims none of those. The group is also called a 'China Import & Export Quality Integrity Enterprise' (daiyin.com, self-reported)."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.daiyin.com/ (parent group site with a Renoir section; no standalone Renoir site found)",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://renoir18.en.made-in-china.com/",
+   "https://www.made-in-china.com/showroom/vicky0526/",
+   "https://www.maigoo.com/brand/23178.html"
+  ],
+  "news": [
+   {
+    "title": "「这就是中国纺织」岱银集团：打造全球化纺织服装综合服务提供商 (China Textile Magazine, Oct 2022)",
+    "url": "https://www.sohu.com/a/595554880_121229348"
+   },
+   {
+    "title": "岱银集团2019年度社会责任报告 (Renoir: German hanging suit line, 1.2M suits/year)",
+    "url": "http://www.daiyin.com/newsdetail.aspx?NewsId=257&cateid=90"
+   },
+   {
+    "title": "岱银集团 闪光足迹 (group history: 2009 suit workshop with 1.2M suits/year)",
+    "url": "http://www.daiyin.com/history.aspx?CateId=16&CId=16"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "USA",
+   "Canada",
+   "Australia / Oceania",
+   "Europe (Germany, Netherlands)",
+   "New Zealand",
+   "Japan"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Made-in-china.com lists main markets as Oceania. The showroom lists North America and Eastern and Western Europe. No Middle East market is listed.",
+    "source_url": "https://m.made-in-china.com/company-renoir18/info.html"
+   },
+   {
+    "signal": "Customs-data page shows exports to the US (USD 10-50M), Australia (USD 5-10M) and Germany (USD 1-5M). No Gulf destinations are shown.",
+    "source_url": "https://hs.bianmachaxun.com/qcc_company/details/920843"
+   },
+   {
+    "signal": "Import/export rights are in the business scope (进出口业务), and the company has 13 export years (made-in-china.com).",
+    "source_url": "https://hs.bianmachaxun.com/qcc_company/details/920843"
+   },
+   {
+    "signal": "Exhibited at the 137th Canton Fair (Apr 2025), Phase 3, Men's & Women's Wear (Tai'an delegation booth table).",
+    "source_url": "https://swj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=1499fdb52193435b922b90ef59d53aed.pdf"
+   }
+  ],
+  "notes": "This is an experienced exporter, mainly to North America, Australia and Europe. No Saudi, GCC or Middle East customers, SABER experience, Arabic catalog or Gulf trade fairs were found in English or Chinese searches. The group's Belt-and-Road plans mention Southeast Asia and Morocco, not the Gulf."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "office@daiyin.com",
+    "label": "general, parent Daiyin Group head office (not a Renoir sales address)",
+    "source_url": "http://www.daiyin.com/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 538 6117569",
+    "label": "general, parent Daiyin Group head office",
+    "source_url": "http://www.daiyin.com/"
+   },
+   {
+    "value": "+86 538 6115373 (fax)",
+    "label": "fax, parent Daiyin Group head office",
+    "source_url": "http://www.daiyin.com/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [
+   {
+    "value": "https://www.linkedin.com/company/shandong-renoir-apparel-co.-ltd",
+    "label": "company page (URL from search results; not opened)",
+    "source_url": "https://www.linkedin.com/company/shandong-renoir-apparel-co.-ltd"
+   }
+  ],
+  "website": null,
+  "b2b_profiles": [
+   "https://renoir18.en.made-in-china.com/",
+   "https://www.made-in-china.com/showroom/vicky0526/"
+  ],
+  "people": [
+   {
+    "name": "Mr. William Zhang",
+    "title": "Contact person (title not given), made-in-china.com renoir18 profile",
+    "source_url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+   },
+   {
+    "name": "Miss Vicky",
+    "title": "Sales, Dpt 15",
+    "source_url": "https://www.made-in-china.com/showroom/vicky0526/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 26,
+  "quality": 17,
+  "ksa_export": 7,
+  "scale": 9,
+  "contactability": 5
+ },
+ "summary": "Shandong Renoir Apparel is the suit and garment arm of the large Daiyin Textile & Garment Group in Tai'an, Shandong. It makes woven tailored clothing: men's suits, blazers, trousers, coats and corporate uniforms, sold under its own Renoir brand and as OEM/ODM. Bureau Veritas audited the factory for made-in-china.com and lists 512 employees and a 22,370 m² plant. The group reports a German hanging suit line with 1.2 million suits a year. It exports mainly to the USA, Canada, Australia and Europe, and no Saudi or Middle East sales were found, so KSA readiness is weak.",
+ "strengths": [
+  "BV-audited own factory, backed by a large integrated textile group (spinning, denim, woolen fabric)",
+  "Woven tailoring specialist: suits, blazers, trousers, coats and uniforms",
+  "Large capacity: about 70,000 suit sets a month, 1.2 million suits a year",
+  "Uniform programmes for named corporate clients (Air Canada, Alaska Airlines, Siemens), self-reported",
+  "Long export record with its own import/export rights and a US sales arm",
+  "Exhibited at the 137th Canton Fair (2025), Phase 3"
+ ],
+ "risks": [
+  "No Saudi, GCC or Middle East export evidence, and no SABER experience found",
+  "No direct sales email, phone, WeChat or WhatsApp published for Renoir. Only group head-office contacts and made-in-china.com inquiry forms were found",
+  "Profile data conflicts: established 1999 vs 2011, and 512 vs 1,000+ vs 2,000+ workers",
+  "BSCI, WRAP and ISO certificates are self-listed and were not checked against databases",
+  "Insured-employee count (参保人数) was not found"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Made-in-China company profile (BV audit MIC-ASR2551375)",
+   "url": "https://renoir18.en.made-in-china.com/company-Shandong-Renoir-Apparel-Co-Ltd-.html"
+  },
+  {
+   "title": "Made-in-China mobile company overview",
+   "url": "https://m.made-in-china.com/company-renoir18/info.html"
+  },
+  {
+   "title": "Made-in-China showroom (vicky0526)",
+   "url": "https://www.made-in-china.com/showroom/vicky0526/"
+  },
+  {
+   "title": "Maigoo company registry summary",
+   "url": "https://www.maigoo.com/company/20145.html"
+  },
+  {
+   "title": "Maigoo Renoir brand page",
+   "url": "https://www.maigoo.com/brand/23178.html"
+  },
+  {
+   "title": "通关网 registry and customs trade data",
+   "url": "https://hs.bianmachaxun.com/qcc_company/details/920843"
+  },
+  {
+   "title": "Daiyin Group website (contacts, group profile)",
+   "url": "http://www.daiyin.com/"
+  },
+  {
+   "title": "Daiyin Group history",
+   "url": "http://www.daiyin.com/history.aspx?CateId=16&CId=16"
+  },
+  {
+   "title": "Daiyin Group 2019 CSR report",
+   "url": "http://www.daiyin.com/newsdetail.aspx?NewsId=257&cateid=90"
+  },
+  {
+   "title": "China Textile Magazine via Sohu, Daiyin Group feature (2022)",
+   "url": "https://www.sohu.com/a/595554880_121229348"
+  },
+  {
+   "title": "Tai'an Commerce Bureau 137th Canton Fair booth table",
+   "url": "https://swj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=1499fdb52193435b922b90ef59d53aed.pdf"
+  },
+  {
+   "title": "ImportGenius: Renoir Fashion Inc import records",
+   "url": "https://www.importgenius.com/importers/renoir-fashion-inc"
+  },
+  {
+   "title": "LinkedIn company URL (from search results, not opened)",
+   "url": "https://www.linkedin.com/company/shandong-renoir-apparel-co.-ltd"
+  }
+ ]
+}
