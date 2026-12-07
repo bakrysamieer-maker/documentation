@@ -17,6 +17,10 @@ Usage:
         Add this batch's suppliers to data/processed.json and its unused candidates to data/backlog.json.
     batch.py known-names
         Print the names already processed (JSON), for the next discovery run.
+    batch.py check-deep RUN_DIR [ID ...]
+        Validate deep/<id>.json profiles against schemas/deep-dive.schema.json.
+    batch.py assemble-deep RUN_DIR
+        Merge every valid deep/<id>.json into 3-deep-dive.json.
 """
 import argparse
 import json
@@ -237,6 +241,38 @@ def registry(run_dir):
     print(f'processed: {len(processed)} suppliers in total; backlog: {len(backlog)} candidates')
 
 
+def check_deep(run_dir, ids):
+    import jsonschema
+    schema = read_json(ROOT / 'schemas' / 'deep-dive.schema.json')
+    deep_dir = Path(run_dir) / 'deep'
+    paths = [deep_dir / f'{i}.json' for i in ids] if ids else sorted(deep_dir.glob('*.json'))
+    valid = []
+    for path in paths:
+        if not path.exists():
+            print(f'{path.stem}: MISSING')
+            continue
+        try:
+            profile = read_json(path)
+            jsonschema.validate(profile, schema)
+        except (ValueError, jsonschema.ValidationError) as error:
+            where = '/'.join(str(x) for x in getattr(error, 'absolute_path', []))
+            print(f'{path.stem}: INVALID at {where or "(root)"}: {getattr(error, "message", error)}')
+            continue
+        if profile['id'] != path.stem:
+            print(f'{path.stem}: INVALID: id field is {profile["id"]!r}')
+            continue
+        print(f'{path.stem}: OK ({profile["final_verdict"]}, total {sum(profile["scores"].values())})')
+        valid.append(profile)
+    return valid
+
+
+def assemble_deep(run_dir):
+    profiles = check_deep(run_dir, [])
+    order = {c['id']: i for i, c in enumerate(read_json(Path(run_dir) / '1-discovery.json', {}).get('selected', []))}
+    write_json(Path(run_dir) / '3-deep-dive.json', sorted(profiles, key=lambda p: order.get(p['id'], 999)))
+    print(f'3-deep-dive.json: {len(profiles)} profiles')
+
+
 def known_names():
     return [p['name_en'] for p in read_json(DATA / 'processed.json', [])]
 
@@ -260,6 +296,11 @@ def main():
     p = sub.add_parser('registry')
     p.add_argument('run_dir')
     sub.add_parser('known-names')
+    p = sub.add_parser('check-deep')
+    p.add_argument('run_dir')
+    p.add_argument('ids', nargs='*')
+    p = sub.add_parser('assemble-deep')
+    p.add_argument('run_dir')
     args = parser.parse_args()
 
     if args.command == 'save-discovery':
@@ -272,6 +313,11 @@ def main():
         save_report(args.run_dir, args.workflow_dir)
     elif args.command == 'registry':
         registry(args.run_dir)
+    elif args.command == 'check-deep':
+        if len(check_deep(args.run_dir, args.ids)) != len(args.ids or []) and args.ids:
+            raise SystemExit(1)
+    elif args.command == 'assemble-deep':
+        assemble_deep(args.run_dir)
     elif args.command == 'known-names':
         print(json.dumps(known_names(), ensure_ascii=False))
 

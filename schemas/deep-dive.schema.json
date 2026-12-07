@@ -1,0 +1,659 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "name_en": {
+   "type": "string"
+  },
+  "name_cn": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "segment": {
+   "type": "string",
+   "enum": [
+    "garment",
+    "fabric"
+   ]
+  },
+  "final_verdict": {
+   "type": "string",
+   "enum": [
+    "CONFIRMED",
+    "REJECT"
+   ]
+  },
+  "reject_reason": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "registry": {
+   "type": "object",
+   "properties": {
+    "established": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "registered_capital": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "company_type": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "production_in_scope": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "insured_employees": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "registered_address": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "status": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "credit_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "risk_findings": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "source_urls": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "established",
+    "registered_capital",
+    "company_type",
+    "production_in_scope",
+    "insured_employees",
+    "registered_address",
+    "status",
+    "credit_code",
+    "risk_findings",
+    "source_urls"
+   ]
+  },
+  "location": {
+   "type": "object",
+   "properties": {
+    "province": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "factory_addresses": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "industrial_cluster": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "plant_area": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "other_sites": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "address_note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "province",
+    "city",
+    "factory_addresses",
+    "industrial_cluster",
+    "plant_area",
+    "other_sites",
+    "address_note"
+   ]
+  },
+  "capacity": {
+   "type": "object",
+   "properties": {
+    "workforce": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "equipment": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "monthly_output": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "moq": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "lead_time": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "main_products": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "customers": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "workforce",
+    "equipment",
+    "monthly_output",
+    "moq",
+    "lead_time",
+    "main_products",
+    "customers"
+   ]
+  },
+  "quality": {
+   "type": "object",
+   "properties": {
+    "certifications": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "holder_match": {
+        "type": [
+         "boolean",
+         "null"
+        ]
+       },
+       "verified": {
+        "type": "boolean"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name",
+       "holder_match",
+       "verified",
+       "source_url"
+      ]
+     }
+    },
+    "audits": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "signal": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       },
+       "verified": {
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "signal",
+       "source_url",
+       "verified"
+      ]
+     }
+    },
+    "notes": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "certifications",
+    "audits",
+    "notes"
+   ]
+  },
+  "chinese_web": {
+   "type": "object",
+   "properties": {
+    "chinese_website": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "store_1688": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "wechat_official_account": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "other_platforms": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "news": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title",
+       "url"
+      ]
+     }
+    }
+   },
+   "required": [
+    "chinese_website",
+    "store_1688",
+    "wechat_official_account",
+    "other_platforms",
+    "news"
+   ]
+  },
+  "ksa_export": {
+   "type": "object",
+   "properties": {
+    "rating": {
+     "type": "string",
+     "enum": [
+      "strong",
+      "moderate",
+      "weak",
+      "unknown"
+     ]
+    },
+    "markets": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "saso_saber": {
+     "type": "string",
+     "enum": [
+      "yes",
+      "no",
+      "unknown"
+     ]
+    },
+    "signals": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "signal": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "signal",
+       "source_url"
+      ]
+     }
+    },
+    "notes": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "rating",
+    "markets",
+    "saso_saber",
+    "signals",
+    "notes"
+   ]
+  },
+  "contacts": {
+   "type": "object",
+   "properties": {
+    "emails": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "label",
+       "source_url"
+      ]
+     }
+    },
+    "phones": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "label",
+       "source_url"
+      ]
+     }
+    },
+    "wechat": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "label",
+       "source_url"
+      ]
+     }
+    },
+    "whatsapp": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "label",
+       "source_url"
+      ]
+     }
+    },
+    "linkedin": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "label",
+       "source_url"
+      ]
+     }
+    },
+    "website": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "b2b_profiles": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "people": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "source_url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name",
+       "title",
+       "source_url"
+      ]
+     }
+    }
+   },
+   "required": [
+    "emails",
+    "phones",
+    "wechat",
+    "whatsapp",
+    "linkedin",
+    "website",
+    "b2b_profiles",
+    "people"
+   ]
+  },
+  "scores": {
+   "type": "object",
+   "properties": {
+    "factory": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 30
+    },
+    "quality": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 25
+    },
+    "ksa_export": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 25
+    },
+    "scale": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 10
+    },
+    "contactability": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 10
+    }
+   },
+   "required": [
+    "factory",
+    "quality",
+    "ksa_export",
+    "scale",
+    "contactability"
+   ]
+  },
+  "summary": {
+   "type": "string"
+  },
+  "strengths": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "risks": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "recommendation": {
+   "type": "string",
+   "enum": [
+    "shortlist",
+    "consider",
+    "low_priority"
+   ]
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "title",
+     "url"
+    ]
+   }
+  }
+ },
+ "required": [
+  "id",
+  "name_en",
+  "name_cn",
+  "segment",
+  "final_verdict",
+  "reject_reason",
+  "registry",
+  "location",
+  "capacity",
+  "quality",
+  "chinese_web",
+  "ksa_export",
+  "contacts",
+  "scores",
+  "summary",
+  "strengths",
+  "risks",
+  "recommendation",
+  "sources"
+ ]
+}
