@@ -291,9 +291,13 @@ def merged_contacts(profile, vet):
 
 # ---------- profile ----------
 
-def place(p):
+def place(p, short=False):
+    """City and province; short drops the notes agents add in brackets or after a semicolon."""
     loc = p.get('location') or {}
-    return ', '.join(x for x in [loc.get('city'), loc.get('province')] if x)
+    parts = [loc.get('city'), loc.get('province')]
+    if short:
+        parts = [re.split(r'\s*[(（;；]', x)[0].strip() if x else x for x in parts]
+    return ', '.join(x for x in parts if x)
 
 
 def profile_story(p, entry, vet, cand, st, segment_size, batch_label, outline_level=0):
@@ -304,8 +308,8 @@ def profile_story(p, entry, vet, cand, st, segment_size, batch_label, outline_le
     left = [Paragraph(rich(p['name_en']), st['h1'])]
     if p.get('name_cn'):
         left.append(Paragraph(rich(p['name_cn']), st['h1_cn']))
-    established = (p.get('registry') or {}).get('established')
-    meta_bits = [SEGMENT_LABEL.get(p['segment'], p['segment']), place(p), f'est. {established}' if established else None,
+    year = re.search(r'(18|19|20)\d\d', (p.get('registry') or {}).get('established') or '')
+    meta_bits = [SEGMENT_LABEL.get(p['segment'], p['segment']), place(p, short=True), f'est. {year.group(0)}' if year else None,
                  f"ID {p['id']}"]
     left.append(Paragraph(rich(' · '.join(b for b in meta_bits if b)), st['small']))
     badge = Table([[Paragraph(REC_LABEL.get(rec, rec.upper()), st['badge'])], [Paragraph(f'{total}/100', st['badge_big'])]],
@@ -524,7 +528,7 @@ def summary_story(discovery, vetting, deep, report, ranked, st, batch_label, dat
             rows.append([
                 str(entry['rank']),
                 name,
-                rich(place(p)) or NOT_FOUND,
+                rich(place(p, short=True)) or NOT_FOUND,
                 f"<b>{entry['final_score']}</b>",
                 colored(rating, KSA_COLOR.get(rating, '#5B6675'), True),
                 colored(REC_LABEL.get(rec, rec), REC_COLOR.get(rec, MUTED).hexval().replace('0x', '#'), True),
@@ -532,7 +536,7 @@ def summary_story(discovery, vetting, deep, report, ranked, st, batch_label, dat
             ])
         if rows:
             story.append(grid_table(['#', 'Company', 'Location', 'Score', 'KSA', 'Advice', 'Why'], rows,
-                                    [7 * mm, 44 * mm, 24 * mm, 14 * mm, 20 * mm, 25 * mm, CONTENT_W - 134 * mm], st))
+                                    [9 * mm, 44 * mm, 24 * mm, 14 * mm, 20 * mm, 25 * mm, CONTENT_W - 136 * mm], st))
         else:
             story.append(Paragraph('No confirmed suppliers in this segment.', st['body']))
 
