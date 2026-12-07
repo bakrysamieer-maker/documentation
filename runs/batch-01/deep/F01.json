@@ -1,0 +1,241 @@
+{
+ "id": "F01",
+ "name_en": "Zhejiang Baofang Printing & Dyeing Co., Ltd.",
+ "name_cn": "浙江宝纺印染有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2002-03-26 (third-party registry summary; company site says founded 2002)",
+  "registered_capital": "RMB 100 million (10,000万元), per third-party registry summaries",
+  "company_type": "Limited liability company (natural-person invested or controlled); legal representative 虞宝木 (Yu Baomu)",
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": "Xingbin Road, Binhai Industrial Zone, Keqiao District, Shaoxing (third-party registry summary); company gives No. 2970 Xingbin Road",
+  "status": "存续 (active), per third-party registry summary",
+  "credit_code": "91330621737791003R",
+  "risk_findings": [
+   "行政处罚: fined on 2021-02-09 by the Shaoxing statistics bureau for providing untrue statistical data; the bureau published a credit-repair notice on 2022-04-06 saying the company had met its obligations"
+  ],
+  "source_urls": [
+   "https://www.huaxiataike.com/company/LptLgBQVVspe6kxWIa0.html",
+   "https://tjj.sx.gov.cn/art/2022/4/6/art_1229496478_58872201.html"
+  ]
+ },
+ "location": {
+  "province": "Zhejiang",
+  "city": "Shaoxing (Keqiao District, Binhai Industrial Zone / Ma'an Subdistrict)",
+  "factory_addresses": [
+   "No. 2970 Xingbin Road, Binhai Industrial Zone, Keqiao District, Shaoxing, Zhejiang (company site; same address in government environmental impact notices)"
+  ],
+  "industrial_cluster": "Shaoxing Keqiao printing and dyeing cluster",
+  "plant_area": "168 mu (about 112,000 m2), self-reported on company site; an older texindex listing says 130,000 m2",
+  "other_sites": [
+   "Older texindex listing gives a sales office at 4F DaZhong Business Bldg, 688 Chengnan Road, Shaoxing (date unknown)"
+  ],
+  "address_note": "The registered address and the factory address are the same Binhai Industrial Zone site. Government environmental impact notices (2020 and 2025) for a 180 million m/year upgrade project at No. 2970 Xingbin Road confirm a real printing and dyeing plant there. The mill prints and dyes; a 2020 article says it planned to open its own greige weaving mill, so greige cloth may be bought in."
+ },
+ "capacity": {
+  "workforce": "Self-reported: more than 1,200 employees (company site).",
+  "equipment": "Self-reported: 17 printing/dyeing production lines (2020 article on company site); 12 automatic labelling machines; in-house designed double-width washing equipment.",
+  "monthly_output": "Self-reported: about 300 million m a year (about 25 million m a month) per company site; Made-in-China says 15 million m a month. 2019 output was 320 million m, RMB 1.14 billion output value.",
+  "moq": "About 123,000-138,000 yards per item on Made-in-China listings.",
+  "lead_time": null,
+  "main_products": [
+   "100% cotton real wax printed fabric",
+   "Imitation wax printed fabric",
+   "Java, ABC, Super and tie-dye style printed cotton fabric for African dress"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "National High-Tech Enterprise (国家高新技术企业)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.baofanggroup.com/p/rongyu.html"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Government environmental impact assessment notice for its 180 million m/year upgrade project (Zhejiang Department of Ecology and Environment, 2020; Shaoxing, 2025).",
+    "source_url": "http://sthjt.zj.gov.cn/art/2020/12/14/art_1229731960_17805.html",
+    "verified": true
+   },
+   {
+    "signal": "Listed in the Keqiao District emergency management bureau 2023 safety inspection plan (inspection list, not a penalty).",
+    "source_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/dda324dc0acc4fefa034712db744223b.pdf",
+    "verified": true
+   }
+  ],
+  "notes": "No OEKO-TEX, GOTS, GRS or third-party social audit was found; these databases were not searchable by name here. Industry honours (China Dyeing and Printing Association vice-president unit, CNTAC competitiveness lists, 'BAOFANG' China well-known trademark) are stated on its own site only."
+ },
+ "chinese_web": {
+  "chinese_website": "https://www.baofanggroup.com/",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://zhejiangbaofang.cn.texnet.com.cn/",
+   "http://baofang.texindex.com/",
+   "https://www.made-in-china.com/showroom/zhejiangbaofang/"
+  ],
+  "news": [
+   {
+    "title": "浙江宝纺印染：从“静以待时”到“时不我待” (media report reposted on company site)",
+    "url": "https://www.baofanggroup.com/news/446.html"
+   },
+   {
+    "title": "浙江宝纺印染有限公司年产1.8亿米高档印染面料升级技改项目环评公示",
+    "url": "http://sthjt.zj.gov.cn/art/2020/12/14/art_1229731960_17805.html"
+   },
+   {
+    "title": "第136届广交会参展企业名单（绍兴公示）- 宝纺印染 160Q283, Phase 3, 4 brand booths",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3009/site/attach/0/b026be57fdfe4d859d4395272bdd4464.pdf"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "West and Central Africa (Tanzania, DR Congo, Congo, Nigeria, Togo, Cameroon, Mali, Guinea and 30+ African countries)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Company says it sells to 30+ African countries, export share over 80%.",
+    "source_url": "https://www.baofanggroup.com/about_about/gsjj9f6.html"
+   },
+   {
+    "signal": "Made-in-China says all goods are exported to West Africa.",
+    "source_url": "https://www.made-in-china.com/showroom/zhejiangbaofang/"
+   },
+   {
+    "signal": "An older, undated texindex listing names Middle East among main markets and says it has its own import-export rights.",
+    "source_url": "http://baofang.texindex.com/"
+   },
+   {
+    "signal": "Canton Fair exhibitor, 136th session Phase 3, textile raw materials and fabrics zone.",
+    "source_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3009/site/attach/0/b026be57fdfe4d859d4395272bdd4464.pdf"
+   }
+  ],
+  "notes": "It is a large exporter, but almost entirely to Africa, and its product (African wax print) is not a core KSA clothing fabric. The only Middle East mention is an old directory listing that newer company sources contradict, so we rate it weak. No Saudi customer, SABER experience or Gulf trade fair was found."
+ },
+ "contacts": {
+  "emails": [],
+  "phones": [
+   {
+    "value": "+86-575-85623022",
+    "label": "general (company website footer)",
+    "source_url": "https://www.baofanggroup.com/"
+   },
+   {
+    "value": "+86-575-8059167",
+    "label": "older listing, may be outdated (texindex)",
+    "source_url": "http://baofang.texindex.com/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.baofanggroup.com/",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/zhejiangbaofang/",
+   "https://zhejiangbaofang.cn.texnet.com.cn/",
+   "http://baofang.texindex.com/"
+  ],
+  "people": [
+   {
+    "name": "Smark Huang",
+    "title": "Salesman, International Trade Department",
+    "source_url": "https://www.made-in-china.com/showroom/zhejiangbaofang/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 25,
+  "quality": 8,
+  "ksa_export": 8,
+  "scale": 10,
+  "contactability": 3
+ },
+ "summary": "Zhejiang Baofang Printing & Dyeing (浙江宝纺印染有限公司) is a large printing and dyeing mill in Keqiao, Shaoxing, founded in 2002 with RMB 100 million registered capital. It makes 100% cotton real wax and imitation wax prints for African dress, and says it has 1,200 staff and about 300 million m a year of capacity. Government environmental notices and Canton Fair exhibitor lists confirm a real plant. Its sales go almost entirely to Africa, and we found no Saudi or GCC link, so it suits KSA only for a buyer who wants printed cotton.",
+ "strengths": [
+  "Real, large printing and dyeing plant confirmed by government environmental impact notices",
+  "Registry: active, RMB 100 million capital, credit code 91330621737791003R",
+  "Very large capacity (self-reported about 300 million m a year, 1,200 staff)",
+  "Regular Canton Fair Phase 3 exhibitor (136th confirmed on a government list)",
+  "Own Chinese and English websites and its own brands (BAOFANG, STAR OF AFRICA)"
+ ],
+ "risks": [
+  "Product (African wax print) is not a core KSA clothing fabric",
+  "Sales almost entirely to Africa; no Middle East or KSA proof",
+  "2021 penalty for untrue statistical data (credit later repaired)",
+  "No third-party certificates found",
+  "Weak contact channels: no company email, WeChat or WhatsApp published; website contact page is a blank template",
+  "Prints and dyes greige cloth; own weaving not confirmed"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Baofang Chinese website (home and footer)",
+   "url": "https://www.baofanggroup.com/"
+  },
+  {
+   "title": "Baofang company profile (Chinese)",
+   "url": "https://www.baofanggroup.com/about_about/gsjj9f6.html"
+  },
+  {
+   "title": "Baofang honours page",
+   "url": "https://www.baofanggroup.com/p/rongyu.html"
+  },
+  {
+   "title": "Media report on Baofang (2020, reposted 2025)",
+   "url": "https://www.baofanggroup.com/news/446.html"
+  },
+  {
+   "title": "Baofang English website",
+   "url": "https://en.baofanggroup.com/"
+  },
+  {
+   "title": "Baofang English contact page",
+   "url": "https://en.baofanggroup.com/about_contact/"
+  },
+  {
+   "title": "Made-in-China showroom: Zhejiang Baofang Printing & Dying",
+   "url": "https://www.made-in-china.com/showroom/zhejiangbaofang/"
+  },
+  {
+   "title": "Texindex online showroom (older listing)",
+   "url": "http://baofang.texindex.com/"
+  },
+  {
+   "title": "Texnet profile (blocked by security check)",
+   "url": "https://zhejiangbaofang.cn.texnet.com.cn/"
+  },
+  {
+   "title": "Huaxiataike registry summary (via search result)",
+   "url": "https://www.huaxiataike.com/company/LptLgBQVVspe6kxWIa0.html"
+  },
+  {
+   "title": "Shaoxing statistics bureau credit-repair notice, 2022",
+   "url": "https://tjj.sx.gov.cn/art/2022/4/6/art_1229496478_58872201.html"
+  },
+  {
+   "title": "Zhejiang environmental impact notice, 2020",
+   "url": "http://sthjt.zj.gov.cn/art/2020/12/14/art_1229731960_17805.html"
+  },
+  {
+   "title": "Shaoxing environmental impact notice, 2025",
+   "url": "https://sxepb.sx.gov.cn/art/2025/3/12/art_1229880528_59023889.html"
+  },
+  {
+   "title": "Keqiao 2023 safety inspection plan",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/dda324dc0acc4fefa034712db744223b.pdf"
+  },
+  {
+   "title": "Shaoxing 136th Canton Fair exhibitor list",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3009/site/attach/0/b026be57fdfe4d859d4395272bdd4464.pdf"
+  }
+ ]
+}

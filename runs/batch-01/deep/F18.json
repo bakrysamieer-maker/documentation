@@ -1,0 +1,380 @@
+{
+ "id": "F18",
+ "name_en": "Lu Thai Textile Co., Ltd.",
+ "name_cn": "鲁泰纺织股份有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "1988-10-18 (registry date; the company limited by shares was formed in 1993)",
+  "registered_capital": "RMB 817,525,607 (registry, 2026); paid-in RMB 817,305,896",
+  "company_type": "Joint-stock company, foreign-invested, listed (Shenzhen A+B shares 000726 / 200726)",
+  "production_in_scope": true,
+  "insured_employees": "7,281 (shuidi.cn, date not stated); 23,593 in-service employees group-wide at end-2025, 17,543 in production (2025 annual report)",
+  "registered_address": "山东省淄博市高新技术开发区鲁泰大道61号 (61 Luthai Boulevard, High-tech Development Zone, Zibo, Shandong)",
+  "status": "存续 / 在营 (active)",
+  "credit_code": "91370300613281175K",
+  "risk_findings": [
+   "Routine labour-contract lawsuits and court hearing notices listed on shuidi.cn (as defendant and plaintiff); no serious litigation, abnormal-operation listing or dishonest-debtor record found."
+  ],
+  "source_urls": [
+   "https://m.shuidi.cn/company-8c574ce186ed5a62fe18997c4852b0fd.html",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+  ]
+ },
+ "location": {
+  "province": "Shandong",
+  "city": "Zibo",
+  "factory_addresses": [
+   "81 Songling East Road, Zichuan District, Zibo, Shandong (operating address and main site, per 2025 annual report)",
+   "61 Luthai Boulevard, High-tech Development Zone, Zibo, Shandong (registered address)"
+  ],
+  "industrial_cluster": "Zibo, Shandong (own vertically integrated base; not one of the classic fabric clusters)",
+  "plant_area": null,
+  "other_sites": [
+   "Overseas fabric capacity mainly in Vietnam (32% of fabric capacity)",
+   "Overseas garment plants in Vietnam, Cambodia and Myanmar (72% of garment capacity)",
+   "Egypt full-chain textile plant announced Dec 2024 (USD 385M investment)",
+   "Lu Thai (Hong Kong) Textile Co., Ltd., Tsim Sha Tsui, Hong Kong",
+   "Qingdao branch office; Milan design office; US office (New York)"
+  ],
+  "address_note": "Registered address (High-tech Zone) and operating address (Zichuan District) are both in Zibo and both are production locations of a listed vertically integrated group; no office-only risk."
+ },
+ "capacity": {
+  "workforce": "23,593 in-service employees, 17,543 in production (2025 annual report)",
+  "equipment": "Full chain: spinning, yarn dyeing, weaving, finishing, testing and shirt making; machinery mainly imported from Japan, Germany, Switzerland and Belgium. Loom count not published.",
+  "monthly_output": "Fabric capacity 288.1M m/year (about 24M m/month), 2025 fabric output 198.8M m; garment capacity 26.9M standard pieces/year (2025 annual report)",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Yarn-dyed shirting fabrics (core business)",
+   "Piece-dyed and printed woven fabrics",
+   "Functional fabrics",
+   "Shirts and apparel",
+   "Yarn",
+   "Knitted fabrics (small line)"
+  ],
+  "customers": [
+   "Brooks Brothers",
+   "Marks & Spencer",
+   "Olymp",
+   "Hugo Boss",
+   "Calvin Klein",
+   "Uniqlo",
+   "Burberry"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "ISO 14001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "ISO 45001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "SA8000",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "WRAP",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "OEKO-TEX STeP",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "GOTS",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "GRS",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "name": "OEKO-TEX Standard 100",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://luthai.ecvery.com/profile.html"
+   },
+   {
+    "name": "CNAS-accredited laboratory",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Listed as a USTERIZED mill on Uster Technologies' own site (third-party quality programme for yarn and fabric)",
+    "source_url": "https://www.uster.com/value-added-services/usterized-mills/luthai-textile-co-ltd/",
+    "verified": true
+   },
+   {
+    "signal": "Higg FEM and FSLM (social and environmental modules) completed, per company's 2025 annual report",
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF",
+    "verified": false
+   },
+   {
+    "signal": "Financial statements audited by Grant Thornton China (listed-company disclosure confirms production capacity and workforce)",
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF",
+    "verified": true
+   }
+  ],
+  "notes": "Certificates are listed in the stock-exchange annual report (company disclosure), not checked in the OEKO-TEX, GOTS or Textile Exchange databases (those searches need certificate numbers we do not have). Brand customers are named by third parties (Uster, Inside Fashion, Staubli, Lycra sourcing page), but some lists are several years old."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.lttc.com.cn",
+  "store_1688": null,
+  "wechat_official_account": "UTAILOR君奕 (custom-shirt brand account linked from the homepage; a main corporate account was not confirmed)",
+  "other_platforms": [
+   "Luthai 1987 ready-stock fabric platform: www.luthai1987.com",
+   "Weibo (linked from homepage)"
+  ],
+  "news": [
+   {
+    "title": "鲁泰纺织：年产色织面料22000万米、印染面料9000万米 (China Textile News)",
+    "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=115265"
+   },
+   {
+    "title": "3.85亿美元！中国纺织巨头鲁泰布局埃及建首家纺织厂 (Dec 2024)",
+    "url": "https://www.aciep.net/blog/archives/4862"
+   },
+   {
+    "title": "鲁泰纺织发布2026年版公司章程 注册资本8.17亿元 (Sina Finance, Feb 2026)",
+    "url": "https://finance.sina.com.cn/stock/aigc/jbzlbd/2026-02-11/doc-inhmnaif4633692.shtml"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Southeast Asia (29% of 2025 revenue)",
+   "Europe and America (16%)",
+   "Japan and South Korea (6%)",
+   "Other regions (13%)",
+   "Mainland China (36%)",
+   "Middle East (named in a 2010 company profile)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "2010 company profile says 85% of products were sold to Japan, the US, the EU, the Middle East, Australia, Hong Kong and 30+ other countries and regions (old claim)",
+    "source_url": "http://vic.sina.com.cn/news/27/2010/0118/10544.html"
+   },
+   {
+    "signal": "Announced a USD 385M full-chain textile plant in Egypt (Dec 2024), giving a future MENA production base",
+    "source_url": "https://www.aciep.net/blog/archives/4862"
+   },
+   {
+    "signal": "Own direct export sales (100% direct sales, global sales regions); 'Other' regions made up 13% of 2025 revenue, not broken down by country",
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   },
+   {
+    "signal": "Uster profile gives export split USA 35%, Europe 30%, Japan 20%, Korea 5%, China 5%, others 5% (no Middle East named)",
+    "source_url": "https://www.uster.com/value-added-services/usterized-mills/luthai-textile-co-ltd/"
+   }
+  ],
+  "notes": "Strong exporter, but no direct proof of Saudi sales, SABER experience, Saudi customers or Gulf trade fairs. The Middle East claim is from 2010. Its yarn-dyed cotton shirting is premium and not the polyester/TR thobe fabric that dominates KSA demand."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "luthai@lttc.com.cn",
+    "label": "Global sales, international fabric market",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "luthai1987@lttc.com.cn",
+    "label": "Ready-stock fabric (Luthai 1987)",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "huangying@lttc.com.cn",
+    "label": "Garment business, Europe / overseas market (Ms. Alice)",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "songweifeng@lttc.com.cn",
+    "label": "Garment business, Asia market (Mr. Rex)",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "Service@lttc.com.cn",
+    "label": "Customer service for international sales",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "lttc@lttc.com.cn",
+    "label": "General / investor relations",
+    "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86-533-6027808",
+    "label": "Global sales, international fabric market",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "+86-533-6027801",
+    "label": "Ready-stock fabric (Luthai 1987), international",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "+86-533-6027865",
+    "label": "Garment business, Europe / overseas market (Ms. Alice)",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "+86-533-5288997",
+    "label": "Garment business, Asia market (Mr. Rex)",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "value": "+86-533-5188888",
+    "label": "Head office switchboard",
+    "source_url": "http://www.lttc.com.cn/contact/"
+   },
+   {
+    "value": "+852-23619598",
+    "label": "Lu Thai (Hong Kong) Textile Co., Ltd.",
+    "source_url": "http://www.lttc.com.cn/contact/"
+   },
+   {
+    "value": "+1 646 668 5300",
+    "label": "Luthai Textile (US) Corporation, fabric and shirts",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "http://www.lttc.com.cn",
+  "b2b_profiles": [
+   "https://sourcing.hktdc.com/en/Supplier-Store-Directory/-/1X03J000",
+   "https://luthai.ecvery.com/profile.html"
+  ],
+  "people": [
+   {
+    "name": "Ms. Alice",
+    "title": "Garment business sales, Europe market",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "name": "Mr. Rex",
+    "title": "Garment business sales, Asia market",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   },
+   {
+    "name": "Mr. Albert",
+    "title": "Garment business sales, Japan market",
+    "source_url": "http://www.lttc.com.cn/en/contact/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 28,
+  "quality": 21,
+  "ksa_export": 12,
+  "scale": 10,
+  "contactability": 7
+ },
+ "summary": "Lu Thai is a Shenzhen-listed, vertically integrated textile group in Zibo, Shandong, and one of the world's largest makers of premium yarn-dyed shirting fabric. It spins, dyes, weaves and finishes its own fabric and also makes shirts, with 23,600 staff and about 288 million metres a year of fabric capacity, including plants in Vietnam. It supplies international brands such as Brooks Brothers, Marks & Spencer and Olymp, and holds many management and sustainability certificates. Export strength is high, but there is no direct proof of sales to Saudi Arabia; the only Middle East claim is old, and its premium cotton shirting may come with high prices and MOQs for KSA buyers.",
+ "strengths": [
+  "Verified own production: listed company with audited capacity and 17,500 production workers",
+  "World-leading yarn-dyed shirting mill with full spinning-to-finishing chain",
+  "Named international brand customers (Brooks Brothers, M&S, Olymp and others)",
+  "Wide certificate set: ISO 9001/14001/45001, SA8000, WRAP, STeP, GOTS, GRS; USTERIZED mill",
+  "Clear published sales contacts by market, plus Hong Kong and US offices"
+ ],
+ "risks": [
+  "No direct KSA evidence (no Saudi customers, SABER or Gulf fairs found); Middle East claim dates from 2010",
+  "Premium cotton shirting focus; prices and MOQs may be high for KSA thobe and mass-market buyers",
+  "No WeChat or WhatsApp sales channel published",
+  "Certificates not checked in OEKO-TEX/GOTS/Textile Exchange databases",
+  "Small knitted-fabric line alongside the woven core (mixed_knit_woven, woven dominant)"
+ ],
+ "recommendation": "shortlist",
+ "sources": [
+  {
+   "title": "Lu Thai Textile Annual Report 2025 (Shenzhen Stock Exchange)",
+   "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-17/5cf62c7b-1b21-4c35-a5aa-2d1378120c84.PDF"
+  },
+  {
+   "title": "鲁泰纺织股份有限公司 - 水滴信用 (registry)",
+   "url": "https://m.shuidi.cn/company-8c574ce186ed5a62fe18997c4852b0fd.html"
+  },
+  {
+   "title": "Lu Thai official website (Chinese)",
+   "url": "http://www.lttc.com.cn"
+  },
+  {
+   "title": "Lu Thai contact page (Chinese)",
+   "url": "http://www.lttc.com.cn/contact/"
+  },
+  {
+   "title": "Lu Thai contact page (English)",
+   "url": "http://www.lttc.com.cn/en/contact/"
+  },
+  {
+   "title": "Uster Technologies - USTERIZED mills: Luthai Textile",
+   "url": "https://www.uster.com/value-added-services/usterized-mills/luthai-textile-co-ltd/"
+  },
+  {
+   "title": "Luthai Textile company profile (ecvery)",
+   "url": "https://luthai.ecvery.com/profile.html"
+  },
+  {
+   "title": "Luthai: Becoming the World's Biggest Yarn-Dyed Mill (Inside Fashion)",
+   "url": "http://inside-fashion.net.tempdomain.com/CottonSupplyChain/tabid/169/ArticleID/423/Luthai-Becoming-the-World%E2%80%99s-Biggest-Yarn-Dyed-Mill.aspx"
+  },
+  {
+   "title": "Staubli success story: shirt fabrics at Luthai Textile",
+   "url": "https://www.staubli.com/global/en/textile/success-story/shirt-fabrics-luthai-textile.html"
+  },
+  {
+   "title": "LUTHAI GROUP - Lycra sourcing network",
+   "url": "https://one.lycra.com/en/sourcing-network/lutaijituan-luthai-group"
+  },
+  {
+   "title": "鲁泰纺织股份有限公司简介 (Sina, 2010)",
+   "url": "http://vic.sina.com.cn/news/27/2010/0118/10544.html"
+  },
+  {
+   "title": "3.85亿美元！中国纺织巨头鲁泰布局埃及建首家纺织厂 (ACIEP)",
+   "url": "https://www.aciep.net/blog/archives/4862"
+  },
+  {
+   "title": "鲁泰纺织：年产色织面料22000万米、印染面料9000万米 (China Textile News)",
+   "url": "https://www.ctn1986.com/index.php?c=content&a=show&id=115265"
+  },
+  {
+   "title": "Luthai (Hong Kong) Textile - HKTDC supplier directory",
+   "url": "https://sourcing.hktdc.com/en/Supplier-Store-Directory/-/1X03J000"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "F07",
+ "name_en": "Hebei Hanlin Textile Co., Ltd.",
+ "name_cn": "河北翰林纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "REJECT",
+ "reject_reason": "TRADING_COMPANY: no own factory could be confirmed. The registered business scope covers only sales of textiles and fabric plus import/export (no production, weaving or processing). Registered capital is only RMB 1 million and the registered address is an office room in urban Shijiazhuang (Yuhua District). The company's own website calls itself an 'industrial & trade integrated enterprise specializing in textile export' that has 'signed annual cooperation agreements with many large factories', and it stocks fabric in rented warehouses in Shaoxing Keqiao. The claimed Gaocheng factory has no address, registry entity or third-party proof, and its loom counts and founding year differ on every source.",
+ "registry": {
+  "established": "2005-11-22 (the company itself also claims 1993, 1996 or 1997)",
+  "registered_capital": "RMB 1 million",
+  "company_type": null,
+  "production_in_scope": false,
+  "insured_employees": null,
+  "registered_address": "Room 606, Block A, No. 163 Jianshe South Street, Yuhua District, Shijiazhuang, Hebei (石家庄市裕华区建设南大街163号A座606室)",
+  "status": "存续 (active)",
+  "credit_code": "911301087825638197",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.zhipin.com/companys/c0e14d2d24b45ea51nx40tW1Ew~~.html",
+   "https://www.sinotex.cn/website/?Did=18522"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang",
+  "factory_addresses": [
+   "Claimed only: Gaocheng District, Shijiazhuang; an old unverified sinotex.cn profile says 500 m south of the Gaocheng toll station on National Road 307. No full address published and no registry entity found."
+  ],
+  "industrial_cluster": "Shijiazhuang (claimed Gaocheng weaving area); stock held in Shaoxing Keqiao",
+  "plant_area": "Claimed 70,000 m2 / 'more than 100 acres' (self-reported, unverified); head office about 300 m2",
+  "other_sites": [
+   "Head office: Room 1905-1910, Caikuguoji Building, No. 41 Zhaiying South Street, Yuhua District, Shijiazhuang",
+   "Keqiao branch: Dashujiang Road, Yuecheng District, Shaoxing, Zhejiang",
+   "Warehouse: Wangjiacun Village, Dongpu Town, Yuecheng District, Shaoxing, Zhejiang",
+   "Claimed offices in Dubai, Malaysia, Indonesia and Egypt"
+  ],
+  "address_note": "Both the registered address and the head office are office-building rooms in central Shijiazhuang. The only production site is a claimed, unaddressed factory in Gaocheng. Strong trader risk."
+ },
+ "capacity": {
+  "workforce": "Recruitment listing shows 20-99 staff; website says 50+ office staff; an old sinotex profile claims 360 workers (unverified)",
+  "equipment": "Self-reported and inconsistent: 200 air-jet, 100 water-jet, 200 shuttle and 100 rapier looms (hanlinfabric.com); 400 air-jet, 300 water-jet, 200 rapier (hanlintextile.com); 'more than 500' looms (same About page)",
+  "monthly_output": "Self-reported 40 million m/year (hanlinfabric.com) or 100 million m/year (hanlintextile.com)",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Rayon/viscose fabrics (plain, printed, slub, challis)",
+   "Polyester fabrics: 4-way stretch, CEY, moss crepe, satin, SPH, chiffon",
+   "TR suiting and uniform fabric, TC shirting and pocketing",
+   "Cotton poplin, cotton spandex, bengaline, yarn-dyed fabric",
+   "Some knitted fabric (single jersey, rib) in the catalog"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001 (claimed in an old directory profile)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.sinotex.cn/website/?Did=18522"
+   }
+  ],
+  "audits": [],
+  "notes": "No certificate numbers, database entries or third-party audits found. The made-in-china.com showroom lists no audit or certification. OEKO-TEX, GOTS and Textile Exchange databases were not checked because no certificate was claimed for this holder."
+ },
+ "chinese_web": {
+  "chinese_website": "http://www.hanlinfabric.cn/",
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "sinotex.cn (unverified directory profile)",
+   "Four Alibaba.com international stores claimed in a 2019 company article"
+  ],
+  "news": [
+   {
+    "title": "翰林纺织，做有温度的企业 践行人文关怀 (TOM资讯, 2019 – company recruitment article for export sales staff)",
+    "url": "https://news.tom.com/201907/4869400855.html"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Saudi Arabia (claimed)",
+   "Turkey",
+   "Egypt",
+   "Russia",
+   "USA",
+   "Canada",
+   "Indonesia",
+   "Malaysia",
+   "Brazil",
+   "South Africa"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Own website lists Saudi Arabia among its 50+ export markets and claims an office in Dubai",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   },
+   {
+    "signal": "Says it exhibits at the Dubai exhibition every year (self-reported)",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   },
+   {
+    "signal": "Products used for Arab robes (阿拉伯大袍) and Muslim headscarves (2019 article)",
+    "source_url": "https://news.tom.com/201907/4869400855.html"
+   }
+  ],
+  "notes": "Middle East and Saudi sales are claimed but no named Saudi customer, SABER record, Saudi trade fair or customs data was found."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "admin@hanlinfabric.com",
+    "label": "general / sales",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   },
+   {
+    "value": "jessica@hanlintextile.com",
+    "label": "sales (second website)",
+    "source_url": "https://www.hanlintextile.com/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 15830978534",
+    "label": "sales mobile (also WeChat/WhatsApp)",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   },
+   {
+    "value": "+86 15833901261",
+    "label": "sales mobile (second website)",
+    "source_url": "https://www.hanlintextile.com/"
+   }
+  ],
+  "wechat": [
+   {
+    "value": "+86 15830978534",
+    "label": "sales WeChat ID",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   }
+  ],
+  "whatsapp": [
+   {
+    "value": "+86 15830978534",
+    "label": "sales WhatsApp",
+    "source_url": "http://www.hanlinfabric.com/ABOUT-US/"
+   }
+  ],
+  "linkedin": [
+   {
+    "value": "https://www.linkedin.com/in/anna-an-91014b156/",
+    "label": "Anna An, sales manager (URL from search results, not opened)",
+    "source_url": "https://www.linkedin.com/in/anna-an-91014b156/"
+   }
+  ],
+  "website": "https://www.hanlinfabric.com",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/hanlin1234/",
+   "https://www.sinotex.cn/website/?Did=18522"
+  ],
+  "people": [
+   {
+    "name": "Ashley Yao",
+    "title": "Manager, Sales Department",
+    "source_url": "https://www.made-in-china.com/showroom/hanlin1234/"
+   },
+   {
+    "name": "Anna An",
+    "title": "Sales manager (销售经理)",
+    "source_url": "https://www.linkedin.com/in/anna-an-91014b156/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 6,
+  "quality": 7,
+  "ksa_export": 14,
+  "scale": 3,
+  "contactability": 10
+ },
+ "summary": "Hebei Hanlin Textile is an export-focused fabric seller headquartered in an office building in Shijiazhuang, with a branch and warehouses in Shaoxing Keqiao. It sells woven rayon, polyester, TR, TC and cotton apparel fabrics, plus some knit. Its registry record shows a sales-and-import/export scope, RMB 1 million capital and 20-99 staff, and its own site says it relies on cooperation agreements with other factories. The claimed Gaocheng weaving plant could not be confirmed and the figures given for it conflict. It claims Saudi Arabia as a market and a Dubai office, but it is rejected as a trading company.",
+ "strengths": [
+  "Wide range of woven apparel fabrics, including viscose and fabrics for Arab robes",
+  "Claims Saudi Arabia as a market, plus a Dubai office and Dubai fair presence",
+  "Easy to reach: email, phone, WeChat and WhatsApp published"
+ ],
+ "risks": [
+  "Registered scope has no production; capital only RMB 1 million",
+  "Registered and head-office addresses are office rooms; no verified factory",
+  "Own website says it uses cooperation agreements with many outside factories",
+  "Loom counts, output and founding year conflict across its own sources",
+  "Some knitted fabric in the catalog"
+ ],
+ "recommendation": "low_priority",
+ "sources": [
+  {
+   "title": "Hanlin Textile – About Us (English site)",
+   "url": "http://www.hanlinfabric.com/ABOUT-US/"
+  },
+  {
+   "title": "Hebei Hanlin Textile – second English website (hanlintextile.com)",
+   "url": "https://www.hanlintextile.com/"
+  },
+  {
+   "title": "Hebei Hanlin Textile – made-in-china.com showroom",
+   "url": "https://www.made-in-china.com/showroom/hanlin1234/"
+  },
+  {
+   "title": "BOSS直聘 company page (registry data seen in search results; page itself behind a security check)",
+   "url": "https://www.zhipin.com/companys/c0e14d2d24b45ea51nx40tW1Ew~~.html"
+  },
+  {
+   "title": "sinotex.cn directory profile – 河北翰林纺织 (old, unverified)",
+   "url": "https://www.sinotex.cn/website/?Did=18522"
+  },
+  {
+   "title": "TOM资讯 – 翰林纺织，做有温度的企业 (2019)",
+   "url": "https://news.tom.com/201907/4869400855.html"
+  },
+  {
+   "title": "Chinese website – hanlinfabric.cn (seen in search results; did not load)",
+   "url": "http://www.hanlinfabric.cn/"
+  },
+  {
+   "title": "texnet.com.cn report on Shijiazhuang exhibitors at the 137th Canton Fair (from Layer 1)",
+   "url": "https://info.texnet.com.cn/detail-1028758.html"
+  }
+ ]
+}

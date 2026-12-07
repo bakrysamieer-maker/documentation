@@ -1,0 +1,268 @@
+{
+ "id": "F15",
+ "name_en": "Shijiazhuang Tianquan Textile Co., Ltd.",
+ "name_cn": "石家庄市天泉纺织有限公司",
+ "segment": "fabric",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "Conflicting: 1992 (business directory, Made-in-China) or 2009 (own website, Alibaba); Alibaba shows 15-17 years",
+  "registered_capital": null,
+  "company_type": null,
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "河北省石家庄市藁城区南董镇韩辛庄村东北220米处 (220 m northeast of Hanxinzhuang Village, Nandong Town, Gaocheng District, Shijiazhuang) - from a business directory, not the official registry",
+  "status": null,
+  "credit_code": null,
+  "risk_findings": [],
+  "source_urls": [
+   "http://sjzstrfzyx.dayinmao.com/",
+   "https://www.tqtextile.com/about-us/"
+  ]
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (Gaocheng District, Nandong Town)",
+  "factory_addresses": [
+   "220 m northeast of Hanxinzhuang Village, Nandong Town, Gaocheng District, Shijiazhuang, Hebei"
+  ],
+  "industrial_cluster": "Shijiazhuang (Gaocheng / Nandong Town textile cluster)",
+  "plant_area": "6,000 m2 (own website, self-reported); another own site says 3,000+ m2",
+  "other_sites": [
+   "Sales office: Rooms 1923-1928, Unit 3, Jiahe Plaza, No. 567 Zhongshan East Road, Chang'an District, Shijiazhuang"
+  ],
+  "address_note": "The factory address in a Gaocheng village is the same on the own website and the business directory. But two Made-in-China profiles give the Jiahe Plaza office tower in central Shijiazhuang as the 'factory address'. That is an office-only address and a trader risk. Official registry pages (Tianyancha etc.) could not be opened from this location, so registered capital, status and insured staff are not confirmed."
+ },
+ "capacity": {
+  "workforce": "56 total staff, 10 of them trading staff (Alibaba, from a third-party on-site check). Self-reported figures are 100-200 or 150 staff.",
+  "equipment": "Self-reported and inconsistent: 200 shuttle + 100 rapier looms (Made-in-China); 500 shuttle + 300 rapier looms (own site); 1,000+ looms (directory). Also sizing, warping and setting machines.",
+  "monthly_output": "About 1.7 million m per month (self-reported 20 million m a year). Made-in-China states annual output value of US$1-2.5 million. Alibaba states annual export of US$7.5 million.",
+  "moq": "3,000 m per item (Made-in-China listings)",
+  "lead_time": "About 15 working days off-season, one month in peak season (Made-in-China)",
+  "main_products": [
+   "cotton and CVC flannel (printed, yarn-dyed)",
+   "TC pocketing",
+   "TC uniform / twill fabric",
+   "poplin and yarn-dyed shirting",
+   "rayon and TR suiting fabric",
+   "polyester interlining",
+   "voile scarf fabric, CEY crinkle and hijab fabric",
+   "stock-lot fabrics",
+   "non-apparel: microfiber towel fabric, cotton towels"
+  ],
+  "customers": []
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.made-in-china.com/showroom/tqtextile/"
+   },
+   {
+    "name": "CE, ISO 9001, ISO 13485 (claimed)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://tianquantextiles.com/"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Alibaba 'Custom Manufacturer' status. Staff counts (56 total, 10 trading) come from a third-party on-site check, but the inspection company and report were not visible.",
+    "source_url": "https://tianquantextile.en.alibaba.com/company_profile.html",
+    "verified": true
+   }
+  ],
+  "notes": "No OEKO-TEX, GRS or GOTS certificate was found. The claimed ISO 13485 and CE marks are medical-device standards and do not fit an apparel fabric mill. The Alibaba on-site check is the only third-party evidence."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "http://sjzstrfzyx.dayinmao.com/",
+   "https://tqfabric.goldsupplier.com/about.html",
+   "https://www.made-in-china.com/showroom/yangtex",
+   "https://www.made-in-china.com/showroom/tqtextile/",
+   "https://www.made-in-china.com/showroom/tqtextiles",
+   "https://tianquantextile.en.alibaba.com/company_profile.html"
+  ],
+  "news": [
+   {
+    "title": "137th Canton Fair closes; 90+ Shijiazhuang textile firms exhibit (texnet, 2025-05-06) - lists Tianquan as an exhibitor",
+    "url": "https://info.texnet.com.cn/detail-1028758.html"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Iraq",
+   "UAE (claimed)",
+   "Thailand",
+   "Nepal",
+   "South Africa",
+   "North America, Eastern Europe, Southeast Asia (Made-in-China)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Own website says it mainly exports to Thailand, Iraq, South Africa and Nepal",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   },
+   {
+    "signal": "Made-in-China flannel product aimed at the Iraq/Nepal market",
+    "source_url": "https://www.made-in-china.com/showroom/tqtextile/product-detailayhEOdeUCpVT/China-Cheapest-Pigment-Print-Cotton-CVC-Tc-Flannel-Fabric-to-Iraq-Nepal-Market.html"
+   },
+   {
+    "signal": "Product page names Iraq and UAE among its markets",
+    "source_url": "https://www.tqtextile.com/soft-brushed-microfiber-fabric/"
+   },
+   {
+    "signal": "Arab-market products on Alibaba: CEY crinkle abaya fabric, hijab fabric group, 'Dubai textile' listing",
+    "source_url": "https://www.alibaba.com/product-detail/Customize-CEY-Crinkle-Abaya-Polyest-Air_1601394054593.html"
+   },
+   {
+    "signal": "Hijab fabric product group on Alibaba store",
+    "source_url": "https://tianquantextile.en.alibaba.com/productgrouplist-818292359/Hijab_Fabric.html"
+   }
+  ],
+  "notes": "Middle East buyers (Iraq, UAE) and abaya/hijab fabrics show some Arab-market fit. There is no direct Saudi customer, SABER experience or Saudi fair evidence."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "tianquantextiles@126.com",
+    "label": "sales (own website footer)",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 311 89696576",
+    "label": "office",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   },
+   {
+    "value": "+86 311 68129758",
+    "label": "office",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   },
+   {
+    "value": "+86 158 3311 3636",
+    "label": "mobile",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   },
+   {
+    "value": "+86 173 3393 3655",
+    "label": "messenger slot in site footer (labelled as Skype in the code); WhatsApp shown only as a QR code",
+    "source_url": "https://www.tqtextile.com/about-us/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.tqtextile.com",
+  "b2b_profiles": [
+   "https://tianquantextile.en.alibaba.com/company_profile.html",
+   "https://www.made-in-china.com/showroom/yangtex",
+   "https://www.made-in-china.com/showroom/tqtextile/",
+   "https://www.made-in-china.com/showroom/tqtextiles",
+   "https://tqfabric.goldsupplier.com/about.html"
+  ],
+  "people": [
+   {
+    "name": "Linda Yang",
+    "title": "Sales contact (Made-in-China)",
+    "source_url": "https://www.made-in-china.com/showroom/yangtex"
+   },
+   {
+    "name": "Grace",
+    "title": "Sales contact (Made-in-China)",
+    "source_url": "https://www.made-in-china.com/showroom/tqtextile/"
+   },
+   {
+    "name": "Fenxue Cai",
+    "title": "General Manager (Made-in-China)",
+    "source_url": "https://www.made-in-china.com/showroom/tqtextiles"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 12,
+  "quality": 7,
+  "ksa_export": 13,
+  "scale": 4,
+  "contactability": 8
+ },
+ "summary": "Shijiazhuang Tianquan Textile is a small Hebei weaver and seller of cotton/CVC flannel, TC pocketing, uniform twill, rayon and interlining fabrics. It lists a weaving site in a village in Gaocheng District and a sales office in a Shijiazhuang office tower. Alibaba's on-site check counts only 56 staff, 10 of them in trading. Its own claims of 300 to 1,000+ looms and 20 million m a year conflict with each other. It sells to Iraq and claims UAE buyers, and it offers abaya and hijab fabrics, but there is no direct Saudi evidence.",
+ "strengths": [
+  "Woven apparel basics (flannel, pocketing, TC uniform, rayon) at low MOQ (3,000 m)",
+  "Some Middle East experience (Iraq, UAE) and abaya/hijab fabrics",
+  "Canton Fair exhibitor (137th, 2025)",
+  "Direct email and several phone numbers published"
+ ],
+ "risks": [
+  "Own-factory evidence is weak: the office tower is listed as the 'factory address' on Made-in-China, and loom claims conflict (300 vs 800 vs 1,000+)",
+  "Small scale: 56 staff in the third-party check; annual output value US$1-2.5 million",
+  "Founding year conflicts (1992 vs 2009); registry not confirmed",
+  "Large stock-lot trade and non-apparel lines (towels, microfiber) suggest partly trading",
+  "Doubtful certificate claims (CE, ISO 13485)"
+ ],
+ "recommendation": "low_priority",
+ "sources": [
+  {
+   "title": "Own website - About us (tqtextile.com)",
+   "url": "https://www.tqtextile.com/about-us/"
+  },
+  {
+   "title": "Own website (tianquantextiles.com)",
+   "url": "https://tianquantextiles.com/"
+  },
+  {
+   "title": "Alibaba company profile (old website redirects here)",
+   "url": "https://tianquantextile.en.alibaba.com/company_profile.html"
+  },
+  {
+   "title": "Old website domain (redirects to Alibaba)",
+   "url": "http://www.tianquantextile.net.cn/"
+  },
+  {
+   "title": "Made-in-China showroom yangtex",
+   "url": "https://www.made-in-china.com/showroom/yangtex"
+  },
+  {
+   "title": "Made-in-China showroom tqtextile",
+   "url": "https://www.made-in-china.com/showroom/tqtextile/"
+  },
+  {
+   "title": "Made-in-China showroom tqtextiles",
+   "url": "https://www.made-in-china.com/showroom/tqtextiles"
+  },
+  {
+   "title": "Made-in-China product: flannel for Iraq/Nepal market",
+   "url": "https://www.made-in-china.com/showroom/tqtextile/product-detailayhEOdeUCpVT/China-Cheapest-Pigment-Print-Cotton-CVC-Tc-Flannel-Fabric-to-Iraq-Nepal-Market.html"
+  },
+  {
+   "title": "Business directory page (dayinmao)",
+   "url": "http://sjzstrfzyx.dayinmao.com/"
+  },
+  {
+   "title": "Texnet: 137th Canton Fair Shijiazhuang exhibitors",
+   "url": "https://info.texnet.com.cn/detail-1028758.html"
+  },
+  {
+   "title": "Alibaba product: CEY crinkle abaya fabric",
+   "url": "https://www.alibaba.com/product-detail/Customize-CEY-Crinkle-Abaya-Polyest-Air_1601394054593.html"
+  },
+  {
+   "title": "Alibaba product group: hijab fabric",
+   "url": "https://tianquantextile.en.alibaba.com/productgrouplist-818292359/Hijab_Fabric.html"
+  },
+  {
+   "title": "Own website product page: brushed microfiber (markets)",
+   "url": "https://www.tqtextile.com/soft-brushed-microfiber-fabric/"
+  }
+ ]
+}
