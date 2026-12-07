@@ -1,0 +1,307 @@
+{
+ "id": "G01",
+ "name_en": "Hebei Loto Garment Co., Ltd.",
+ "name_cn": null,
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": null,
+  "registered_capital": null,
+  "company_type": null,
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": null,
+  "status": null,
+  "credit_code": null,
+  "risk_findings": [],
+  "source_urls": []
+ },
+ "location": {
+  "province": "Hebei",
+  "city": "Shijiazhuang (factories in Yuanshi County)",
+  "factory_addresses": [
+   "Yuanshi County, near Shijiazhuang, Hebei (no street address published; company website)"
+  ],
+  "industrial_cluster": "Shijiazhuang area, Hebei (not one of the main garment clusters)",
+  "plant_area": "Not stated for the main factory. The second factory (opened 2024) has a first phase of about 10,000 sq ft (self-reported).",
+  "other_sites": [
+   "China sales office: 15/F Hebei COFCO Plaza, No. 345 Youyi North Street, Shijiazhuang 050071 (company website)",
+   "UK office: Field View, 2A Church Road Business Centre, Brightlingsea, Essex CO7 0GG (company website)",
+   "Partner factory in Mawna, Sreepur, Bangladesh: 1,680 employees, 18 woven and 6 knit lines (website calls it a partner factory, not owned)",
+   "African factory: 2,500+ employees, up to 12,000 pcs/day, mainly T-shirts, polos and yoga wear (website; country and ownership not stated)"
+  ],
+  "address_note": "The published China address is an office tower in Shijiazhuang, not a factory. The company says its own factories are in Yuanshi County, but gives no street address, and no registry record was found to confirm it. A Yuanshi County government article (Nov 2024) describes a local garment producer named 河北乐拓服装有限公司 that makes outdoor sportswear for Europe and America; the name sounds like 'Loto', but no source links the two. The company also uses about 20 subcontract factories."
+ },
+ "capacity": {
+  "workforce": "400+ workers per own factory, 9 lines each (About Us, self-reported). The Our Factory page gives 400+ workers and 9 lines in total. EC21 says 350+ workers per factory. The 2024 second factory is built for 350+ workers and 8 hanging lines. Figures conflict.",
+  "equipment": "9 production lines (2024 factory: 8 hanging lines); laser cutter, 32 auto-templating machines, 3 auto-cutting machines, 3 auto spreading machines, 4 auto snap machines, down-filling room (self-reported).",
+  "monthly_output": "50,000-70,000 pcs per month (also stated as 40,000-50,000). About 3 million pcs per year including about 20 subcontract factories (self-reported).",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Ski and snowboard wear",
+   "Down and insulated jackets, puffers",
+   "Softshell and hardshell outdoor jackets, windbreakers",
+   "Workwear",
+   "Hunting wear",
+   "Kids' outerwear",
+   "Casual wear and T-shirts (minor)"
+  ],
+  "customers": [
+   "Craft Sportswear North America (US customs data, shipment 2025-11-30)",
+   "Killtec NA Inc. (US customs data, 2025-08-24)",
+   "Outdoor Gear Inc. (US customs data, 2025-07-01)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "BSCI (amfori), shown as level B",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   },
+   {
+    "name": "GRS (Global Recycled Standard)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   },
+   {
+    "name": "RDS (Responsible Down Standard)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   },
+   {
+    "name": "OEKO-TEX Standard 100",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   },
+   {
+    "name": "ISO 14001",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   },
+   {
+    "name": "Higg FEM/FSLM",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.lotogarment.com/our-certificate"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "SLCP social/labour assessment, 'tested by SGS in China' (company claim; no report number)",
+    "source_url": "https://www.lotogarment.com/our-factory",
+    "verified": false
+   },
+   {
+    "signal": "Made-in-China profile shows business type Manufacturer/Factory but no audited-supplier badge",
+    "source_url": "https://www.made-in-china.com/showroom/lotogarment/",
+    "verified": false
+   }
+  ],
+  "notes": "All certificates are listed only on the company's own site (it says they were issued via Control Union). No certificate numbers are published, so the OEKO-TEX, GRS/RDS (Textile Exchange) and amfori databases could not be checked. US customs data naming outdoor brands as consignees is the only independent quality-related signal."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": null,
+  "wechat_official_account": null,
+  "other_platforms": [
+   "Made-in-China: https://www.made-in-china.com/showroom/lotogarment/",
+   "EC21: https://lotooutdoor.en.ec21.com/company_info.html",
+   "Chinaexporter: http://lotooutdoor.chinaexporter.com/",
+   "Facebook: https://www.facebook.com/hebeilotogarment/",
+   "Instagram: https://www.instagram.com/lotogarment/"
+  ],
+  "news": [
+   {
+    "title": "Company news: new factory adds capacity in 2024 (English, own site)",
+    "url": "https://www.lotogarment.com/news/new-year-new-factory-more-production-capacit-73683718.html"
+   },
+   {
+    "title": "Company news: stand at 138th Canton Fair, booth 6.1D37-38, E11-12 (own site)",
+    "url": "https://www.lotogarment.com/news/custom-outerwear-in-focus-loto-garment-s-stand-85308835.html"
+   },
+   {
+    "title": "Yuanshi County government article (Nov 2024) on 河北乐拓服装有限公司; possibly the same company, not confirmed",
+    "url": "http://www.yuanshi.gov.cn/columns/73a89130-ee6e-4ee5-939f-752f53da28a8/202411/20/9944ba23-e714-4508-8055-9089b537b09a.html"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "North America",
+   "South America",
+   "Europe",
+   "Australia",
+   "Asia",
+   "USA (customs data)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Clients listed in North America, South America, Europe, Australia and Asia; no Middle East or Saudi market mentioned",
+    "source_url": "https://www.lotogarment.com/our-clients"
+   },
+   {
+    "signal": "US import records (about 100 shipments, 14 consignees) - all visible shipments go to the USA",
+    "source_url": "https://panjiva.com/Hebei-Loto-Garment-Co-Ltd/67728528"
+   },
+   {
+    "signal": "Website has an Arabic language option (site-wide translation, not an Arab-market catalog)",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   }
+  ],
+  "notes": "No Saudi, GCC or Middle East customers, SABER experience, Arab-market products or Gulf trade fairs found. Its main line (ski wear, down jackets, insulated and hunting wear) is a poor match for the Saudi climate; workwear is the most relevant line for KSA."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "info@lotogarment.com",
+    "label": "general / sales",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 156 3304 5017",
+    "label": "China office, sales (also WhatsApp)",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   },
+   {
+    "value": "+86 137 3972 5906",
+    "label": "China office",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   },
+   {
+    "value": "+86 186 3348 8607",
+    "label": "China office (header link on contact page)",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   },
+   {
+    "value": "+44 7833 450302",
+    "label": "UK office",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [
+   {
+    "value": "+86 156 3304 5017",
+    "label": "sales",
+    "source_url": "https://www.lotogarment.com/contact-us"
+   }
+  ],
+  "linkedin": [
+   {
+    "value": "https://ca.linkedin.com/company/lotogarment",
+    "label": "company page (from search results)",
+    "source_url": "https://ca.linkedin.com/company/lotogarment"
+   },
+   {
+    "value": "https://www.linkedin.com/in/jeffrey-zhao-43a263229/",
+    "label": "Jeffrey Zhao, CEO (from search results)",
+    "source_url": "https://www.linkedin.com/in/jeffrey-zhao-43a263229/"
+   }
+  ],
+  "website": "https://www.lotogarment.com",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/lotogarment/",
+   "https://lotooutdoor.en.ec21.com/company_info.html"
+  ],
+  "people": [
+   {
+    "name": "Jeffrey Zhao",
+    "title": "CEO",
+    "source_url": "https://www.linkedin.com/in/jeffrey-zhao-43a263229/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 15,
+  "quality": 12,
+  "ksa_export": 6,
+  "scale": 7,
+  "contactability": 10
+ },
+ "summary": "Hebei Loto Garment is a Shijiazhuang-based outerwear maker, founded in 2001, that makes woven ski wear, down and insulated jackets, workwear and hunting wear. It says it runs its own factories in Yuanshi County, Hebei, with about 400 workers per factory and 9 lines, plus about 20 subcontractors and partner factories in Bangladesh and Africa. These claims are self-reported, and no Chinese registry record was found. US customs data shows direct shipments to outdoor brands such as Craft Sportswear and Killtec. There is no sign of Middle East or Saudi business, and its main products suit cold climates.",
+ "strengths": [
+  "Experienced woven outerwear and workwear maker (since 2001), exhibited at the 137th and 138th Canton Fair",
+  "US customs data shows direct shipments to known outdoor brands (2025)",
+  "Lists many sustainability and social certificates (BSCI, GRS, RDS, OEKO-TEX, SLCP)",
+  "Easy to reach: email, several phones and WhatsApp published"
+ ],
+ "risks": [
+  "Own-factory claim is self-reported only: the published address is an office tower, the factory has no street address, and no registry record was found",
+  "Chinese legal name not confirmed (河北乐拓服装有限公司 in Yuanshi is a possible but unproven match)",
+  "Relies heavily on subcontractors and partner factories (20 subcontractors, Bangladesh partner)",
+  "Worker, line and output figures conflict across its own pages",
+  "No Middle East or KSA export evidence; cold-weather product focus",
+  "Certificates are not verifiable (no numbers published)"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Loto Garment - About Us",
+   "url": "https://www.lotogarment.com/about-us"
+  },
+  {
+   "title": "Loto Garment - Our Factory",
+   "url": "https://www.lotogarment.com/our-factory"
+  },
+  {
+   "title": "Loto Garment - Our Certificate",
+   "url": "https://www.lotogarment.com/our-certificate"
+  },
+  {
+   "title": "Loto Garment - Our Clients",
+   "url": "https://www.lotogarment.com/our-clients"
+  },
+  {
+   "title": "Loto Garment - Bangladesh Factory",
+   "url": "https://www.lotogarment.com/bangladesh-factory"
+  },
+  {
+   "title": "Loto Garment - African Factory",
+   "url": "https://www.lotogarment.com/african-factory"
+  },
+  {
+   "title": "Loto Garment - Contact Us",
+   "url": "https://www.lotogarment.com/contact-us"
+  },
+  {
+   "title": "Loto Garment news - new factory 2024",
+   "url": "https://www.lotogarment.com/news/new-year-new-factory-more-production-capacit-73683718.html"
+  },
+  {
+   "title": "Loto Garment news - 138th Canton Fair booth",
+   "url": "https://www.lotogarment.com/news/custom-outerwear-in-focus-loto-garment-s-stand-85308835.html"
+  },
+  {
+   "title": "Made-in-China showroom - Hebei Loto Garment",
+   "url": "https://www.made-in-china.com/showroom/lotogarment/"
+  },
+  {
+   "title": "EC21 company profile - Hebei Loto Garment",
+   "url": "https://lotooutdoor.en.ec21.com/company_info.html"
+  },
+  {
+   "title": "Panjiva - Hebei Loto Garment US shipments",
+   "url": "https://panjiva.com/Hebei-Loto-Garment-Co-Ltd/67728528"
+  },
+  {
+   "title": "Yuanshi County government - local garment factories (Nov 2024)",
+   "url": "http://www.yuanshi.gov.cn/columns/73a89130-ee6e-4ee5-939f-752f53da28a8/202411/20/9944ba23-e714-4508-8055-9089b537b09a.html"
+  },
+  {
+   "title": "LinkedIn company page (search result only)",
+   "url": "https://ca.linkedin.com/company/lotogarment"
+  }
+ ]
+}
