@@ -1,0 +1,199 @@
+{
+  "id": "G04",
+  "name_en": "Mailyard Garment Co., Ltd.",
+  "name_cn": "美尔雅服饰有限公司",
+  "segment": "garment",
+  "final_verdict": "CONFIRMED",
+  "reject_reason": null,
+  "registry": {
+    "established": "1985-06-13",
+    "registered_capital": "USD 10.5 million (1,050万美元)",
+    "company_type": "Limited liability company (Sino-Japanese joint venture; 65% held by listed Hubei Mailyard Co., Ltd., 600107; 35% Japanese side)",
+    "production_in_scope": true,
+    "insured_employees": "620",
+    "registered_address": "No. 8 Guilin South Road, Tuanchengshan Development Zone, Huangshi, Hubei (湖北省黄石市团城山开发区桂林南路8号小区)",
+    "status": "存续 (active)",
+    "credit_code": "91420200615435385L",
+    "risk_findings": [
+      "No abnormal-operation, penalty or dishonest-debtor entries shown for the company itself on waiqicha.com (the page cannot prove there are none).",
+      "Registered business term shown as 1985-06-13 to 2025-06-12; the page does not say whether it was extended, but status is still 存续 and the 2025 annual report of the parent still lists it as an operating subsidiary.",
+      "Parent company Hubei Mailyard Co., Ltd. (600107) and its controller Zheng Jiping were put under CSRC investigation in April 2025 for suspected disclosure violations (undisclosed related-party transactions, fund occupation by the controller's related parties).",
+      "Parent stock was renamed *ST尔雅 on 2026-05-06 (delisting risk warning) after 2025 revenue fell below RMB 300 million and a net loss of about RMB 89 million."
+    ],
+    "source_urls": [
+      "https://www.waiqicha.com/ds/d_1180716041556093315.html",
+      "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-30/12286359.PDF",
+      "https://www.nbd.com.cn/articles/2025-04-18/3838323.html",
+      "https://basic.10jqka.com.cn/600107/event.html",
+      "https://stock.stockstar.com/RB2026043000063943.shtml"
+    ]
+  },
+  "location": {
+    "province": "Hubei",
+    "city": "Huangshi",
+    "factory_addresses": [
+      "Mailyard Industrial Park, No. 8, Tuanchengshan Development Zone, Huangshi, Hubei (美尔雅工业园)"
+    ],
+    "industrial_cluster": "Huangshi 'East Hubei garment corridor' (not one of the main named garment clusters)",
+    "plant_area": "About 7,330 m2 (self-reported on B2B directories)",
+    "other_sites": [
+      "Group head office and brand retail operations of the listed parent at the same Mailyard Industrial Park, Huangshi"
+    ],
+    "address_note": "Registered address and factory are in the same Tuanchengshan development zone in Huangshi; the Japanese partner Santei lists the sewing factory at the Mailyard Industrial Park. No office-only risk."
+  },
+  "capacity": {
+    "workforce": "620 insured employees (registry); 1,300 staff in Jan 2013 per Japanese partner Santei; directories claim about 2,000 (self-reported, likely older). Listed group: 2,151 staff incl. 1,362 production staff at end of 2025.",
+    "equipment": "Per Japanese partner Santei: jacket lines 4 (plus 1 ladies, 2 'Italy' lines), trouser lines 3 (plus 1 ladies), 1 coat line. Directories claim 1,500+ machines from Spain, Germany and Japan (self-reported).",
+    "monthly_output": "Not stated monthly. Per Santei (2013 data): men's about 400,000 sets and ladies' about 150,000 sets per year, with about 300,000 sets of annual processing. Directories claim 1 million pcs/sets per year (self-reported).",
+    "moq": null,
+    "lead_time": null,
+    "main_products": [
+      "Men's suits and jackets",
+      "Men's trousers",
+      "Coats",
+      "Ladies' suits",
+      "Professional wear / uniforms (group business)"
+    ],
+    "customers": [
+      "Santei Co., Ltd. (Japan) - 35% joint-venture partner; sewing output described as 100% for Japan",
+      "日本三泰衣料株式会社 (Japanese customer, largest receivable of the listed group at end of 2025)"
+    ]
+  },
+  "quality": {
+    "certifications": [
+      {
+        "name": "ISO 9001:2008 (CQC) - held by related group companies, not confirmed for Mailyard Garment Co., Ltd. itself",
+        "holder_match": false,
+        "verified": false,
+        "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202004271378780634_1.pdf"
+      }
+    ],
+    "audits": [],
+    "notes": "No certificate in this company's own name was found, and no third-party social or factory audit was found. Long-term Japanese suit export (joint venture with Santei) suggests Japanese-buyer quality standards, but this is not a certificate. OEKO-TEX, GOTS and Textile Exchange databases were not relevant for a suit sewing plant and were not checked."
+  },
+  "chinese_web": {
+    "chinese_website": "http://mailyard-online.com",
+    "store_1688": null,
+    "wechat_official_account": null,
+    "other_platforms": [
+      "Listed-parent disclosures on SSE (600107)",
+      "https://www.manufacturer.com/mailyardgarment-supplier"
+    ],
+    "news": [
+      {
+        "title": "Hubei delegation booth allocation for the 137th Canton Fair lists 美尔雅服饰有限公司 (men's and women's wear, 4 booths)",
+        "url": "https://swt.hubei.gov.cn/stdt/tzgg/202501/P020250108626360874234.pdf"
+      },
+      {
+        "title": "美尔雅实控人兼董事长被证监会立案 (CSRC investigation, April 2025)",
+        "url": "https://www.nbd.com.cn/articles/2025-04-18/3838323.html"
+      },
+      {
+        "title": "ST尔雅 2025 results: loss widened, revenue under RMB 300m, delisting risk warning",
+        "url": "https://stock.stockstar.com/RB2026043000063943.shtml"
+      }
+    ]
+  },
+  "ksa_export": {
+    "rating": "weak",
+    "markets": [
+      "Japan",
+      "Korea",
+      "Europe",
+      "Southeast Asia"
+    ],
+    "saso_saber": "unknown",
+    "signals": [
+      {
+        "signal": "Parent 2025 annual report: export processing business focuses on Japan and Southeast Asia (export processing revenue RMB 46.8m, down 10%).",
+        "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-30/12286359.PDF"
+      },
+      {
+        "signal": "Directory profile: all production exported to Japan, Korea and Europe.",
+        "source_url": "https://heze.buy-world.com/shop/companyProfile/112721.html"
+      },
+      {
+        "signal": "Exhibited at the 137th Canton Fair (Phase 3, 2025) in the Hubei delegation.",
+        "source_url": "https://swt.hubei.gov.cn/stdt/tzgg/202501/P020250108626360874234.pdf"
+      }
+    ],
+    "notes": "No Saudi, GCC or Middle East customers, SABER experience, Arabic catalog or Gulf trade fairs were found. The plant works almost entirely for Japan."
+  },
+  "contacts": {
+    "emails": [
+      {
+        "value": "xiaoshou@mailyard.com.cn",
+        "label": "sales (group website of listed parent)",
+        "source_url": "http://mailyard-online.com/contact.php"
+      }
+    ],
+    "phones": [
+      {
+        "value": "+86 714 636 0103",
+        "label": "factory general line (fax +86 714 636 0104), per Japanese partner Santei",
+        "source_url": "https://santei.co.jp/group/mailyard-garment-co-ltd/"
+      },
+      {
+        "value": "+86 189 3466 7959",
+        "label": "B2B directory contact (manufacturer.com)",
+        "source_url": "https://www.manufacturer.com/mailyardgarment-supplier"
+      },
+      {
+        "value": "+86 714 636 0068",
+        "label": "group service hotline (listed parent)",
+        "source_url": "http://mailyard-online.com/contact.php"
+      },
+      {
+        "value": "+86 139 0723 0721",
+        "label": "group sales mobile (listed parent website)",
+        "source_url": "http://mailyard-online.com/contact.php"
+      }
+    ],
+    "wechat": [],
+    "whatsapp": [],
+    "linkedin": [],
+    "website": "http://www.mailyard.com.cn",
+    "b2b_profiles": [
+      "https://www.manufacturer.com/mailyardgarment-supplier",
+      "https://heze.buy-world.com/shop/companyProfile/112721.html"
+    ],
+    "people": []
+  },
+  "scores": {
+    "factory": 27,
+    "quality": 9,
+    "ksa_export": 6,
+    "scale": 9,
+    "contactability": 7
+  },
+  "summary": "Mailyard Garment Co., Ltd. is a 1985 Sino-Japanese joint venture in Huangshi, Hubei, 65% owned by the listed Hubei Mailyard group (600107) and 35% by Japanese partner Santei. It is a real suit factory with 620 insured staff and dedicated jacket, trouser and coat lines, making men's and ladies' suits, jackets, trousers and coats. Its 2025 revenue was about RMB 41 million with a small loss. Almost all output goes to Japan, and no Middle East or Saudi export signals were found. The listed parent is under CSRC investigation and has a delisting risk warning (*ST).",
+  "strengths": [
+    "Verified own factory: registry shows 620 insured staff and production in scope; partner page lists sewing lines",
+    "Over 35 years of tailored suit making for demanding Japanese buyers",
+    "Exhibited at the 137th Canton Fair (2025) via the Hubei provincial delegation",
+    "Woven tailoring (suits, trousers, coats) fits the KSA formalwear and uniform segment"
+  ],
+  "risks": [
+    "Parent company is *ST (delisting risk) and under CSRC investigation since April 2025; group losses widening",
+    "Small and shrinking: 2025 revenue about RMB 41 million, net loss about RMB 5.5 million",
+    "Capacity is tied to Japanese partner Santei; open capacity for new buyers is unclear",
+    "No Middle East, Saudi or SABER experience found",
+    "No certificate or audit in the company's own name found",
+    "Registry business term ended 2025-06-12 with no confirmed extension shown (status still active)"
+  ],
+  "recommendation": "consider",
+  "sources": [
+    {"title": "Waiqicha registry page for 美尔雅服饰有限公司", "url": "https://www.waiqicha.com/ds/d_1180716041556093315.html"},
+    {"title": "Hubei Mailyard Co., Ltd. 2025 annual report (subsidiary data, staff, export processing)", "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-30/12286359.PDF"},
+    {"title": "Santei Group page on Mailyard Garment Co., Ltd. (lines, staff, Japan 100%)", "url": "https://santei.co.jp/group/mailyard-garment-co-ltd/"},
+    {"title": "Manufacturer.com supplier profile", "url": "https://www.manufacturer.com/mailyardgarment-supplier"},
+    {"title": "Buy-World company profile", "url": "https://heze.buy-world.com/shop/companyProfile/112721.html"},
+    {"title": "Mailyard group website - contact", "url": "http://mailyard-online.com/contact.php"},
+    {"title": "Mailyard group website - about", "url": "http://mailyard-online.com/about.php"},
+    {"title": "Hubei Department of Commerce 137th Canton Fair booth allocation", "url": "https://swt.hubei.gov.cn/stdt/tzgg/202501/P020250108626360874234.pdf"},
+    {"title": "NBD: CSRC investigation of Mailyard and its controller (April 2025)", "url": "https://www.nbd.com.cn/articles/2025-04-18/3838323.html"},
+    {"title": "10jqka F10 events: name change to *ST尔雅 (May 2026)", "url": "https://basic.10jqka.com.cn/600107/event.html"},
+    {"title": "Stockstar: ST尔雅 2025 results and delisting risk warning", "url": "https://stock.stockstar.com/RB2026043000063943.shtml"},
+    {"title": "Hubei Mailyard 2019 annual report (ISO 9001 held by related companies)", "url": "https://pdf.dfcfw.com/pdf/H2_AN202004271378780634_1.pdf"}
+  ]
+}
