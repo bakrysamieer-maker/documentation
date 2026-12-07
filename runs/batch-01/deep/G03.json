@@ -1,0 +1,272 @@
+{
+ "id": "G03",
+ "name_en": "Beijing Dahua Tiantan Garment Co., Ltd.",
+ "name_cn": "北京大华天坛服装有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2001-04-06",
+  "registered_capital": "RMB 40.05 million (search snippets of BOSS Zhipin and CNPP pages)",
+  "company_type": null,
+  "production_in_scope": true,
+  "insured_employees": null,
+  "registered_address": "7/F Dahua Tiantan Building, Sanyimiao, Renda South Road, Haidian District, Beijing (search snippets; wording varies)",
+  "status": "Not confirmed in an official registry; operating (138th Canton Fair exhibitor, Oct 2025; active website)",
+  "credit_code": "91110108726340696L",
+  "risk_findings": [],
+  "source_urls": [
+   "https://m.zhipin.com/companys/b0157058d4e8e78c03F73tq7.html",
+   "https://www.chinapp.com/pinpai/190847.html",
+   "https://www.cnpp.cn/pinpai/23171.html"
+  ]
+ },
+ "location": {
+  "province": "Beijing",
+  "city": "Beijing (production in Fangshan District, Liangxiang)",
+  "factory_addresses": [
+   "Dahua Tiantan Industrial Park, Lianggong Industrial Development Zone, Fangshan District, Beijing (company website)"
+  ],
+  "industrial_cluster": "Beijing Fangshan / Liangxiang (not one of the main garment clusters)",
+  "plant_area": "45,000 m2 site, 21,344 m2 of buildings, opened 2006 (self-reported)",
+  "other_sites": [
+   "Head office: 7/F Dahua Tiantan Building, Sanyimiao, Haidian District, Beijing",
+   "Parent company: 北京大华时尚科技发展有限公司 (former Beijing Dahua Shirt Factory, founded 1954)",
+   "Affiliate export company: 北京市顺发进出口有限责任公司 (listed by the parent)",
+   "Retail: TIANTAN Tmall store and department store counters"
+  ],
+  "address_note": "The registered address is the Haidian head-office building; production is at the company's own industrial park in Fangshan. The company says it owns this park, which fits a producer. The Beijing commerce bureau lists it as a production enterprise (生产企业)."
+ },
+ "capacity": {
+  "workforce": "800+ staff (2018 state asset exchange listing for a 12.48% stake sale); no newer figure found",
+  "equipment": "About 1,000 machines and sets: Gerber CAD (USA), Kannegiesser fusing presses (Germany), Rotondi pressing equipment (Italy), Japanese sewing machines, Eton RFID hanging production system (Sweden); four workshops for shirts, suits and high-end custom (self-reported)",
+  "monthly_output": "3.5 million garments/sets per year, about 290,000 per month (self-reported)",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Men's dress shirts",
+   "Suits and blazers",
+   "Corporate and industry uniforms (职业装, 行业套服)",
+   "Women's suits and dresses",
+   "Coats and padded/down jackets",
+   "High-end made-to-measure tailoring (无咎 brand)"
+  ],
+  "customers": [
+   "2008 Beijing Olympics and 2022 Beijing Winter Olympics/Paralympics licensed manufacturer",
+   "National Day parade costumes, 2009 and 2019",
+   "China Unicom workwear",
+   "China Mobile workwear",
+   "Railway system uniforms",
+   "Trading houses and brands in Japan, Germany, Italy, Thailand, Australia, New Zealand, USA, Brazil, Venezuela, Chile, France (2018 listing, unnamed)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001 quality management",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com/tiantan/article_812.html"
+   },
+   {
+    "name": "ISO 14001 environmental management",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com/tiantan/article_812.html"
+   },
+   {
+    "name": "ISO 45001 occupational health and safety",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com/tiantan/article_812.html"
+   },
+   {
+    "name": "China export product inspection exemption (CIQ), granted 2002, renewed 2006, 2009, 2012",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com/tiantan/article_814.html"
+   },
+   {
+    "name": "National Ecological Textile Test Certificate (国家生态纺织品检测证书)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com/tiantan/article_812.html"
+   },
+   {
+    "name": "National high-tech enterprise (2018)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.dahuafashion.com"
+   }
+  ],
+  "audits": [],
+  "notes": "All certificates come from the company's own website; no certificate numbers are published, so they could not be checked in databases. No third-party social audit (SGS, BV, BSCI) was found. Official honours are strong reputation signals: China Time-honoured Brand (中华老字号, 2024), 'China Export Quality Safety Demonstration Enterprise' (2015) and Olympic licensed manufacturer."
+ },
+ "chinese_web": {
+  "chinese_website": "https://www.dahuafashion.com/tiantan/",
+  "store_1688": null,
+  "wechat_official_account": "Exists (QR code under '微信公众平台' on the company site); account name not shown",
+  "other_platforms": [
+   "Tmall store: https://tiantanfs.tmall.com/shop/view_shop.htm",
+   "PURE TOUCH Taobao store: https://puretouch2014.taobao.com/",
+   "Parent group site: https://www.dahuafashion.com"
+  ],
+  "news": [
+   {
+    "title": "MOFCOM time-honoured brand digital museum - Dahua",
+    "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/23a9d620703249de81c78869171b61b0"
+   },
+   {
+    "title": "Beijing commerce bureau 138th Canton Fair exhibitor list (Phase 3, men's and women's wear)",
+    "url": "https://sw.beijing.gov.cn/zt/gjh/tztg/202508/P020250806677716135477.pdf"
+   },
+   {
+    "title": "State asset exchange listing: 12.48% stake in Dahua Tiantan for sale (Sept 2018)",
+    "url": "https://www.360ask.org/zhao/qycq/8066.html"
+   },
+   {
+    "title": "Dahua milestones (大事记)",
+    "url": "https://www.dahuafashion.com/links_782.html"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "weak",
+  "markets": [
+   "China (main market, own brands)",
+   "Japan",
+   "Germany",
+   "Italy",
+   "Thailand",
+   "Australia",
+   "New Zealand",
+   "USA",
+   "Brazil",
+   "Venezuela",
+   "Chile",
+   "France",
+   "'100+ countries' (self-reported)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Products sold to 100+ countries; partners in Japan, Europe, the Americas and Oceania; no Middle East mentioned (2018)",
+    "source_url": "https://www.360ask.org/zhao/qycq/8066.html"
+   },
+   {
+    "signal": "Export history since 1961 (USSR, Eastern Europe) and Europe/USA since 1963",
+    "source_url": "https://www.dahuafashion.com"
+   },
+   {
+    "signal": "CIQ export inspection exemption 2002-2012 and 'China Export Quality Safety Demonstration Enterprise' (2015)",
+    "source_url": "https://www.dahuafashion.com/tiantan/article_812.html"
+   }
+  ],
+  "notes": "An experienced exporter with a related import-export company, but no Saudi, GCC or Middle East customers, SABER experience, Arab-market products, Arabic site or Gulf trade fairs found. Today it is mainly focused on its domestic brands and uniform business."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "bg@dahuafashion.com",
+    "label": "general / office (parent Dahua Fashion contact page)",
+    "source_url": "https://www.dahuafashion.com"
+   },
+   {
+    "value": "qinjuan@dahuafashion.com",
+    "label": "supervision / complaints mailbox only, not sales",
+    "source_url": "https://www.dahuafashion.com/tiantan/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "010-82631808",
+    "label": "Dahua Tiantan customer hotline (Mon-Sun 9:00-18:00)",
+    "source_url": "https://www.dahuafashion.com/tiantan/"
+   },
+   {
+    "value": "010-82631160",
+    "label": "general / office (parent Dahua Fashion)",
+    "source_url": "https://www.dahuafashion.com"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.dahuafashion.com/tiantan/",
+  "b2b_profiles": [],
+  "people": []
+ },
+ "scores": {
+  "factory": 23,
+  "quality": 13,
+  "ksa_export": 6,
+  "scale": 9,
+  "contactability": 6
+ },
+ "summary": "Beijing Dahua Tiantan Garment is a state-affiliated shirt, suit and uniform maker. It was set up in 2001 by the former Beijing Dahua Shirt Factory (founded 1954) and owns the TIANTAN, PURE TOUCH and 无咎 brands. It says it runs its own 45,000 m2 industrial park in Fangshan, Beijing, with about 1,000 machines, four workshops and 3.5 million garments a year, and it had 800+ staff in 2018. It has a long export record and Olympic and government uniform work, but no sign of Middle East or Saudi sales. Contact is through Beijing landlines and a general email only.",
+ "strengths": [
+  "Long-established woven shirt and suit maker with a recognised brand (中华老字号, 2024)",
+  "Own industrial park with modern equipment (Gerber CAD, Kannegiesser, RFID hanging lines); listed as a production enterprise by the Beijing commerce bureau",
+  "Large scale: 800+ staff (2018) and 3.5 million pieces a year (self-reported)",
+  "Strong uniform track record: Olympics, National Day parades, China Mobile, China Unicom, railways",
+  "Long export record and export quality honours"
+ ],
+ "risks": [
+  "Factory size, output and certificates are self-reported; no third-party audit found",
+  "No Middle East or KSA export evidence; focus is now the domestic brand and uniform market",
+  "No WeChat, WhatsApp or named sales contact published; only landlines and a general email",
+  "Beijing production base may mean higher costs than coastal clusters",
+  "Insured employees and current registry status not confirmed"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Dahua Tiantan - company profile",
+   "url": "https://www.dahuafashion.com/tiantan/article_812.html"
+  },
+  {
+   "title": "Dahua Tiantan - production base",
+   "url": "https://www.dahuafashion.com/tiantan/article_813.html"
+  },
+  {
+   "title": "Dahua Tiantan - company development",
+   "url": "https://www.dahuafashion.com/tiantan/article_814.html"
+  },
+  {
+   "title": "Dahua Tiantan - home page (cases, hotline)",
+   "url": "https://www.dahuafashion.com/tiantan/"
+  },
+  {
+   "title": "Beijing Dahua Fashion (parent) - home and contacts",
+   "url": "https://www.dahuafashion.com"
+  },
+  {
+   "title": "Beijing Dahua Fashion - milestones",
+   "url": "https://www.dahuafashion.com/links_782.html"
+  },
+  {
+   "title": "Beijing commerce bureau 138th Canton Fair exhibitor list",
+   "url": "https://sw.beijing.gov.cn/zt/gjh/tztg/202508/P020250806677716135477.pdf"
+  },
+  {
+   "title": "BOSS Zhipin company page (search snippet: registry data)",
+   "url": "https://m.zhipin.com/companys/b0157058d4e8e78c03F73tq7.html"
+  },
+  {
+   "title": "Chinapp brand page - TIANTAN (founding date, phone)",
+   "url": "https://www.chinapp.com/pinpai/190847.html"
+  },
+  {
+   "title": "CNPP brand page - TIANTAN (search snippet: business scope, capital)",
+   "url": "https://www.cnpp.cn/pinpai/23171.html"
+  },
+  {
+   "title": "360ask state asset exchange listing (2018)",
+   "url": "https://www.360ask.org/zhao/qycq/8066.html"
+  },
+  {
+   "title": "MOFCOM time-honoured brand museum - Dahua",
+   "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/23a9d620703249de81c78869171b61b0"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "G12",
+ "name_en": "Hubei Yalida Garment Co., Ltd.",
+ "name_cn": "湖北雅利达制衣有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2016-04-01 (current legal entity; the business dates from 1995/1996 under the same founding family, per its website and made-in-china.com)",
+  "registered_capital": "RMB 100 million (1亿元), shown as fully paid in on huaxiataike.com",
+  "company_type": null,
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": "No. 1 Hanzheng Avenue, Hanchuan Economic Development Zone, Hanchuan, Xiaogan, Hubei (汉川市经济开发区汉正大道1号)",
+  "status": "Active (存续)",
+  "credit_code": "91420984MA489CNA12",
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.huaxiataike.com/company/cM9FgEVCX8pf6U5fJas.html",
+   "https://hbtrade.hb-eport.cn/cloud/companyMsg/?id=13e39e7e26684ac49f7a9105c737a21b",
+   "https://m.qizhidao.com/tm/trademark/detail/4f496d54856739e3eeb4651852e0a156.html"
+  ]
+ },
+ "location": {
+  "province": "Hubei",
+  "city": "Hanchuan (Xiaogan); sales office in Wuhan",
+  "factory_addresses": [
+   "No. 1 Hanzheng Avenue, Hanchuan Economic Development Zone, Hanchuan, Xiaogan, Hubei (湖北省孝感市汉川市经济开发区汉正大道1号)"
+  ],
+  "industrial_cluster": "Hanchuan, Hubei garment cluster (about 7,000 garment firms and 200,000 workers city-wide)",
+  "plant_area": "About 80,000 m² main factory building area (company website). 1688 lists a 35,512 m² factory. Made-in-china.com lists a 15,000 m² workshop plus 12,500 m² of storage.",
+  "other_sites": [
+   "Wuhan sales/trading office: Rm. 2303, Bldg. 3, Gezhouba International Plaza, 528 Qingnian Road, Wuhan (older website version, via search results)",
+   "Related trading entity 武汉雅利达贸易有限公司 (Wuhan Yalida Trading Co., Ltd., credit code 91420104675848798E)",
+   "Affiliated and outsourcing production partners (the 'supply-chain network' described on its website)"
+  ],
+  "address_note": "The registered address and the factory address match: a production site in the Hanchuan Economic Development Zone. A provincial news reporter visited the workshop there in June 2026. Export sales appear to run through a Wuhan office and a sister trading company, which explains why made-in-china.com labels it a 'Trading Company'."
+ },
+ "capacity": {
+  "workforce": "412 employees, including 313 production staff (1688 factory page, which cites an Intertek audit). Made-in-china.com claims 400+ factory workers plus 85 staff in Wuhan.",
+  "equipment": "26 production lines and 24 smart hanging lines, automatic cutting, template sewing, MES and an in-house laboratory (company website). Smart hanging lines and automatic cutters were confirmed by a June 2026 news visit.",
+  "monthly_output": "About 5 million pieces/sets a year at the main factory (CNR / Hubei Daily, June 2026), or about 400,000 a month. The 12M+ sets a year on the website covers the whole supply-chain network. The YLD Workwear site claims 1.1M pieces a month.",
+  "moq": null,
+  "lead_time": null,
+  "main_products": [
+   "Military, police and security uniforms (ACU/BDU combat uniforms, tactical shirts and pants, M65 jackets)",
+   "Men's padded jackets, down jackets and outdoor shell jackets/pants",
+   "Industrial workwear: hi-vis, FR coveralls, work suits, bib & brace, work pants",
+   "Out of scope minor lines: helmets, body-armour vests, caps, belts"
+  ],
+  "customers": [
+   "Saudi Royal Guard (self-reported, made-in-china.com)",
+   "Italian Ministry of Defense (self-reported, made-in-china.com)",
+   "Jordanian police (self-reported, made-in-china.com)",
+   "Brazil Army (listed as main customer, made-in-china.com)",
+   "Own brand 铁越 sold in 30+ countries (CNR news, 2026)"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001:2015 (GB/T19001-2016), valid to 2026-12-15",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://yldworkwear.com/about/"
+   },
+   {
+    "name": "ISO 14001:2015, valid to 2026-12-15",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://yldworkwear.com/about/"
+   },
+   {
+    "name": "ISO 45001:2018, valid to 2026-12-15",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://yldworkwear.com/about/"
+   },
+   {
+    "name": "BSCI",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://hbyalida.en.made-in-china.com/"
+   },
+   {
+    "name": "National High-Tech Enterprise and Specialized & Innovative SME (专精特新)",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.yalidahb.com/about/"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Intertek in-depth factory audit report no. CNIR2603SH14072, cited on its 1688 factory page. It shows 412 staff, 313 production staff and a 35,512 m² factory. The 1688 page also has 规上企业 (above-scale enterprise) and real-company verification badges.",
+    "source_url": "https://www.1688.com/factory/b2b-22171272876201b9f3.html",
+    "verified": true
+   },
+   {
+    "signal": "Independent press visit to the Hanchuan workshop (2 June 2026): automatic cutting, smart hanging system, 5M pieces/sets a year, about 40% export orders, 18 core patents.",
+    "source_url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml",
+    "verified": true
+   },
+   {
+    "signal": "AITEX test reports for reflective tape and film and for softshell fabric. These are supplier material tests in the suppliers' names, not Yalida's own certificates.",
+    "source_url": "https://yldworkwear.com/about/",
+    "verified": false
+   }
+  ],
+  "notes": "Third-party evidence of the factory is good: an Intertek audit and an independent press visit. The ISO certificates are shown as images on the company's workwear site with expiry dates of 2026-12-15, which is about now, so ask for renewed copies. BSCI is claimed only on made-in-china.com. The company says it set up a quality-testing centre with the China National Textile and Apparel Council in 2024. The OEKO-TEX, GOTS and Textile Exchange databases were not checked because the company claims none of those."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": "https://www.1688.com/factory/b2b-22171272876201b9f3.html",
+  "wechat_official_account": null,
+  "other_platforms": [
+   "https://shop.tezhongzhuangbei.com/index_101569.html",
+   "https://hbtrade.hb-eport.cn/cloud/companyMsg/?id=13e39e7e26684ac49f7a9105c737a21b",
+   "https://www.facebook.com/p/MilitaryTacticalTenderManufacturer-Yalida-100083243059136/"
+  ],
+  "news": [
+   {
+    "title": "汉川：缝纫机连上\"云端工厂\"，年产服装8亿件 (CNR / Hubei Daily, 10 Jun 2026; visit to the Yalida workshop)",
+    "url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml"
+   },
+   {
+    "title": "缝纫机连上\"云端工厂\"，年产服装8亿件 (Hubei Daily e-paper, Jun 2026)",
+    "url": "https://epaper.hubeidaily.net/pc/content/202606/10/content_350257.html"
+   },
+   {
+    "title": "\"智造\"引领产业升级 - 汉川 (Xiaogan city government, Dec 2024)",
+    "url": "https://www.xiaogan.gov.cn/zx/xsqzw/hc/202412/t20241204_93648_zzms.shtml"
+   }
+  ]
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "Middle East",
+   "Saudi Arabia (self-reported customer)",
+   "Jordan",
+   "Africa",
+   "South America (Brazil)",
+   "Southeast Asia",
+   "Europe (Italy)"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Made-in-china.com profile says it has made clothing for the Saudi Royal Guard and exports mainly to the Middle East, Africa, South America, Southeast Asia and Europe, with 51-70% of sales exported. This is self-reported.",
+    "source_url": "https://hbyalida.en.made-in-china.com/"
+   },
+   {
+    "signal": "Made-in-china.com product listing: 'Saudi Arabia Landforce Military Digital Desert Uniform for Army'.",
+    "source_url": "https://m.made-in-china.com/product/Saudi-Arabia-Landforce-Military-Digital-Desert-Uniform-for-Army-1899851331.html"
+   },
+   {
+    "signal": "About 40% of current orders are for export, and the own brand sells in 30+ countries (press interview, June 2026).",
+    "source_url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml"
+   },
+   {
+    "signal": "Exhibited at the 137th Canton Fair (Apr 2025), Men's & Women's Wear, with 4 booths (Hubei delegation list).",
+    "source_url": "https://swt.hubei.gov.cn/stdt/tzgg/202501/P020250108626360874234.pdf"
+   }
+  ],
+  "notes": "The company names a Saudi customer (the Royal Guard) and lists Saudi-specific uniform products. Both are self-reported, and no Saudi procurement record, SABER certificate, customs data or Gulf trade-fair entry was found. The rating would be 'strong' if the Royal Guard supply were confirmed. Ask for SABER/SASO documents and proof of past Saudi shipments."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "sales@yalidahb.com",
+    "label": "sales (published on its YLD Workwear site)",
+    "source_url": "https://yldworkwear.com/contact/"
+   },
+   {
+    "value": "hubery@whyalida.com",
+    "label": "sales, Wuhan office (older version of yalidahb.com, seen in search results; not on the current site)",
+    "source_url": "https://www.yalidahb.com/"
+   },
+   {
+    "value": "info@hb-yalida.com",
+    "label": "general (company Facebook page, seen in search results; page not opened)",
+    "source_url": "https://www.facebook.com/p/MilitaryTacticalTenderManufacturer-Yalida-100083243059136/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86 150 0718 3040",
+    "label": "sales mobile, Wuhan office (older version of yalidahb.com, seen in search results; not on the current site)",
+    "source_url": "https://www.yalidahb.com/"
+   },
+   {
+    "value": "+86 130 7124 7011",
+    "label": "general (company Facebook page, seen in search results; page not opened)",
+    "source_url": "https://www.facebook.com/p/MilitaryTacticalTenderManufacturer-Yalida-100083243059136/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [],
+  "linkedin": [],
+  "website": "https://www.yalidahb.com/",
+  "b2b_profiles": [
+   "https://hbyalida.en.made-in-china.com/",
+   "https://hbyalida.en.alibaba.com/",
+   "https://www.1688.com/factory/b2b-22171272876201b9f3.html",
+   "https://yldworkwear.com/"
+  ],
+  "people": [
+   {
+    "name": "Mr. Eric",
+    "title": "Sales department",
+    "source_url": "https://hbyalida.en.made-in-china.com/"
+   },
+   {
+    "name": "Yu Nan (余楠)",
+    "title": "Production Manager (quoted in press)",
+    "source_url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml"
+   },
+   {
+    "name": "Wang Hongbin (王红斌)",
+    "title": "Executive Deputy General Manager (quoted in press)",
+    "source_url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 27,
+  "quality": 17,
+  "ksa_export": 18,
+  "scale": 9,
+  "contactability": 7
+ },
+ "summary": "Hubei Yalida Garment is a uniform and outerwear factory in the Hanchuan Economic Development Zone, Hubei, with a sales office in Wuhan. It makes woven military, police and security uniforms, padded and down jackets, and industrial workwear (hi-vis, FR coveralls). An Intertek audit confirms 412 staff (313 in production), and a June 2026 press visit confirmed automatic cutting, smart hanging lines and about 5 million pieces a year. It claims to have supplied the Saudi Royal Guard and to sell mainly to Middle East, African and South American buyers. These claims are self-reported, and SABER experience is unknown.",
+ "strengths": [
+  "Own factory verified by an Intertek audit and an independent press visit in 2026",
+  "Large and modern: 26 production lines, 24 smart hanging lines, MES, in-house lab",
+  "Woven uniforms and workwear fit KSA government, security and industrial demand",
+  "Claims Saudi Royal Guard supply and lists Saudi-specific uniform products",
+  "4 booths at the 137th Canton Fair (2025); about 40% of orders are for export",
+  "Published sales email and website"
+ ],
+ "risks": [
+  "Made-in-china.com labels it a 'Trading Company', and export sales may run through the sister firm Wuhan Yalida Trading. Make sure contracts are with the Hanchuan factory entity",
+  "The 12M+ sets a year figure includes affiliated and outsourced factories, so confirm which orders run in the main factory",
+  "Saudi Royal Guard supply is self-reported only. SABER/SASO experience is not confirmed",
+  "Sells out-of-scope items such as helmets and body-armour vests, and military and tactical goods may face export-control checks",
+  "ISO certificates expire 2026-12-15; ask for renewed copies",
+  "No WeChat or WhatsApp found. Phone numbers come from older or third-party pages"
+ ],
+ "recommendation": "shortlist",
+ "sources": [
+  {
+   "title": "Yalida official website (home)",
+   "url": "https://www.yalidahb.com/"
+  },
+  {
+   "title": "Yalida website: About & Trust",
+   "url": "https://www.yalidahb.com/about/"
+  },
+  {
+   "title": "Yalida website: Manufacturing & Capabilities",
+   "url": "https://www.yalidahb.com/manufacturing/"
+  },
+  {
+   "title": "Yalida website: Contact (factory address)",
+   "url": "https://www.yalidahb.com/contact/"
+  },
+  {
+   "title": "YLD Workwear (Yalida workwear site): home",
+   "url": "https://yldworkwear.com/"
+  },
+  {
+   "title": "YLD Workwear: About and certifications",
+   "url": "https://yldworkwear.com/about/"
+  },
+  {
+   "title": "YLD Workwear: Contact (sales email)",
+   "url": "https://yldworkwear.com/contact/"
+  },
+  {
+   "title": "Made-in-China profile (Hubei Yalida)",
+   "url": "https://hbyalida.en.made-in-china.com/"
+  },
+  {
+   "title": "Made-in-China product: Saudi Arabia Landforce desert uniform",
+   "url": "https://m.made-in-china.com/product/Saudi-Arabia-Landforce-Military-Digital-Desert-Uniform-for-Army-1899851331.html"
+  },
+  {
+   "title": "Alibaba store (Hubei Yalida)",
+   "url": "https://hbyalida.en.alibaba.com/"
+  },
+  {
+   "title": "1688 factory page (Intertek audit CNIR2603SH14072)",
+   "url": "https://www.1688.com/factory/b2b-22171272876201b9f3.html"
+  },
+  {
+   "title": "华夏泰科 registry page",
+   "url": "https://www.huaxiataike.com/company/cM9FgEVCX8pf6U5fJas.html"
+  },
+  {
+   "title": "楚贸通 company details (Hubei trade platform)",
+   "url": "https://hbtrade.hb-eport.cn/cloud/companyMsg/?id=13e39e7e26684ac49f7a9105c737a21b"
+  },
+  {
+   "title": "企知道 trademark record (CAMO HOMME, credit code)",
+   "url": "https://m.qizhidao.com/tm/trademark/detail/4f496d54856739e3eeb4651852e0a156.html"
+  },
+  {
+   "title": "BOSS直聘: Wuhan Yalida Trading Co. (related trading entity)",
+   "url": "https://m.zhipin.com/companys/e2e8f8df8237024a1XN62Nw~.html"
+  },
+  {
+   "title": "CNR / Hubei Daily: Hanchuan garment industry, Yalida workshop visit (Jun 2026)",
+   "url": "https://www.cnr.cn/hubei/yw/20260610/t20260610_527655265.shtml"
+  },
+  {
+   "title": "Hubei Daily e-paper (Jun 2026)",
+   "url": "https://epaper.hubeidaily.net/pc/content/202606/10/content_350257.html"
+  },
+  {
+   "title": "Xiaogan government: Hanchuan smart manufacturing (Dec 2024)",
+   "url": "https://www.xiaogan.gov.cn/zx/xsqzw/hc/202412/t20241204_93648_zzms.shtml"
+  },
+  {
+   "title": "Hubei Dept. of Commerce: 137th Canton Fair booth allocation",
+   "url": "https://swt.hubei.gov.cn/stdt/tzgg/202501/P020250108626360874234.pdf"
+  },
+  {
+   "title": "Facebook: Military/Tactical/Tender/Manufacturer Yalida (from search results, not opened)",
+   "url": "https://www.facebook.com/p/MilitaryTacticalTenderManufacturer-Yalida-100083243059136/"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "G20",
+ "name_en": "Guangzhou Changhong Garment Co., Ltd.",
+ "name_cn": "广州市长泓服装有限公司",
+ "segment": "garment",
+ "final_verdict": "CONFIRMED",
+ "reject_reason": null,
+ "registry": {
+  "established": "2013-11-14 (from the 1688 factory profile; not checked in an official registry). The company's own site says the business started in 2004 and 1688 says its predecessor began in 2003.",
+  "registered_capital": null,
+  "company_type": null,
+  "production_in_scope": null,
+  "insured_employees": null,
+  "registered_address": null,
+  "status": null,
+  "credit_code": null,
+  "risk_findings": [],
+  "source_urls": [
+   "https://www.1688.com/factory/b2b-2816552198e9b9d.html",
+   "https://www.made-in-china.com/showroom/changhonggarment/"
+  ]
+ },
+ "location": {
+  "province": "Guangdong",
+  "city": "Guangzhou (Xintang Town, Zengcheng District)",
+  "factory_addresses": [
+   "Floor 1-2, Factory Building (Self-Number A1-1), West Side of Xinshi Highway, Huangshatou Village, Xintang Town, Zengcheng District, Guangzhou (company website; the same address, 新塘镇黄沙头村新沙公路西边厂房(自编号A1-1)1-2层, is on the 1688 factory page of 广州市长泓服装有限公司)",
+   "No. 10, Fangzhongwu Road, Huangshatou Village, Xintang Town, Zengcheng District, Guangzhou (Made-in-China profile, older listing)"
+  ],
+  "industrial_cluster": "Xintang (Zengcheng) denim and jeans cluster",
+  "plant_area": "Self-reported: 30,000 m2 with 25 production lines (company About page); 9,000 m2 and 9 production lines (Made-in-China profile). The figures do not agree.",
+  "other_sites": [
+   "Self-reported second branch (2017, 11 lines) and third branch (2022, 6 lines); addresses not published",
+   "Self-reported independent factory in Liuzhou (2007); not confirmed",
+   "Self-reported fabric affiliate Guangzhou Hongda Textile Co., Ltd. (set up 2018); not confirmed"
+  ],
+  "address_note": "The website address and the 1688 factory address are the same factory building in Huangshatou Village, Xintang, which is why we identify the Chinese legal name as 广州市长泓服装有限公司 ('Changhong' in the English name is the pinyin of 长泓). The site occupies floors 1-2 of a numbered factory building, so the space may be leased. The official registered address could not be checked."
+ },
+ "capacity": {
+  "workforce": "Self-reported: 300 staff (Made-in-China); 301-500 production staff (1688 factory profile).",
+  "equipment": "Self-reported: 25 sewing/production lines (company site) or 9 production lines (Made-in-China); in-house denim washing.",
+  "monthly_output": "Self-reported: 200,000 pcs of jeans per month (Made-in-China).",
+  "moq": "From 100 pcs (company website); 500 pcs for custom or private label (1688).",
+  "lead_time": "About 35-40 days from deposit to FOB shipment (case study on company site); Made-in-China gives 1-3 months off season and 3-6 months peak season.",
+  "main_products": [
+   "Denim jeans (men, women, kids)",
+   "Denim shorts",
+   "Denim skirts and dresses",
+   "Denim jumpsuits and overalls",
+   "Denim jackets",
+   "Denim shirts"
+  ],
+  "customers": [
+   "O'stin (Russia), self-reported case study",
+   "RUE21 (USA), self-reported case study",
+   "MC (Canada), self-reported case study"
+  ]
+ },
+ "quality": {
+  "certifications": [
+   {
+    "name": "ISO 9001",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://changhongjeans.com/contact-us/"
+   },
+   {
+    "name": "BSCI (amfori)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.made-in-china.com/showroom/changhonggarment/"
+   },
+   {
+    "name": "WRAP",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://www.made-in-china.com/showroom/changhonggarment/"
+   },
+   {
+    "name": "GRS (logo shown)",
+    "holder_match": null,
+    "verified": false,
+    "source_url": "https://changhongjeans.com/about-us/"
+   },
+   {
+    "name": "CCC and ISO 9001 badges on 1688",
+    "holder_match": true,
+    "verified": false,
+    "source_url": "https://www.1688.com/factory/b2b-2816552198e9b9d.html"
+   }
+  ],
+  "audits": [
+   {
+    "signal": "Case study says the Russian client O'stin required factory audit documentation (self-reported).",
+    "source_url": "https://changhongjeans.com/case-studies/",
+    "verified": false
+   }
+  ],
+  "notes": "All certificates are self-reported on the company website, Made-in-China and 1688. No certificate numbers are published. The amfori BSCI, WRAP and Textile Exchange (GRS) databases could not be checked automatically, so none is verified. A search-result summary mentioned a Bureau Veritas factory audit on a directory page, but we could not open that page, so it is not counted."
+ },
+ "chinese_web": {
+  "chinese_website": null,
+  "store_1688": "https://www.1688.com/factory/b2b-2816552198e9b9d.html",
+  "wechat_official_account": null,
+  "other_platforms": [
+   "1688 factory page shows 11 years on platform, 规上企业 (above-scale enterprise), A-grade taxpayer, 145 products (women's jeans, skirts, shorts)",
+   "https://www.chjeans.com/ (another English site using the name Guangzhou Changhong Clothing Co., Ltd; it returned 403 Forbidden)"
+  ],
+  "news": []
+ },
+ "ksa_export": {
+  "rating": "moderate",
+  "markets": [
+   "North America",
+   "South America",
+   "Eastern Europe",
+   "Middle East",
+   "Western Europe",
+   "Russia"
+  ],
+  "saso_saber": "unknown",
+  "signals": [
+   {
+    "signal": "Made-in-China lists 'Mid East' among main markets; export share 51-70%.",
+    "source_url": "https://www.made-in-china.com/showroom/changhonggarment/"
+   },
+   {
+    "signal": "The company website has an Arabic-language version.",
+    "source_url": "https://changhongjeans.com/ar/"
+   },
+   {
+    "signal": "Made-in-China says it exports via an agency (no own export licence shown); 1688 says it does not take foreign-trade orders on that platform.",
+    "source_url": "https://www.made-in-china.com/showroom/changhonggarment/"
+   }
+  ],
+  "notes": "Middle East is claimed and there is an Arabic site, but we found no named Saudi or GCC customer, no SABER experience and no Saudi or Dubai trade fair. Named customers and exhibitions point to Russia and North America. It makes jeans, not Arab-market garments."
+ },
+ "contacts": {
+  "emails": [
+   {
+    "value": "Info@changhongjeans.com",
+    "label": "general / sales",
+    "source_url": "https://changhongjeans.com/contact-us/"
+   }
+  ],
+  "phones": [
+   {
+    "value": "+86-18819178348",
+    "label": "sales (also WhatsApp)",
+    "source_url": "https://changhongjeans.com/contact-us/"
+   }
+  ],
+  "wechat": [],
+  "whatsapp": [
+   {
+    "value": "+86-18819178348",
+    "label": "sales",
+    "source_url": "https://changhongjeans.com/contact-us/"
+   }
+  ],
+  "linkedin": [],
+  "website": "https://changhongjeans.com/",
+  "b2b_profiles": [
+   "https://www.made-in-china.com/showroom/changhonggarment/",
+   "https://www.1688.com/factory/b2b-2816552198e9b9d.html",
+   "https://www.exporthub.com/guangzhouchanghonggarment/",
+   "https://www.tradewheel.com/co/guangzhou-changhong-clothing-1169/"
+  ],
+  "people": [
+   {
+    "name": "Mark Wan",
+    "title": "Manager, Online-Business Department",
+    "source_url": "https://www.made-in-china.com/showroom/changhonggarment/"
+   }
+  ]
+ },
+ "scores": {
+  "factory": 19,
+  "quality": 10,
+  "ksa_export": 12,
+  "scale": 8,
+  "contactability": 9
+ },
+ "summary": "Guangzhou Changhong Garment (广州市长泓服装有限公司) is a denim garment maker in Xintang, Zengcheng, China's main jeans cluster. It makes jeans, shorts, skirts, overalls, jackets and denim shirts, with in-house washing and MOQs from 100 pcs. Its 1688 factory page (same building as its website address) shows 301-500 production staff and an above-scale enterprise badge, but its own figures for floor area and lines are inconsistent. It claims Middle East sales and has an Arabic website, but has no proven KSA customers and exports through an agent.",
+ "strengths": [
+  "Located in the Xintang denim cluster with in-house washing",
+  "1688 factory page at the same address as the website: 301-500 staff, above-scale enterprise, A-grade taxpayer",
+  "Low MOQ (from 100 pcs) and 35-40 day lead time (self-reported)",
+  "Names export brand customers (O'stin, RUE21) in case studies",
+  "Direct email and WhatsApp published; Arabic website"
+ ],
+ "risks": [
+  "Registry facts (capital, scope, insured staff, status) could not be checked",
+  "Self-reported size figures conflict (9 vs 25 lines; 9,000 vs 30,000 m2)",
+  "Name written several ways (Garment / Clothing, Co., Ltd. / Ltd.) across sites",
+  "No verified certificates; BSCI, WRAP, ISO and GRS are self-reported only",
+  "Exports via an agency; no Saudi or GCC customer or SABER evidence",
+  "Factory occupies floors 1-2 of a numbered building, so premises may be leased"
+ ],
+ "recommendation": "consider",
+ "sources": [
+  {
+   "title": "Changhong website home page",
+   "url": "https://changhongjeans.com/"
+  },
+  {
+   "title": "Changhong About Us (factory size, history, exhibitions)",
+   "url": "https://changhongjeans.com/about-us/"
+  },
+  {
+   "title": "Changhong Contact Us (address, email, WhatsApp, MOQ)",
+   "url": "https://changhongjeans.com/contact-us/"
+  },
+  {
+   "title": "Changhong Manufacturing page",
+   "url": "https://changhongjeans.com/manufacturing/"
+  },
+  {
+   "title": "Changhong Case Studies (O'stin, RUE21, MC)",
+   "url": "https://changhongjeans.com/case-studies/"
+  },
+  {
+   "title": "Changhong Arabic website",
+   "url": "https://changhongjeans.com/ar/"
+  },
+  {
+   "title": "Made-in-China showroom: Guangzhou Changhong Garment Co., Ltd",
+   "url": "https://www.made-in-china.com/showroom/changhonggarment/"
+  },
+  {
+   "title": "1688 factory page: 广州市长泓服装有限公司",
+   "url": "https://www.1688.com/factory/b2b-2816552198e9b9d.html"
+  }
+ ]
+}
