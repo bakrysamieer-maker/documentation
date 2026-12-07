@@ -1,0 +1,178 @@
+{
+  "overview": "Batch-01 started with 50 candidates; Layer 2 vetting passed 21 (its detailed vetting notes were lost in an environment reset, but the verdicts were kept), and the Layer 3 deep dive overturned F07 as a trading company, leaving 20 confirmed suppliers: 10 garment factories and 10 fabric mills. The strongest garment factories are Hubei Yalida (G12, 78), an Intertek-audited uniform and workwear maker that claims Saudi Royal Guard supply, and Zhejiang Jiaxin Silk (G08, 74), a large listed exporter with top brand customers but no Gulf track record, followed by Shandong Aoshi (G02, 68). The strongest fabric mills are Lu Thai (F18, 77), a verified world-scale shirting mill, and Shijiazhuang Weibaolai (F09, 71), a spinning and weaving mill with thobe fabrics and Middle East exports, followed by Hebei Gaibo (F02) and Huafang (F23) at 67. Common risks: no supplier has confirmed SABER/SASO experience, almost all Saudi evidence is self-reported, most certificates are unverified, and many suppliers give conflicting staff and capacity figures. Serious compliance risks: Wuhan Fronter (G07) has a job ad pointing to possible prison-labour subcontracting and should not be used unless an independent audit clears it; Mailyard's (G04) listed parent is under CSRC investigation with delisting risk; Huafang (F23) lost RMB 261 million in 2025 and received a CSRC warning letter; and Yalida's (G12) military goods may face export-control checks. Four scores were adjusted for consistency with the rubric (G07, F18, F12, F01); no ranking leader changed. Next, request samples, SABER/SASO documents, certificate numbers and proof of past Saudi shipments from the top-ranked suppliers (G12, G08, G02, F18, F09, F02), confirm that contracts are with the producing factory entity, and commission third-party audits before any order.",
+  "rankings": [
+    {
+      "id": "G12",
+      "segment": "garment",
+      "rank": 1,
+      "final_score": 78,
+      "adjustment_note": null,
+      "one_line": "Top garment pick: Intertek-audited uniform and workwear factory, 412 staff, claims Saudi Royal Guard supply; confirm the contracting entity and SABER experience."
+    },
+    {
+      "id": "G08",
+      "segment": "garment",
+      "rank": 2,
+      "final_score": 74,
+      "adjustment_note": null,
+      "one_line": "Largest, best-verified factory (listed, 6,094 staff, top brands, strong compliance), but no Gulf track record and a womenswear focus limit KSA fit."
+    },
+    {
+      "id": "G02",
+      "segment": "garment",
+      "rank": 3,
+      "final_score": 68,
+      "adjustment_note": null,
+      "one_line": "SGS-audited suit and uniform factory with a good KSA product fit; Middle East sales are claimed only, and contacts are weak and undated."
+    },
+    {
+      "id": "G07",
+      "segment": "garment",
+      "rank": 4,
+      "final_score": 67,
+      "adjustment_note": "KSA export lowered from 20 to 18: all Saudi evidence (Riyadh defence show, Saudi market listing) is self-reported, which the rubric rates moderate, not strong. Matches G12, which has a self-reported Saudi customer at 18.",
+      "one_line": "Strongest Middle East focus, but possible prison-labour subcontracting is a serious red flag; do not order unless an independent audit clears it."
+    },
+    {
+      "id": "G11",
+      "segment": "garment",
+      "rank": 5,
+      "final_score": 64,
+      "adjustment_note": null,
+      "one_line": "BV-audited suit factory in a large textile group with big capacity, but no Middle East sales and no direct sales contacts."
+    },
+    {
+      "id": "G20",
+      "segment": "garment",
+      "rank": 6,
+      "final_score": 58,
+      "adjustment_note": null,
+      "one_line": "Xintang denim maker, 301-500 staff, low MOQ, Arabic site and Middle East claims; certificates and size figures are self-reported only."
+    },
+    {
+      "id": "G04",
+      "segment": "garment",
+      "rank": 7,
+      "final_score": 58,
+      "adjustment_note": null,
+      "one_line": "Registry-verified suit factory (620 insured staff) serving Japan; parent is under CSRC investigation with delisting risk, and no Middle East experience."
+    },
+    {
+      "id": "G03",
+      "segment": "garment",
+      "rank": 8,
+      "final_score": 57,
+      "adjustment_note": null,
+      "one_line": "Large, long-established Beijing shirt and uniform maker, but evidence is self-reported, no Middle East sales, and only landline and general email contact."
+    },
+    {
+      "id": "G01",
+      "segment": "garment",
+      "rank": 9,
+      "final_score": 50,
+      "adjustment_note": null,
+      "one_line": "Outerwear maker that is easy to contact, but own-factory claim is unproven, it subcontracts heavily, and cold-weather products fit KSA poorly."
+    },
+    {
+      "id": "G13",
+      "segment": "garment",
+      "rank": 10,
+      "final_score": 39,
+      "adjustment_note": null,
+      "one_line": "Denim bottoms exporter to the US with unverified factory size, falling activity, no email or messaging contact and no Middle East sales."
+    },
+    {
+      "id": "F18",
+      "segment": "fabric",
+      "rank": 1,
+      "final_score": 77,
+      "adjustment_note": "Quality lowered from 21 to 20: only one third-party programme (USTERIZED) is verified; the 21-25 band needs several verified certificates. Brings it in line with G08 (18).",
+      "one_line": "Verified world-scale shirting mill with brand customers and broad certificates; no direct KSA proof, and premium pricing may not suit mass-market buyers."
+    },
+    {
+      "id": "F09",
+      "segment": "fabric",
+      "rank": 2,
+      "final_score": 71,
+      "adjustment_note": null,
+      "one_line": "Association-verified spinning and weaving mill, 600+ looms, thobe and shirting fabrics, Arabic site and Middle East exports; certificates unverified."
+    },
+    {
+      "id": "F02",
+      "segment": "fabric",
+      "rank": 3,
+      "final_score": 67,
+      "adjustment_note": null,
+      "one_line": "Mill confirmed by government spindle data, actively selling thobe and TR suiting to the GCC; ties F23 but wins on KSA; inflated figures need checking."
+    },
+    {
+      "id": "F23",
+      "segment": "fabric",
+      "rank": 4,
+      "final_score": 67,
+      "adjustment_note": null,
+      "one_line": "Large listed dyeing and finishing mill with verified capacity, but it buys greige, lost heavily in 2025, and has no Saudi proof."
+    },
+    {
+      "id": "F16",
+      "segment": "fabric",
+      "rank": 5,
+      "final_score": 58,
+      "adjustment_note": null,
+      "one_line": "Spinning and air-jet weaving mill with thobe fabric and full contacts; capacity and certificates are self-reported, and no Middle East history."
+    },
+    {
+      "id": "F12",
+      "segment": "fabric",
+      "rank": 6,
+      "final_score": 55,
+      "adjustment_note": "Contactability lowered from 7 to 5: its own site shows only head-office landlines, the email comes from a third-party directory, and there is no WeChat or WhatsApp. Matches G11 (5).",
+      "one_line": "Large polyester satin and mini-matt mill suited to abaya use, but big knit share, Latin America focus and weak contacts."
+    },
+    {
+      "id": "F08",
+      "segment": "fabric",
+      "rank": 7,
+      "final_score": 54,
+      "adjustment_note": null,
+      "one_line": "Shirting and thobe-fabric weaver with Saudi-targeted products, but only 10 insured staff versus 300-500 claimed; verify the factory before ordering."
+    },
+    {
+      "id": "F01",
+      "segment": "fabric",
+      "rank": 8,
+      "final_score": 52,
+      "adjustment_note": "Quality lowered from 8 to 6: no quality certificate or third-party audit was found (only a high-tech enterprise title), and the rubric gives 0-6 for none.",
+      "one_line": "Large verified printing mill, but African wax prints are not core KSA fabric, and it has no certificates and no email or messaging contact."
+    },
+    {
+      "id": "F20",
+      "segment": "fabric",
+      "rank": 9,
+      "final_score": 47,
+      "adjustment_note": null,
+      "one_line": "Real Hangzhou weaving site for stretch womenswear fabric, but scale is unknown, certificates are group-level only, and no Middle East exports."
+    },
+    {
+      "id": "F15",
+      "segment": "fabric",
+      "rank": 10,
+      "final_score": 44,
+      "adjustment_note": null,
+      "one_line": "Small, partly trading seller (56 staff on a third-party check) with conflicting loom claims; some Iraq and UAE sales but weak factory evidence."
+    }
+  ],
+  "consistency_notes": [
+    "G07 KSA export 20 -> 18 (final 69 -> 67): its Saudi evidence is self-reported, like G12's Royal Guard claim, which Layer 3 rated moderate at 18. Self-reported claims are not the 'direct proof' the strong band needs.",
+    "F18 quality 21 -> 20 (final 78 -> 77): only USTERIZED is independently verified; the other certificates come from its own filing. The 21-25 band needs several verified certificates. G08, with a similar filing-based set and brand customers, has 18.",
+    "F12 contactability 7 -> 5 (final 57 -> 55): it had the same score as suppliers with published sales emails (G04, F18), but its only email comes from a third-party directory and it has no messaging channel. Now in line with G11 (5).",
+    "F01 quality 8 -> 6 (final 54 -> 52): no quality certificate or audit was found, so it should sit in the 0-6 'none' band, below F15 (7) and F12 (8), which at least claim ISO 9001.",
+    "The rubric has no penalty for compliance red flags. G07 ranks 4th among garment factories on evidence scores alone, but its possible prison-labour subcontracting makes it unusable until an independent audit clears it.",
+    "Ties broken by the KSA export score: G20 ranks above G04 (both 58; KSA 12 vs 6), and F02 ranks above F23 (both 67; KSA 16 vs 13).",
+    "SABER/SASO experience is 'unknown' for all 20 suppliers, so no supplier has proven KSA conformity experience. Every KSA score rests on market claims, Arab-market products or self-reported fairs and customers.",
+    "Smaller gaps were left unchanged because they are within normal judgement: G20 KSA 12 vs G02 13, F20 contactability 6 vs 7 for similar channels, F09 contactability 8 vs F18 7, and F01 scale 10 vs F23 9.",
+    "F08's factory score (18) and F16's (18) sit at the bottom of the 'partly self-reported' band. F08's 10 insured employees against 300-500 claimed should be checked before any order.",
+    "Layer 3 recommendation labels still match the adjusted scores (for example, G07 at 67 stays 'consider'). G08 (74) stays 'consider' because of notable risks (no Gulf record, about half of output made outside its own plants).",
+    "Layer 2 detailed vetting notes were lost in an environment reset. Only the verdicts and reason counts remain, so the 29 rejections could not be re-checked for consistency."
+  ]
+}
