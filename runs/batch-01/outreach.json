@@ -1,0 +1,228 @@
+[
+ {
+  "id": "F09",
+  "company": "Shijiazhuang Weibaolai Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "jenny@weibaolaitex.com"
+  ],
+  "cc": [
+   "admin@weibaolaitex.com"
+  ],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26271b1f0f4f7f",
+  "status": "sent"
+ },
+ {
+  "id": "F02",
+  "company": "Hebei Gaibo Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "kelly@hbgbtextile.com"
+  ],
+  "cc": [
+   "15081118228@163.com"
+  ],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26271d022fa635",
+  "status": "sent"
+ },
+ {
+  "id": "F16",
+  "company": "Shijiazhuang Jiyu Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "sales@textilesino.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26271e8b27281c",
+  "status": "sent"
+ },
+ {
+  "id": "F08",
+  "company": "Shenze County Shengda Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "eric@hbsdtex.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26271f0a3d539b",
+  "status": "sent"
+ },
+ {
+  "id": "F15",
+  "company": "Shijiazhuang Tianquan Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "tianquantextiles@126.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a2627201a123aaf",
+  "status": "sent"
+ },
+ {
+  "id": "F18",
+  "company": "Lu Thai Textile Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "luthai@lttc.com.cn"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a262720faa8c920",
+  "status": "sent"
+ },
+ {
+  "id": "F23",
+  "company": "Huafang Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "news@hfyr.cn"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a2627220b1a3a0c",
+  "status": "sent"
+ },
+ {
+  "id": "F12",
+  "company": "Zhejiang Province Changxing Silk Co., Ltd.",
+  "template": "thobe-fabric",
+  "to": [
+   "cxsilk@cxsilk.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272300dea189",
+  "status": "sent"
+ },
+ {
+  "id": "F20",
+  "company": "ZHINK Textile Co., Ltd. (Zhengkai Textile)",
+  "template": "thobe-fabric",
+  "to": [
+   "fzyx@zhink.cc"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a262723ead5cfe6",
+  "status": "sent"
+ },
+ {
+  "id": "G12",
+  "company": "Hubei Yalida Garment Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "sales@yalidahb.com"
+  ],
+  "cc": [
+   "info@hb-yalida.com"
+  ],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a262725d782ff2e",
+  "status": "sent"
+ },
+ {
+  "id": "G08",
+  "company": "Zhejiang Jiaxin Silk Corp., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "frankxu@jxsilk.cn"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a262726fbda8049",
+  "status": "sent"
+ },
+ {
+  "id": "G02",
+  "company": "Shandong Aoshi Garments Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "sales06@aoshi-group.com"
+  ],
+  "cc": [
+   "aresds@aoshids.com"
+  ],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a262727ec52698b",
+  "status": "sent"
+ },
+ {
+  "id": "G11",
+  "company": "Shandong Renoir Apparel Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "office@daiyin.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272906760eec",
+  "status": "sent"
+ },
+ {
+  "id": "G20",
+  "company": "Guangzhou Changhong Garment Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "Info@changhongjeans.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272a0dadcca1",
+  "status": "sent"
+ },
+ {
+  "id": "G04",
+  "company": "Mailyard Garment Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "xiaoshou@mailyard.com.cn"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272ae86e1e0e",
+  "status": "sent"
+ },
+ {
+  "id": "G03",
+  "company": "Beijing Dahua Tiantan Garment Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "bg@dahuafashion.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272c098a1010",
+  "status": "sent"
+ },
+ {
+  "id": "G01",
+  "company": "Hebei Loto Garment Co., Ltd.",
+  "template": "garment-uniform",
+  "to": [
+   "info@lotogarment.com"
+  ],
+  "cc": [],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272cf5b499e6",
+  "status": "sent"
+ },
+ {
+  "id": "G07",
+  "company": "Wuhan Fronter Industrial Co., Ltd. (WHfronter / Fronter)",
+  "template": "garment-uniform",
+  "to": [
+   "contact@whfronter.com"
+  ],
+  "cc": [
+   "whfronteruniform@gmail.com"
+  ],
+  "sent": "2026-12-11",
+  "gmail_message_id": "1a26272de05ddc7b",
+  "status": "sent"
+ }
+]
